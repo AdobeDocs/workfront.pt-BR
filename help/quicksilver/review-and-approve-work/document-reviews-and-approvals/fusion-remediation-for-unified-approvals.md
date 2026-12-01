@@ -39,7 +39,7 @@ Para obter um resumo das alterações feitas quando sua organização muda para 
 
 Antes de usar a habilidade, você deve:
 
-* Conecte o Fusion à sua plataforma de IA usando o servidor MCP do Adobe Workfront Fusion. Para obter informações, consulte [Configurar o servidor MCP do Adobe Workfront Fusion](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server) na documentação do Workfront Fusion.
+* Conecte o Fusion à sua plataforma de IA usando o servidor MCP do Adobe Workfront Fusion. Para obter informações, consulte [Configurar o servidor MCP do Adobe Workfront Fusion](https://experienceleague.adobe.com/pt-br/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server) na documentação do Workfront Fusion.
 * Ter uma licença ativa do Adobe Workfront Fusion e acesso à organização do Fusion que deseja revisar.
 * Ter uma função de usuário e funções de equipe do Fusion que concedem acesso aos cenários que você deseja revisar.
 * Ter acesso a uma plataforma de agente de IA compatível com MCP que ofereça suporte a habilidades, como Claude, ChatGPT ou Copilot.
@@ -79,7 +79,7 @@ Depois de instalar a habilidade, peça ao agente para revisar seus cenários em 
 
 Se você tiver acesso a mais de uma organização do Fusion, poderá alternar organizações durante a conversa. Peça ao agente para listar suas organizações e, em seguida, solicite que ele alterne para a que deseja revisar. Por exemplo: _Alterne para a organização de Operações de Marketing_.
 
-Ao recriar um cenário, recomendamos usar o conector de Revisão unificada e aprovações do Adobe Workfront. Para obter mais informações, consulte os [módulos de Revisão Unificada e Aprovações do Adobe Workfront](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) na documentação do Workfront Fusion.
+Ao recriar um cenário, recomendamos usar o conector de Revisão unificada e aprovações do Adobe Workfront. Para obter mais informações, consulte os [módulos de Revisão Unificada e Aprovações do Adobe Workfront](https://experienceleague.adobe.com/pt-br/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) na documentação do Workfront Fusion.
 
 >[!NOTE]
 >
@@ -91,7 +91,7 @@ Ao recriar um cenário, recomendamos usar o conector de Revisão unificada e apr
 
 ## Artigos relacionados
 
-* [Configurar o servidor MCP do Adobe Workfront Fusion](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
+* [Configurar o servidor MCP do Adobe Workfront Fusion](https://experienceleague.adobe.com/pt-br/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
 * [Migrar para o Workfront no Adobe Cloud Storage](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [Visão geral unificada de revisão e aprovação](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [Introdução à revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
