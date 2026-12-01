@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 2%
@@ -362,7 +362,7 @@ Adicionar colunas a uma exibição é idêntico a adicionar campos a um tipo de 
      * Última modificação por
      * ID do registro
    * Os campos de fórmula e de pesquisa têm os agregadores que correspondem ao formato do campo.
-   * Os agregadores mostram os resultados ao calcular todos os registros carregados na tela, e não todos os registros disponíveis.
+   * Os agregadores <!--column-level <span class="preview">or group-level</span>--> mostram os resultados ao calcular todos os registros carregados na tela, e não todos os registros disponíveis.
 
 
 
