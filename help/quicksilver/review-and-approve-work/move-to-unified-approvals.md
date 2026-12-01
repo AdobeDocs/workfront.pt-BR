@@ -6,10 +6,10 @@ description: Entenda o que acontece com seus fluxos de trabalho de aprovação d
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 4f63b6c4f4c73bedba707aed6b02c9046f9b356c
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '396'
-ht-degree: 3%
+ht-degree: 4%
 ---
 # Transferência de aprovações de documentos herdados para Aprovações unificadas
 
@@ -41,7 +41,7 @@ As aprovações em andamento que foram criadas em aprovações de documentos her
 ## Preparar-se para a movimentação
 
 * Compartilhe o artigo [Introdução à revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md) com seus usuários finais.
-* Revise seus cenários existentes do Workfront Fusion. Se você usa aprovações de documentos herdados com comprovação, consulte [Atualizar cenários do Workfront Fusion para revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md) antes de trazer as equipes para o armazenamento na nuvem da Adobe.
+* Revise seus cenários existentes do Workfront Fusion. Se você usa aprovações de documentos herdados com comprovação, consulte [Atualizar cenários do Workfront Fusion para revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md) antes de trazer as equipes para o armazenamento na nuvem da Adobe.
 * Configure um painel de revisão e aprovação nos Painéis do Canvas para substituir quaisquer relatórios de aprovação herdados. Consulte [Criar um painel de revisão e aprovação](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md) para obter detalhes.
 
 

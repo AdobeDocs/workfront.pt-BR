@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '297'
-ht-degree: 19%
+ht-degree: 18%
 ---
 # Adicionar aprovadores às aprovações de documentos enviadas
 
@@ -55,7 +55,7 @@ Você pode adicionar outros aprovadores a uma aprovação de documento diretamen
   <tr> 
    <td role="rowheader">Licença do Adobe Workfront</td> 
    <td> 
-   <p>Colaborador ou posterior</p> 
+   <p>Leve ou superior</p> 
    <p>Revisar ou superior</p> </td> 
   </tr> 
   <tr> 

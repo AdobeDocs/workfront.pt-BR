@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '851'
 ht-degree: 6%
@@ -64,7 +64,7 @@ Para obter informações sobre como associar aprovações ao trabalho no Workfro
   <tr> 
    <td role="rowheader">Licença do Adobe Workfront</td> 
    <td> 
-   <p>Colaborador ou posterior</p>
+   <p>Leve ou superior</p>
    <p>Revisar ou superior</p> </td> 
   </tr> 
   <tr> 

@@ -36,7 +36,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '1203'
 ht-degree: 3%
@@ -78,7 +78,7 @@ Não é possível delegar aprovações de planilhas de horas, documentos ou prov
   <tr> 
    <td role="rowheader"><p>Licença do Adobe Workfront</p></td> 
    <td>
-   <p>Contribute ou superior</p>
+   <p>Leve ou superior</p>
    <p>Revisar ou superior</p> 
    </td> 
   </tr> 

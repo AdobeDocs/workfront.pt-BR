@@ -3,7 +3,7 @@ user-guide-title: Guia do Workfront
 user-guide-description: Use os documentos, tutoriais e recursos adicionais para saber como implementar e usar efetivamente o Adobe Workfront em sua organização.
 role: User
 feature-set: Workfront
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
 workflow-type: tm+mt
 source-wordcount: '14776'
 ht-degree: 90%
@@ -1947,6 +1947,7 @@ ht-degree: 90%
     * [Planejar a implantação do armazenamento em nuvem do Adobe](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md)
     * [Habilitar o armazenamento em nuvem do Adobe para sua organização](administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md)
     * [Converter objetos herdados para o armazenamento em nuvem do Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)
+    * [Atualizar cenários do Workfront Fusion para revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)
   * Aprovações de trabalho {#work-approvals}
     * [Aprovações de trabalho](review-and-approve-work/manage-approvals/manage-approvals.md)
     * [Visão geral do processo de aprovação](review-and-approve-work/manage-approvals/approval-process-in-workfront.md)
@@ -2112,7 +2113,6 @@ ht-degree: 90%
     * [Introdução ao Adobe Express e Workfront com integração do Frame.io](/help/quicksilver/review-and-approve-work/native-integrations/frame-io/express-wf-frame.md)
   * Dicas, truques e solução de problemas para aprovações {#ttt-approvals}
     * [Dicas, truques e solução de problemas para aprovações: índice do artigo](review-and-approve-work/tips-tricks-troubleshooting-approvals/tips-tricks-troubleshooting-approvals.md)
-    * [Atualizar cenários do Workfront Fusion para revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)
     * [Exibir o número de decisões de prova e documento para todos os usuários](review-and-approve-work/tips-tricks-troubleshooting-approvals/view-number-of-decisions-for-users.md)
 * Folhas de horas {#timesheets}
   * [Folhas de horas: índice do artigo](timesheets/timesheets-all.md)

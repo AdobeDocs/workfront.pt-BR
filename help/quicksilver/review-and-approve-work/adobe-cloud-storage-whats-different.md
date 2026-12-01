@@ -6,7 +6,7 @@ description: Entenda as principais diferenças nos objetos de armazenamento na n
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 120abd12533cfed2e5c7f8c2f849d34a26054dbb
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '1714'
 ht-degree: 0%
@@ -162,4 +162,4 @@ Para obter mais informações, consulte as Perguntas frequentes sobre revisão e
 
 Os cenários do Workfront Fusion existentes criados em revisões herdadas não funcionam automaticamente em projetos de armazenamento na nuvem do Adobe. Módulos específicos de prova, webhooks e endpoints de API têm equivalentes diretos em alguns casos e alterações significativas em outros. Os cenários com escopo para projetos herdados continuam a funcionar como funcionam atualmente.
 
-Para obter informações detalhadas sobre o impacto em tipos de cenários comuns e como classificar cada cenário como Editar, Recompilar ou Desativar com base em sua funcionalidade, consulte [Atualizar cenários do Workfront Fusion para revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md).
+Para obter informações detalhadas sobre o impacto em tipos de cenários comuns e como classificar cada cenário como Editar, Recompilar ou Desativar com base em sua funcionalidade, consulte [Atualizar cenários do Workfront Fusion para revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).

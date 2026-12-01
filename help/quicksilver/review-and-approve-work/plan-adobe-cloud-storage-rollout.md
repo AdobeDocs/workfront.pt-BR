@@ -9,7 +9,7 @@ feature: System Setup and Administration, Work Management, Digital Content and D
 role: Admin
 recommendations: noDisplay, noCatalog
 exl-id: b4413742-c250-4110-9097-6d38842355a4
-source-git-commit: 2b5d95ed0a5c72062700bf026a18b8301e4be421
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '832'
 ht-degree: 0%
@@ -72,7 +72,7 @@ O armazenamento na nuvem do Adobe aplica regras de nomenclatura rigorosas, e o W
 
 ### Planejar o Workfront Fusion
 
-Os cenários de Fusão baseados em prova existentes continuam a funcionar em projetos herdados, mas não funcionam automaticamente em projetos de armazenamento em nuvem do Adobe. Antes de trazer equipes que dependem desses cenários para o armazenamento na nuvem da Adobe, classifique cada cenário como Editar, Reconstruir ou Desativar. Para obter mais informações, consulte [Atualizar cenários do Workfront Fusion para revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md).
+Os cenários de Fusão baseados em prova existentes continuam a funcionar em projetos herdados, mas não funcionam automaticamente em projetos de armazenamento em nuvem do Adobe. Antes de trazer equipes que dependem desses cenários para o armazenamento na nuvem da Adobe, classifique cada cenário como Editar, Reconstruir ou Desativar. Para obter mais informações, consulte [Atualizar cenários do Workfront Fusion para revisão e aprovação unificadas](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
 
 ### Plano para reportar alterações
 
