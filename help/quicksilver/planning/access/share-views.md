@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2016'
 ht-degree: 1%
@@ -258,7 +258,7 @@ Você pode compartilhar exibições que criou ou exibições para as quais tem p
 
 1. Clique em **Salvar**.
 
-   Os usuários com os quais você compartilhou a visualização recebem uma notificação no aplicativo e por email sobre permissões para ela.
+   Os usuários com os quais você compartilhou a visualização recebem uma notificação no aplicativo e por email sobre permissões para ela. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
 
 1. Compartilhar o link copiado com outras pessoas. Os usuários que recebem o link devem ser usuários ativos e fazer logon no Workfront para acessar a página de tipo de registro e exibi-la na exibição selecionada.
 
