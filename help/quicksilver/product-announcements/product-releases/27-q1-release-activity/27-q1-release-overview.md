@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 12%
 ---
 
@@ -191,6 +191,16 @@ As melhorias nesta página estão disponíveis no ambiente de pré-visualizaçã
             <td><strong>Pré-visualização</strong></td>
             <td><strong>Lançamento rápido</strong></td>
             <td><strong>Trimestralmente</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Avalie cenários do Workfront Fusion para o armazenamento em nuvem do Adobe e revisão e aprovação unificadas</a></p>
+                <p>Agora você pode usar a habilidade de avaliação de migração do Fusion para descobrir quais dos seus cenários do Workfront Fusion precisam de atualizações antes de migrar para uma versão do Workfront compatível com o armazenamento em nuvem do Adobe e com a revisão e aprovação unificadas. </p>
+                <p>Importante: a habilidade é uma ferramenta de migração e não altera o Workfront ou seus cenários.</p>
+            </td>
+            <td><p>N/D</p></td>
+            <td><p>N/D</p></td>
+            <td><p>N/D</p></td>
         </tr>
         <tr>
             <td>
