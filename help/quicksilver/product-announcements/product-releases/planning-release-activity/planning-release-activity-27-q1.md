@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bcd87200467aa7f62af4c4c54f692b174ab3e517
+source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
 workflow-type: tm+mt
-source-wordcount: '1852'
+source-wordcount: '4014'
 ht-degree: 1%
 ---
 # Atividade da versão do primeiro trimestre de 2027 para o Adobe Workfront Planning
@@ -28,6 +28,330 @@ ht-degree: 1%
 Este artigo descreve os recursos que estão sendo lançados para o Workfront Planning durante a versão do Primeiro Trimestre de 2027.
 
 Para obter uma lista de todos os recursos lançados para o Adobe Workfront Planning, consulte [atividade de versão do Adobe Workfront Planning: índice do artigo](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Editar título do formulário de solicitação e direito de descrição no construtor de formulários
+
+>[!NOTE]
+>
+>Visualização: 2 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível editar o título e a descrição de um formulário solicitado diretamente no construtor de formulários, de modo que não há uma caixa Editar separada para abrir no menu Mais do título do formulário.
+
+Para obter informações, consulte [Criar e gerenciar um formulário de solicitação no Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+
+## Feedback mais claro quando uma solicitação aprovada não pode criar um registro do Planning
+
+>[!NOTE]
+>
+>Visualização: 2 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Quando uma solicitação aprovada não pode criar seu registro de Planejamento porque um item conectado um para um já está sendo usado por outro registro, a Workfront agora notifica o solicitante e explica o motivo. Os campos de referência do Planning que causaram o conflito são destacados na solicitação, para que o solicitante possa editar a solicitação e escolher opções diferentes.
+
+## Página de aterrissagem de solicitações reprojetadas para a nova experiência de solicitações
+
+>[!NOTE]
+>
+>Visualização: 2 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Fizemos as seguintes melhorias na página de aterrissagem Solicitações ao usar a nova experiência de solicitações:
+
+* Aparência e comportamento reprojetados do cabeçalho da página
+* A caixa de pesquisa para encontrar seu formulário de solicitação agora tem um botão **+ Solicitação**
+
+Para obter mais informações, consulte [Enviar solicitações do Adobe Workfront Planning para criar registros](/help/quicksilver/planning/requests/submit-requests.md).
+
+## Campo de conexão de marca nativa em ativações do GenStudio
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 3 de dezembro de 2026
+>Produção para todos: 3 de dezembro de 2026
+>[!BADGE Fora do cronograma]{type=Neutral}
+
+>[!NOTE]
+>
+>Esse recurso está disponível para clientes com acesso ao Adobe GenStudio for Performance Marketing.
+
+O tipo de registro Ativation agora inclui um campo de conexão de Marca nativo, substituindo o campo de Marca herdado. Seus valores de marca existentes são migrados automaticamente para o novo campo e o campo herdado é removido do seu ambiente. Nenhuma ação é necessária da sua parte.
+
+## Calendários de planejamento e eventos de linha do tempo agora disponíveis por meio do servidor MCP do Workfront
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível criar e gerenciar calendários, feriados e eventos personalizados do Workfront Planning usando as ferramentas de calendário do Planning no servidor MCP do Workfront. Essas ferramentas funcionam de qualquer cliente de IA compatível com MCP, incluindo Claude, Copilot e outros utilitários de IA.
+
+Para obter informações, consulte [ferramentas do servidor Adobe Workfront MCP](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+
+## Configurar eventos e feriados personalizados
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Como administrador do sistema, agora é possível configurar calendários de eventos compartilhados na área Configuração, quando sua empresa tiver comprado um pacote do Workfront Planning. Inclui feriados regionais, trimestres fiscais e calendários de eventos personalizados. Eventos personalizados podem ser importados em massa de arquivos CSV ou do Excel. Feriados e eventos personalizados não estão visíveis no Workfront. Elas ficam visíveis somente na linha do tempo do Planning e nas visualizações do calendário em toda a organização.
+
+Para obter informações, consulte [Configurar trimestres, datas e eventos personalizados](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
+
+## Adicionar granularidade às permissões de registro e ao redesign da área Configurações de registro de um tipo de registro
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível limitar quem tem permissões para registros usando a opção **Somente pessoas convidadas podem acessar** ao compartilhar um registro. Somente usuários com permissões de espaço de trabalho podem ser adicionados a um registro.
+
+Antes desse aprimoramento, todos os usuários no espaço de trabalho tinham permissões de exibição para todos os registros por padrão.
+
+Como parte dessa atualização, também fizemos as seguintes atualizações:
+
+* A área Configurações de registro de um tipo de registro foi reprojetada para conceder permissões padrão aos registros.
+* Remoção da área Tipos de registro de um espaço de trabalho para conceder permissões padrão a registros.
+
+Para obter informações, consulte [Compartilhar registros](/help/quicksilver/planning/access/share-records.md) e [Definir permissões padrão para registros](/help/quicksilver/planning/access/set-default-record-permissions.md).
+
+## Dados financeiros necessários para editar campos financeiros no Planning
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível exigir que os usuários tenham acesso a Dados Financeiros em seus Níveis de Acesso para gerenciar campos financeiros no Workfront Planning.
+
+Há uma nova configuração ao criar ou editar um campo de moeda no Workfront Planning, em que é possível especificar o nível de acesso a Dados financeiros necessário para gerenciar o campo. Há uma opção em que não é necessário acesso adicional.
+
+>[!NOTE]
+>
+>Essa configuração só está disponível para campos de moeda.
+
+Para obter informações, consulte [Criar campos](/help/quicksilver/planning/fields/create-fields.md).
+
+## Permissões adicionais para usuários que não são solicitantes enviarem solicitações
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora, os gerentes do Workspace podem definir qual acesso aos usuários das solicitações enviadas, além dos solicitantes, tem.
+
+Ao editar a área Permissões de um formulário de solicitação, é possível definir acesso adicional para outros usuários para solicitações enviadas usando o formulário.
+
+Você pode conceder permissões a usuários do espaço de trabalho ou a quaisquer outros usuários, grupos, equipes, funções de trabalho ou empresas no sistema. Uma vez definidas na fila de solicitações, as permissões são concedidas automaticamente quando a solicitação é enviada, e qualquer alteração de permissão se aplica somente a novas solicitações.
+
+Antes desse aprimoramento, você só podia conceder permissões aos solicitantes.
+
+Para obter informações, consulte [Criar e gerenciar um formulário de solicitação no Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+
+## A visibilidade do Planning no Menu Principal agora segue a licença do Planning quando nenhum modelo de layout personalizado é atribuído
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Para organizações que usam o Workfront Planning e o Workflow, os usuários sem nenhum modelo de layout atribuído agora veem o Planning no Menu Principal com base na licença do Planning, em vez da licença do Workflow.
+
+Os usuários com uma licença do Planning Standard veem o Planning independentemente do tipo de licença do Workflow, incluindo Workflow Light. Os usuários com uma licença de Colaborador do Planning ou sem licença do Planning não veem o Planning no Menu Principal. Eles precisarão de um modelo de layout que inclua a área Planejamento antes de acessá-lo.
+
+Os usuários com um modelo de layout atribuído não são afetados; sua configuração de menu existente continua a ser aplicada.
+
+Para obter informações, consulte [Visão geral sobre acesso ao Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
+
+## Valores únicos para campos de texto Número e Linha única
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível tornar números e valores de campos de texto de linha única exclusivos, ao criar um campo ou ao editar um existente. Os campos com valores duplicados são sinalizados e rejeitados, inclusive em importações, formulários de solicitação e ao usar o servidor MCP do Workfront. Valores vazios são ignorados. As duplicatas não são identificadas nas páginas de detalhes do registro.
+
+Para obter informações, consulte [Criar campos](/help/quicksilver/planning/fields/create-fields.md).
+
+## Criar campos em tipos de registro global em espaços de trabalho secundários
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível adicionar novos campos a um tipo de registro criado usando um tipo de registro global existente. É possível criar os campos no espaço de trabalho secundário em que você adicionou o tipo de registro.
+
+Esses campos são exclusivos do espaço de trabalho secundário e não aparecerão no espaço de trabalho original, onde existe o tipo de registro centralizado, nem em nenhum outro espaço de trabalho secundário que também o esteja utilizando.
+
+>[!NOTE]
+>
+>Uma view compartilhada no espaço de trabalho secundário não estará acessível em nenhum outro espaço de trabalho se contiver campos criados nesses espaços de trabalho. Somente os campos criados no espaço de trabalho principal ficam visíveis em outros espaços de trabalho.
+
+Para obter informações, consulte [Visão geral dos tipos de registro entre espaços de trabalho](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+
+## Os limites de campo para tipos de registro global agora são contados por espaço de trabalho
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+O limite de campo para um tipo de registro global agora é definido de acordo com o espaço de trabalho ao qual o tipo de registro pertence.
+
+Os seguintes limites são implementados com esta atualização:
+
+* Um tipo de registro global pode ter até 500 campos em seu espaço de trabalho original.
+* Um tipo de registro global pode ter até 100 campos locais em um espaço de trabalho secundário. Um tipo de registro global também exibirá campos de seu espaço de trabalho original.
+* Um tipo de registro global pode ser importado para 100 espaços de trabalho.
+
+Além da limitação geral, há limites para quantos campos de pesquisa, texto longo e conexão cada tipo de registro é permitido. Esses limites não mudam.
+
+Para obter mais informações, consulte [Visão geral do tipo de registro entre espaços de trabalho](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md) e [Visão geral das limitações de objeto do Adobe Workfront Planning](/help/quicksilver/planning/general/limitations-overview.md).
+
+## Maior contagem de registros para um tipo de registro
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+O Planning agora aceita tipos de registros com até 100.000 registros com melhor desempenho. As exibições do Planning agora carregam informações de forma incremental, para que as exibições permaneçam rápidas e responsivas mesmo em tipos de registros com grandes números de registros.
+
+A seguir estão os novos limites de registro para um tipo de registro, dependendo do seu pacote do Planning:
+
+* Para o Planning Select: 25.000 registros
+* Para Planning Prime: 50.000 registros
+* Para o Planning Ultimate: 100.000 registros
+
+Antes desse aprimoramento, o limite de todos os pacotes era de 25.000 registros.
+
+Para obter informações, consulte [visão geral das limitações de objetos do Adobe Workfront Planning](/help/quicksilver/planning/general/limitations-overview.md).
+
+## Agregadores de campos disponíveis para agrupamentos na exibição de tabela
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Os registros agrupados nas visualizações de tabela agora mostram uma linha de resumo para cada agrupamento, além de um resumo geral para cada coluna em que os agregadores estão disponíveis. Os agrupamentos e o resumo geral usam os mesmos agregadores, e os agrupamentos aninhados obtêm seus próprios resumos que incluem todos os registros secundários. Os agregadores são atualizados automaticamente à medida que você filtra, pesquisa, reagrupa ou edita registros.
+
+Para obter informações, consulte [Gerenciar a exibição de tabela](/help/quicksilver/planning/views/manage-the-table-view.md).
+
+## Novo editor de rich text expandido para a exibição de tabela
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível expandir uma célula de rich text em um editor maior para ler e editar campos de parágrafo longos. Select o ícone **Expandir editor** no editor de células para abrir uma exibição com a barra de ferramentas de formatação e o limite de caracteres. Você deve salvar suas alterações para aplicá-las ao campo. A caixa do editor dos campos que você não tem permissão para editar é aberta em uma visualização somente leitura.
+
+Para obter informações, consulte [Editar registros](/help/quicksilver/planning/records/edit-records.md).
+
+## Adicionar seções personalizadas para organizar exibições no Workfront Planning
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Para ajudá-lo a organizar suas exibições com mais eficiência, adicionamos as seguintes seções a uma lista de exibições no Planning:
+
+* **Minhas visualizações** para exibir as visualizações que você mesmo cria. Minhas exibições estavam disponíveis anteriormente para exibições de lista. Agora está disponível para todas as visualizações de registro.
+* **Exibições compartilhadas** para exibições compartilhadas com você. As exibições compartilhadas estavam disponíveis anteriormente para exibições de lista. Agora está disponível para todas as visualizações de registro.
+
+Além disso, agora é possível criar seções personalizadas onde você pode mover suas exibições ou exibições compartilhadas com você. As exibições do sistema (disponíveis somente para exibições de lista) não podem ser movidas.
+
+Para obter informações, consulte [Gerenciar exibições de registros](/help/quicksilver/planning/views/manage-record-views.md).
+
+## Alterações na cópia de uma visualização de lista
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Fizemos as seguintes atualizações na funcionalidade para copiar uma exibição em uma exibição de lista:
+
+* Uma nova opção, **Copiar**, permite copiar modos de exibição para os quais você não tem permissão para editar. Eles podem incluir exibições do sistema ou compartilhadas com você. A opção Copiar sempre copia as configurações de exibição originais e não inclui as alterações feitas na exibição. A visualização copiada é salva em Minhas visualizações.
+* A opção para **Copiar com preferências** foi renomeada **Copiar com minhas alterações**. Essa opção só está disponível nas exibições do sistema que você alterou ou nas exibições compartilhadas com você que você alterou. A visualização copiada é salva em Minhas visualizações.
+* Agora é possível copiar as exibições gerenciadas. Isso não era possível anteriormente.
+
+Essa funcionalidade está disponível na página conectada de projetos de um registro no Planning.
+
+Para obter mais informações, consulte [Gerenciar a exibição de lista no Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
+<!--
+
+## Filter date fields by relative dates in Planning list views
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now filter date fields by relative dates, such as "Is today," "Is yesterday," "Is tomorrow," "Is this month," "Is last month," and "Is next month" in Planning list views.
+
+These options display in a new "Relative dates" section of the filter condition dropdown, and the filter updates each time the view loads.
+
+Relative dates are available for filters in the list view in Planning.
+
+For information, see [Manage the list view in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
+-->
+
+## Filtros para campos de registro conectados de objetos do Workfront
+
+>[!NOTE]
+>
+>Visualização: 2 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível filtrar tipos de objetos do Workfront que atendem a determinados critérios ao adicioná-los como um campo conectado no Planning.
+
+Somente os objetos do Workfront que atenderem aos seus critérios de filtragem serão exibidos como opções em campos conectados ao editar um registro.
+
+Para esse recurso, adicionamos uma nova opção **Regras de filtragem de registro** na guia Nova conexão ao conectar os seguintes tipos de objeto do Workfront: projetos, portfólios, programas, grupos, empresas. Antes desse aprimoramento, os filtros estavam disponíveis somente ao conectar dois tipos de registro.
+
+Para obter informações, consulte [Tipos de registro de conexão](/help/quicksilver/planning/architecture/connect-record-types.md).
+
+## Fixar espaços de trabalho na parte superior de &quot;Espaços de trabalho em que estou&quot;
+
+>[!NOTE]
+>
+>Visualização: 2 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível fixar os espaços de trabalho que você mais usa para que apareçam primeiro na página &quot;Espaços de trabalho em que estou&quot;. Os espaços de trabalho fixados são exibidos na parte superior, na ordem em que foram fixados, e todos os outros espaços de trabalho os seguem em ordem alfabética. Para alterar a ordem ou redefini-la, desafixe e fixe novamente os espaços de trabalho.
+
+Para obter informações, consulte [Editar espaços de trabalho](/help/quicksilver/planning/architecture/edit-workspaces.md).
 
 ## Novos modelos do Workfront: Criar projeto com o fluxo de trabalho do AEM e Criar vários registros
 
@@ -127,20 +451,6 @@ Antes desse aprimoramento, todos os registros eram exibidos com os que correspon
 
 Para obter informações, consulte [Gerenciar a exibição de tabela](/help/quicksilver/planning/views/manage-the-table-view.md).
 
-<!--
-
-## Record-level permissions - restricted access to records
-
-PLACEHOLDER: The release note field on the Workfront task points to an anchor story that no longer exists, so there is no description yet. Add the description and help link before unhiding.
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
--->
-
 ## Permitir a conexão de registros de tipos de registros globais conectados em espaços de trabalho secundários quando a conectividade entre espaços de trabalho estiver desativada
 
 >[!NOTE]
@@ -170,54 +480,6 @@ As exibições de tabela, linha do tempo e lista agora mostram o número total d
 A contagem de registros é exibida à esquerda da caixa de pesquisa rápida, no canto superior direito da tabela, linha do tempo ou exibição de lista.
 
 Para obter mais informações, consulte [Gerenciar a exibição de tabela](/help/quicksilver/planning/views/manage-the-table-view.md).
-
-<!--
-
-## Field aggregators available for groupings in the table view
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Grouped records in the table views now show a summary row for each grouping, plus a grand total for the full table. Groupings and the grand total use the same summary functions, and nested groupings get their own summaries that include all child records. Aggregators update automatically as you filter, search, regroup, or edit records.
-
-For information, see [Manage the table view](/help/quicksilver/planning/views/manage-the-table-view.md).
-
-## Add sections to organize Planning views
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now create sections in the Workfront Planning View dropdown menu to organize related views as your list grows. You can name each section when you create it, then move views from My Views and Shared with Me into your custom sections. System views stay fixed in the System section.
-
-For information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md).
-
--->
-
-<!--
-
-## Filters for Workfront objects connected record fields
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now filter for certain Workfront object types that meet a filter criteria when you add them as a connected field in Planning.
-
-Only those Workfront objects that meet your filtering criteria will display as options in connected fields when editing a record.
-
-For this feature, we added a new Record filtering rules option in the New connection tab when connecting the following Workfront object types: projects, portfolios, programs, groups, companies. Prior to this enhancement, filters were available only when connecting two record types.
-
-For information, see [Connect record types](/help/quicksilver/planning/architecture/connect-record-types.md).
-
--->
 
 ## Limitações do número do campo de pesquisa
 
@@ -299,28 +561,6 @@ Para melhorar o desempenho em um grande número de registros, fizemos as seguint
 * Ao aplicar uma pesquisa rápida na exibição de linha do tempo e houver mais de 1000 itens encontrados, você poderá clicar em Carregar mais na parte inferior da linha do tempo para exibir mais registros que correspondam à pesquisa.
 
 Para obter informações, consulte [Gerenciar a exibição de tabela](/help/quicksilver/planning/views/manage-the-table-view.md) e [Gerenciar a exibição de linha do tempo](/help/quicksilver/planning/views/manage-the-timeline-view.md).
-
-<!--
-
-## Additional permissions for users other than requestors to submitted requests
-
->[!NOTE]
->
->Preview: October 28, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Workspace managers can now define what access to submitted requests users other than requestors have.
-
-By editing the Permissions area of a request form, you can define additional access for other users to requests submitted using the form.
-
-You can grant permissions to workspace users or any other users, groups, teams, job roles or companies in the system. Once defined in the request queue, the permissions are granted automatically when the request is submitted, and any permission changes apply only to new requests.
-
-Prior to this enhancement, you could only grant permissions to requestors.
-
-For information, see [Create and manage a request form in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
-
--->
 
 ## Reorganização de agrupamento manual na exibição de linha do tempo
 
