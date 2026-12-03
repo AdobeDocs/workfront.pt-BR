@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '4376'
+source-wordcount: '4450'
 ht-degree: 2%
 ---
 # Gerenciar a exibição de tabela
@@ -236,7 +236,7 @@ Adicionar colunas a uma exibição é idêntico a adicionar campos a um tipo de 
 
 É possível adicionar até 500 campos (ou colunas) em uma exibição de tabela.
 
-1. Vá para uma página de tipo de registro e clique em uma guia de exibição de tabela ou clique em **+ Exibição** para adicionar um novo modo de exibição e, em seguida, escolha **Tabela**.
+1. Vá para uma página de tipo de registro e clique em um nome de exibição de tabela no menu suspenso exibição ou adicione um novo modo de exibição e escolha **Tabela**.
 
 1. Comece a adicionar campos (ou colunas), conforme descrito no artigo [Criar campos](/help/quicksilver/planning/fields/create-fields.md).
 
@@ -328,7 +328,7 @@ Adicionar colunas a uma exibição é idêntico a adicionar campos a um tipo de 
 
 1. (Condicional) Dependendo dos tipos de campos que você está visualizando, execute um dos procedimentos a seguir;
 
-   * Para campos de número, moeda, porcentagem e fórmula formatados como qualquer um desses tipos de campo, expanda o menu suspenso agregador na parte inferior das colunas <!--<span class="preview">or at the bottom of a grouping</span>--> e selecione uma das seguintes opções:
+   * Para campos de número, moeda, porcentagem e fórmula formatados como qualquer um desses tipos de campo, expanda o menu suspenso do agregador na parte inferior das colunas e selecione uma das seguintes opções:
 
      * **SOMA**: exibe o total de todas as células da coluna.
      * **MIN**: exibe o valor mais baixo de todas as células da coluna.
@@ -362,7 +362,8 @@ Adicionar colunas a uma exibição é idêntico a adicionar campos a um tipo de 
      * Última modificação por
      * ID do registro
    * Os campos de fórmula e de pesquisa têm os agregadores que correspondem ao formato do campo.
-   * Os agregadores <!--column-level <span class="preview">or group-level</span>--> mostram os resultados ao calcular todos os registros carregados na tela, e não todos os registros disponíveis.
+   * <span class="preview"> Depois de aplicar um agregador na parte inferior de uma coluna, ele se aplica a todos os valores de coluna (na parte inferior da tabela) e na parte inferior de cada agrupamento, se um agrupamento for aplicado. </span>
+   * Os agregadores de nível de coluna <span class="preview">ou nível de grupo</span> mostram os resultados ao calcular todos os registros carregados na tela, e não todos os registros disponíveis.
 
 
 
@@ -414,7 +415,7 @@ As linhas de uma exibição de tabela exibem registros individuais do tipo de re
    >![Novo ícone de comentário na exibição de tabela](assets/new-comment-icon-in-table-view-highlighted.png)
 
 
-1. (Opcional) Selecione um ou vários registros ou linhas, em seguida, arraste e solte o **ícone Identificador** ![ícone Identificador](assets/handle-icon.png) à esquerda do registro para reordenar as linhas.
+1. (Opcional) Select um ou vários registros ou linhas, em seguida, arraste e solte o **ícone de alça** ![ícone de alça](assets/handle-icon.png) à esquerda do registro para reorganizar as linhas.
 
    >[!NOTE]
    >
@@ -648,7 +649,7 @@ Considere o seguinte:
 
 * Você pode aplicar agrupamentos nas visualizações de tabela e linha do tempo. Os agrupamentos da exibição de tabela são independentes daqueles na exibição de linha do tempo do mesmo tipo de registro.
 * Você pode aplicar três níveis de agrupamento em uma visualização. Os registros são agrupados na ordem de agrupamentos selecionada.
-&lt;!—!—**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;*** É possível aplicar até 4 níveis de agrupamento ao usar a API. —verificando este por enquanto &#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;***—>
+&lt;!—!—******************* É possível aplicar até 4 níveis de agrupamento ao usar a API. —verificando este por enquanto *******************—>
 * Os agrupamentos são exclusivos para a exibição selecionada. Duas exibições de tabela do mesmo tipo de registro podem ter agrupamentos diferentes aplicados a elas. Dois usuários observando a mesma visualização de tabela veem o mesmo agrupamento aplicado no momento.
 * Não é possível nomear os agrupamentos criados para uma exibição de tabela.
 * A remoção de agrupamentos os remove de qualquer pessoa que acesse o mesmo tipo de registro que você e que exiba a mesma visualização que você.
@@ -675,13 +676,12 @@ Para adicionar um agrupamento:
 
    O agrupamento é aplicado automaticamente à tabela e os registros são exibidos na linha de separação de agrupamento.
 
-   <!--
-    <div class="preview">
+   <div class="preview">
 
-    500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
+   500 registros são exibidos por padrão. Pode haver mais registros que pertencem aos agrupamentos visíveis que não são carregados por padrão. Continue a rolar a tela para carregar todos os registros.
 
-    </div>
-    -->
+   </div>
+
 
 1. (Opcional) Clique em **Adicionar condição** e repita as etapas acima para adicionar até três agrupamentos.
 

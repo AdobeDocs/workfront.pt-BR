@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ee702aeded88e330ec456a0e6b5cf1813bfb64e
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2873'
+source-wordcount: '2953'
 ht-degree: 3%
 ---
 # Criar e enviar solicitações
@@ -51,6 +51,10 @@ ht-degree: 3%
 <p>(NOTE: Linked to the UI - do not change/ remove; THIS IS NOW SPLIT IN THREE ARTICLES>> MAKE SURE THE TRANSITION TO THE OTHER TWO IS CLEAR SINCE THIS IS LINKED TO UI)</p>
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
+
+<span class="preview">As informações destacadas nesta página referem-se a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>
+
+<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 O trabalho planejado é representado na Adobe Workfront por projetos e tarefas. No entanto, você pode trabalhar em um ambiente em que o trabalho não planejado, na forma de solicitações, pode entrar a qualquer momento. O Workfront fornece um fluxo de trabalho para acomodar esse tipo de ambiente por meio do uso de Filas de solicitações.
 
@@ -158,7 +162,7 @@ Para criar uma solicitação no aplicativo Web do Workfront:
 
 {{step1-to-requests}}
 
-1. (Opcional e condicional) Selecione a configuração **Alternar para nova experiência** no canto superior direito da tela.
+1. (Opcional e condicional) Select a configuração **Alternar para a nova experiência** no canto superior direito da tela.
 
 1. (Condicional) Se você estiver usando a experiência de solicitação herdada, clique em **Nova solicitação** no canto superior direito da página.
 
@@ -169,13 +173,17 @@ Para criar uma solicitação no aplicativo Web do Workfront:
 
    A caixa **Nova solicitação** é aberta.
 
-1. (Condicional) Se você alternou para a nova experiência, selecione um dos caminhos ou formulários da fila de solicitações do Workfront ou clique na barra de pesquisa.
+1. (Condicional) Se você alternou para a nova experiência, siga um destes procedimentos:
 
-   Ao clicar na barra de pesquisa, uma lista suspensa é exibida mostrando primeiro as filas e os formulários usados mais recentemente. Selecione um na lista ou comece a digitar e selecione a fila ou o formulário quando ele for exibido.
+   * Select um dos caminhos ou formulários da fila de solicitações do Workfront
+   * Clique na caixa de diálogo na parte superior da página
+   * <span class="preview">No ambiente de Visualização, clique em **Solicitar** na caixa de conversa.</span>
 
-   >[!TIP]
-   >
-   >A lista inclui as filas de solicitações do Workfront e os formulários de solicitação do Workfront Planning
+     Quando você clica na caixa de diálogo, é exibida uma lista suspensa mostrando primeiro as filas e os formulários usados mais recentemente. Faça uma Select na lista ou comece a digitar e selecione a fila ou o formulário quando ele for exibido.
+
+     >[!TIP]
+     >
+     >A lista inclui as filas de solicitações do Workfront e os formulários de solicitação do Workfront Planning.
 
 1. (Condicional) Se você alternou para a nova experiência, selecione os grupos de tópicos e os tópicos da fila e continue atualizando o formulário.
 
@@ -234,7 +242,7 @@ Para criar uma solicitação no aplicativo Web do Workfront:
 
 1. No formulário **Nova solicitação**, siga um destes procedimentos:
 
-   * (Condicional) Selecione um rascunho disponível na mensagem de notificação exibida sob o campo Tipo de solicitação.
+   * (Condicional) Select um rascunho disponível da mensagem de notificação exibida no campo Tipo de solicitação.
 
      Esta área é exibida somente se você tiver salvado rascunhos antes sem enviá-los.
 

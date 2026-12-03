@@ -30,21 +30,21 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1009'
-ht-degree: 3%
+source-wordcount: '1272'
+ht-degree: 2%
 ---
 # Visão geral de acesso do Planejamento do Adobe Workfront
 
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">As informações destacadas nesta página referem-se a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>
+
+<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 >[!IMPORTANT]
 >
@@ -128,11 +128,17 @@ Você deve ter o seguinte acesso para usar o Workfront Planning:
    <tr>
    <td role="rowheader"><p>Modelo de layout</p></td>
    <td> 
-   <p>Os usuários e administradores do Planning Standard têm as áreas do Planning habilitadas por padrão.</p>
-   <p> Os usuários com uma licença de Workflow Light ou Colaborador do Planning devem receber um modelo de layout que inclua a opção Planning nas seguintes áreas:</p>
-   <ul><li>Menu principal</li>
-   <li>Painel esquerdo de projetos, portfólios e programas</li>
-   </ul>   
+   <p>No ambiente de produção:</p>
+   <ul><li>Os usuários e administradores do Workflow Standard têm as áreas do Planning habilitadas por padrão</li>
+   <li><p> Os usuários com uma licença de Workflow Light ou Colaborador devem receber um modelo de layout que inclui a opção Planejamento no Menu Principal e no painel esquerdo de projetos, portfólios e programas</li></ul>
+
+<div class="preview">
+
+<p>No ambiente de Pré-visualização:</p>
+   <ul><li>Os usuários e administradores do Planning Standard têm as áreas do Planning habilitadas por padrão</li>
+   <li><p> Os usuários com uma licença do Planning Light ou Colaborador devem receber um modelo de layout que inclua a opção Planejamento no Menu Principal e no painel esquerdo de projetos, portfólios e programas</li></ul>
+
+</div>
    </td>
   </tr>
  </tbody>
@@ -209,19 +215,43 @@ Para obter informações sobre como os tipos de licença afetam os níveis de pe
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.-->
 
-Os usuários padrão e os Administradores do sistema têm as áreas do Planning habilitadas por padrão nas seguintes áreas:
+Existem os seguintes cenários:
 
-* Menu principal
-* Painel esquerdo de projetos, portfólios ou programas
+* No ambiente de produção:
 
-O administrador do sistema deverá adicionar as áreas do Planning a você, se você tiver qualquer outra licença do Workfront e precisar contribuir para o trabalho do Workfront Planning.
+  * Os usuários com uma licença do Workflow Standard ou do Administrador do Sistema têm as áreas do Planning habilitadas por padrão nas seguintes áreas:
 
-O administrador pode adicionar a opção Planning às seguintes áreas modificando e atribuindo você a um modelo de layout:
+    * Menu principal
+    * Painel esquerdo de projetos, portfólios ou programas
 
-* Menu principal
-* Página de destino
-* Painel esquerdo para projetos, portfólios e programas
-* Pins
+  * Para todos os outros usuários licenciados do Workflow, o administrador do Workfront pode adicionar a opção Planning às seguintes áreas, modificando e atribuindo você a um modelo de layout:
+
+    * Menu principal
+    * Página de destino
+    * Painel esquerdo para projetos, portfólios e programas
+    * Pins
+
+<div class="preview">
+
+* No ambiente de Pré-visualização, sua licença do Workflow não determina seu acesso ao Planning. Em vez disso, os usuários a seguir podem ter o seguinte acesso ao Planning, dependendo de sua licença do Planning e de seus modelos de layout atribuídos:
+
+  * O acesso de todos os usuários ao Planning é determinado pelo modelo de layout atribuído. Se houver áreas do Planning incluídas no modelo de layout atribuído, eles acessarão o Planning, independentemente da licença do Planning.
+  * Se os usuários não tiverem um modelo de layout atribuído, o Workfront determinará quem tem acesso às áreas do Planning com base na licença do Planning:
+
+    * Os usuários com uma licença do Planning Standard ou do Administrador do Sistema têm as áreas do Planning habilitadas por padrão nas seguintes áreas:
+
+      * Menu principal
+      * Painel esquerdo de projetos, portfólios ou programas
+
+    * Todos os outros usuários licenciados pelo Planning não têm acesso ao Planning por padrão. Eles precisarão ser atribuídos a um modelo de layout que inclui acesso às seguintes áreas:
+
+      * Menu principal
+      * Página de destino
+      * Painel esquerdo para projetos, portfólios e programas
+      * Pins
+
+
+</div>
 
 Para adicionar ou remover áreas do Workfront Planning dos usuários da sua instância do Workfront:
 

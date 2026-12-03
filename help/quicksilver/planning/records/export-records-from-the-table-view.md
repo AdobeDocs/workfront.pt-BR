@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '470'
 ht-degree: 6%
 ---
 # Exportar registros da exibição de tabela
@@ -172,10 +172,10 @@ Considere o seguinte ao exportar a exibição de tabela:
 
 Para exportar informações da exibição de tabela ou de um tipo de registro:
 
-1. Vá para uma página de tipo de registro e clique em uma guia de exibição de tabela.
+1. Vá para uma página de tipo de registro e clique em uma exibição de tabela no menu suspenso exibição.
 1. Siga um destes procedimentos:
 
-   * Passe o mouse sobre o nome da guia de exibição de tabela, clique no menu **Mais** ![Mais menu](assets/more-menu.png) à direita do nome da exibição e clique em **Exportar**.
+   * Passe o mouse sobre o nome da exibição de tabela, clique no menu **Mais** ![Mais menu](assets/more-menu.png) à direita do nome da exibição e clique em **Exportar**.
 
    ![Mais menus em um modo de exibição](assets/view-more-menu-with-duplicate-option.png)
 
@@ -183,7 +183,7 @@ Para exportar informações da exibição de tabela ou de um tipo de registro:
 
    ![Botão Compartilhar com tipo de registro e opções de compartilhamento de exibição](assets/share-button-with-record-type-and-view-sharing-options.png)
 
-1. Selecione um dos seguintes formatos:
+1. Select em um dos seguintes formatos:
 
    * **Excel**
    * **CSV**
