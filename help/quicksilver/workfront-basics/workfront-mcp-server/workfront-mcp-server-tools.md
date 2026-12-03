@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: b836c42f007e31be8533e89cb0c2f3095c9ace9a
+source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
 workflow-type: tm+mt
-source-wordcount: '3801'
+source-wordcount: '3627'
 ht-degree: 3%
 ---
 
@@ -369,24 +369,27 @@ Requisito do produto: Workfront Workflow ou Workfront Planning.
 
 Requisito do produto: Todos os clientes
 
-### Quadros
+<!--
 
-| Título | Nome da ferramenta | O que faz | Ação |
+### Boards
+
+| Title | Tool name | What it does | Action |
 | --- | --- | --- | --- |
-| Obter painel | `boards_get_board` | Busca dados do quadro em diferentes níveis de detalhes. | Ler |
-| Obter cartão | `boards_get_card` | Busca um único cartão por ID de placa e ID de cartão. | Ler |
-| Criar cartão | `boards_create_card` | Cria um novo cartão em um quadro em uma determinada coluna. | Gravar |
-| Atualizar cartão | `boards_update_card` | Atualiza um cartão, incluindo campos escalares, movimentações, estado de arquivamento, tags, membros ou desconectando-o do Workfront. | Gravar |
-| Conectar cartão | `boards_connect_card` | Cria uma tarefa ou problema do Workfront e a vincula a um cartão. | Gravar |
-| Criar tag do painel | `boards_create_board_tag` | Cria uma nova tag no catálogo de tags de um quadro. | Gravar |
-| Criar item da lista de verificação | `boards_create_checklist_item` | Adiciona um item ou uma subtarefa da lista de verificação a um cartão. | Gravar |
-| Atualizar item da lista de verificação | `boards_update_checklist_item` | Atualiza o nome, a descrição, a data de vencimento, o status ou a estimativa de um item da lista de verificação. | Gravar |
-| Excluir item da lista de verificação | `boards_delete_checklist_item` | Exclui um item da lista de verificação de seu cartão principal. | Gravar |
-| Criar coluna | `boards_create_column` | Adiciona uma nova coluna simples a um quadro. | Gravar |
-| Atualizar coluna | `boards_update_column` | Renomeia uma coluna do quadro. | Gravar |
-| Excluir coluna | `boards_delete_column` | Exclui uma coluna de quadro, movendo cartões primeiro se necessário. | Gravar |
-| Criar quadro | `boards_create_board` | Cria um novo quadro básico, opcionalmente dentro de um espaço de trabalho. | Gravar |
+| Get board | `boards_get_board` | Fetches board data at varying detail levels. | Read |
+| Get card | `boards_get_card` | Fetches a single card by board ID and card ID. | Read |
+| Create card | `boards_create_card` | Creates a new card on a board in a given column. | Write |
+| Update card | `boards_update_card` | Updates a card, including scalar fields, moves, archive state, tags, members, or disconnecting it from Workfront. | Write |
+| Connect card | `boards_connect_card` | Creates a Workfront task or issue and links it to a card. | Write |
+| Create board tag | `boards_create_board_tag` | Creates a new tag in a board's tag catalog. | Write |
+| Create checklist item | `boards_create_checklist_item` | Adds a checklist item or subtask to a card. | Write |
+| Update checklist item | `boards_update_checklist_item` | Updates a checklist item's name, description, due date, status, or estimate. | Write |
+| Delete checklist item | `boards_delete_checklist_item` | Deletes a checklist item from its parent card. | Write |
+| Create column | `boards_create_column` | Adds a new plain column to a board. | Write |
+| Update column | `boards_update_column` | Renames a board column. | Write |
+| Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
+| Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
+-->
 
 ### Painéis de tela
 
