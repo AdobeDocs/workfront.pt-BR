@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
+source-wordcount: '1642'
 ht-degree: 9%
 ---
 # Configurar preferências do sistema
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -95,7 +97,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 1. No painel esquerdo, clique em **Sistema** > **Preferências**.
 
-1. Selecione qualquer um dos campos a seguir para estabelecer as configurações de sua organização:
+1. Select qualquer um dos campos a seguir para estabelecer as configurações de sua organização:
 
    <table style="table-layout:auto"> 
     <col> 
@@ -162,6 +164,10 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
       <td><p>Permite escolher se força os usuários a inserir informações em campos obrigatórios ao editar objetos em massa.</p> <p>Quando essa opção é selecionada, os campos obrigatórios devem ter valores antes de salvar no modo de edição em massa. Se o campo obrigatório não tiver um valor para pelo menos um objeto selecionado em massa, não será permitido salvar.</p> <p>Quando essa opção não está selecionada, os campos obrigatórios só são aplicados quando um usuário modifica o campo. Se um campo não for modificado, será tratado como opcional e não validado.</p></td>
      </tr>
      <tr>
+      <td><span class="preview">Habilitar lógica de exibição avançada na edição em massa</span></td>
+      <td><span class="preview"><p>Permite escolher se a lógica de exibição avançada deve ser aplicada ao editar objetos em massa. (Observe que a opção se aplica somente à lógica de exibição avançada. Sua organização deve estar em um pacote do Workflow Prime ou superior para ter acesso a esse tipo lógico.)</p> <p>Quando essa opção é selecionada, a lógica de exibição avançada é avaliada e aplicada durante a edição de objetos em massa. A visibilidade e o comportamento dos campos são controlados dinamicamente com base nas regras e condições configuradas.</p> <p>Quando essa opção não está selecionada, a lógica não é aplicada aos campos em objetos selecionados em massa.</p></span></td>
+     </tr>
+     <tr>
       <td role="rowheader">Nível de acesso para usuários criados no Admin Console</td>
       <td>Permite escolher um nível de acesso padrão a ser atribuído automaticamente aos usuários criados no Workfront por meio da Adobe Admin Console. Se você não definir um padrão, esses usuários continuarão a receber um nível de acesso de Colaborador ou Solicitante. Os níveis de acesso de Administrador do Sistema e Usuário Externo não estão disponíveis como padrão e essa configuração não está disponível para organizações que têm o Workfront Planning como um produto independente.<p><b>OBSERVAÇÃO</b>: não é possível excluir um nível de acesso enquanto ele estiver definido como padrão. Para excluir o nível de acesso padrão, selecione primeiro um nível de acesso padrão diferente.</p></td>
      </tr>
@@ -172,7 +178,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
       <ul><li><b>Padrão</b>: escolher o armazenamento herdado do Workfront ou o armazenamento na nuvem do Adobe</li>
       <li><b>Permitir que os usuários selecionem o provedor de armazenamento</b>: permite que os usuários escolham entre os dois tipos de armazenamento ao criar objetos Workfront.</li>
       <li><b>Aplica-se a</b>: escolha se as configurações padrão se aplicam a toda a organização ou a grupos específicos</li>
-      <li><b>Selecionar portfólios para converter em armazenamento na nuvem do Adobe</b>: selecione portfólios que você deseja converter automaticamente do armazenamento herdado do Workfront para o armazenamento na nuvem do Adobe. Os portfólios são convertidos quando você salva as Preferências do sistema.</li></ul>     
+      <li><b>Portfólios do Select a serem convertidos para o Adobe Cloud Storage</b>: portfólios do Select que você gostaria de converter automaticamente do armazenamento herdado do Workfront para o Adobe Cloud Storage. Os portfólios são convertidos quando você salva as Preferências do sistema.</li></ul>     
     Para obter mais informações sobre o Adobe Cloud Storage, consulte <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md">Habilitar o Adobe Cloud Storage para sua organização</a>.</td></tr>
     <tr> 
       <td role="rowheader">Selecionar portfólios para converter no armazenamento em nuvem da Adobe </td> 
