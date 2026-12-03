@@ -32,12 +32,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4dfc527b7be90a1d9cba77bad4fa0bf79ea6f50a
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '531'
 ht-degree: 12%
 ---
 # Personalizar páginas fixadas usando um modelo de layout
+
+{{preview-fast-release-general}}
 
 Em um modelo de layout, você pode fixar as páginas que deseja que os usuários sempre tenham disponíveis na parte superior do Adobe Workfront. Elas podem ser páginas acessadas por meio do ![ícone do menu principal](assets/main-menu-icon-left-nav.png) ou painéis.
 
@@ -88,7 +90,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 1. No menu suspenso exibido, siga um destes procedimentos:
 
-   * Selecione entre as seguintes áreas:
+   * Select das seguintes áreas:
 
      * Calendários
      * Painéis
@@ -109,6 +111,11 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
      * Usuários
      * Blueprints
      * Em Planejamento
+     * <span class="preview">Aplicativo personalizado</span>
+
+     >[!NOTE]
+     >
+     > <span class="preview">Aplicativos personalizados devem ser criados separadamente antes de serem disponibilizados como opções do Menu Principal. Para obter mais informações, consulte [Criar um aplicativo personalizado para o Workfront com o Adobe App Builder](/help/quicksilver/app-builder/app-builder.md).</span>
 
      >[!IMPORTANT]
      >
@@ -120,18 +127,21 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
      >
      >* Para obter informações sobre o Workfront Planning, consulte [Introdução ao Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
-   * Clique em **Adicionar um painel**
-     * Digite um nome descritivo no campo <!--**Quick link name**-->**Nome personalizado**
-     * Selecione um painel no **Adicionar um painel** campo <!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now -->
+   * Clique em **Adicionar um painel**.
+     * Digite um nome descritivo no campo **Nome do link rápido**.
+     * Select o tipo de painel e escolha um painel.
      * Clique em **Adicionar**.
 
 1. Repita a etapa anterior para fixar quaisquer outras páginas.
 
-1. (Opcional) Para mover um pino, passe o mouse sobre o pino e clique no ícone do menu Mais ![ícone Mais](assets/more-icon.png) ao lado do nome do pino e clique em **Mover para a esquerda** ou **Mover para a direita** para deslocar o pino na direção escolhida ou clique em **Mover para a frente** para deslocar o pino para a posição mais à esquerda.
+1. (Opcional) Para renomear, reordenar e remover as páginas fixadas:
 
-1. (Opcional) Para renomear um pino, passe o mouse sobre o pino e clique no ícone do menu Mais ![ícone Mais](assets/more-icon.png) ao lado do nome do pino e clique em **Renomear pino**. Digite um novo nome e clique em **Salvar**.
+   1. Clique no ícone do menu Mais ![ícone Mais](assets/more-icon.png) na linha de marcadores e selecione **Gerenciar marcadores**.
+   1. Na caixa **Gerenciar Pins**, siga um ou mais destes procedimentos:
 
-1. (Opcional) Para excluir um pino, passe o mouse sobre o pino e clique no ícone de menu Mais ![ícone Mais](assets/more-icon.png) ao lado do nome do pino e clique em **Remover pino**.
+      * Clique no ícone **Editar** para renomear uma página fixada. Digite o novo nome e clique no ícone de marca de seleção para confirmar.
+      * Arraste e solte as páginas fixadas na ordem em que deseja que elas apareçam.
+      * Clique no ícone **Excluir** para remover uma página fixada da lista.
 
 1. Continue personalizando o modelo de layout. Você pode clicar em **Aplicar** a qualquer momento para salvar seu progresso.
 
