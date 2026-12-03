@@ -25,12 +25,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d2f7cb46001ac260801ef28a0d0e936249cc1cfa
+source-git-commit: 6160084b5c3bafd50c86fe70b40bc02b184b0553
 workflow-type: tm+mt
-source-wordcount: '938'
-ht-degree: 5%
+source-wordcount: '1085'
+ht-degree: 4%
 ---
 # Configurar taxas de câmbio
+
+{{preview-fast-release-general}}
 
 <!--
 <p data-mc-conditions="QuicksilverOrClassic.Draft mode">*** DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH THE CONTEXT SENSITIVE HELP LINKS. **</p>
@@ -105,7 +107,13 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
      >
      >A moeda padrão sempre aparece primeiro na lista, independentemente de como a lista é classificada.
 
-1. (Opcional) Para excluir uma moeda, marque a caixa de seleção ao lado do nome da moeda e selecione **Excluir** na barra de ações na parte inferior da tela. Não é possível excluir a moeda padrão.
+1. <span class="preview">(Opcional) Para desativar o uso de uma moeda em taxas de câmbio, marque a caixa de seleção ao lado do nome da moeda, selecione **Desativar** na barra de ações na parte inferior da tela e clique em **Desativar** na caixa de confirmação. Não é possível desativar a moeda padrão.</span>
+
+   <span class="preview">Desativar uma moeda em vez de excluí-la permite que você a ative novamente mais tarde. As moedas desativadas não são exibidas em listas e uma moeda desativada não pode ser definida como a moeda padrão em um projeto. Se um projeto for definido com a moeda e a taxa de câmbio antes da desativação, a moeda permanecerá no projeto.</span>
+
+   <span class="preview">Uma moeda desativada mostra a caixa **Ativo** como desmarcada. Para reativar a moeda, marque a caixa de seleção ao lado do nome da moeda, selecione **Ativar** na barra de ações na parte inferior da tela e clique em **Ativar** na caixa de confirmação.</span>
+
+1. (Opcional) Para excluir uma moeda, marque a caixa de seleção ao lado do nome da moeda, selecione **Excluir** na barra de ações na parte inferior da tela e clique em **Excluir** na caixa de confirmação. Não é possível excluir a moeda padrão.
 
 ## Definir datas de efetivação nas taxas de câmbio de uma moeda
 
@@ -122,7 +130,7 @@ As datas de efetivação das taxas de câmbio de uma moeda são configuradas de 
 {{step-1-to-setup}}
 
 1. Clique em **Preferências do Projeto** > **Taxas de Câmbio**.
-1. Selecione uma moeda na lista e clique em **Gerenciar datas** na barra de ações.
+1. Select uma moeda na lista e clique em **Gerenciar datas** na barra de ações.
 1. Na caixa de diálogo de **(nome da moeda) taxas em vigor de data**, escolha uma **Data Final** para a taxa de câmbio atual.
 
    Ou
