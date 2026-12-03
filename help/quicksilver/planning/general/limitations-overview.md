@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '653'
+source-wordcount: '652'
 ht-degree: 4%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -80,7 +80,7 @@ A tabela a seguir mostra os limites para quantos objetos você pode criar no Wor
 | <span class="preview">Número de campos de pesquisa de texto longo por tipo de registro</span> | 5 |
 | <span class="preview">Número de caracteres no valor de uma única célula de campo de pesquisa de texto longo (na exibição de tabela)</span> | 50.000 caracteres |
 | <span class="preview">Número de espaços de trabalho para os quais um tipo de registro global pode ser importado </span> | 100 |
-| <span class="preview">Número de campos que um tipo de registro global pode ter </span> | <span class="preview">500 no espaço de trabalho original primário <br> 100 campos locais em todos os outros espaços de trabalho secundários</span> |
+| <span class="preview">Número de campos que um tipo de registro global pode ter </span> | <span class="preview">500 no espaço de trabalho original primário <br> 100 campos locais em um espaço de trabalho secundário</span> |
 
 
 

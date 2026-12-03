@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '3776'
+source-wordcount: '3755'
 ht-degree: 4%
 ---
 
@@ -252,24 +252,22 @@ Requisito do produto: Workfront Planning
 
 <div class="preview">
 
-### Calendário de planejamento
-
-As ferramentas se referem aos feriados regionais e aos eventos personalizados do Planning na seção Datas e horas da Configuração.
+### Calendários de datas e horas para Planejamento de feriados regionais e eventos personalizados
 
 | Título | Nome da ferramenta | O que faz | Ação |
 | ------- | ----------- | -------------- | -------- |
-| Lista de calendários | planning_get_calendar_list | Retorna a lista de calendários. | Ler |
-| Localizar países com um calendário de feriados | planning_get_Holiday_countries | Retorna os países disponíveis para calendários de feriados. | Ler |
-| Visualizar feriados | planning_preview_feriados | Visualiza feriados antes de serem adicionados a um calendário. | Ler |
-| Localizar feriados | planning_get_calendar_feriados | Retorna os feriados de um calendário. | Ler |
-| Localizar linha do tempo do calendário | planning_get_calendar_timeline | Retorna a linha do tempo de um calendário. | Ler |
-| Pesquisar eventos do calendário | planning_search_calendar_events | Procura eventos em um calendário. | Ler |
-| Criar um calendário | planning_create_calendar | Cria um calendário. | Gravar |
-| Atualizar um calendário | planning_update_calendar | Atualiza um calendário. | Gravar |
-| Excluir um calendário | planning_delete_calendar | Exclui um calendário. | Gravar |
-| Criar eventos de calendário | planning_create_calendar_events | Cria um ou mais eventos de calendário. | Gravar |
-| Atualizar eventos do calendário | planning_update_calendar_event | Atualiza um evento de calendário. | Gravar |
-| Excluir eventos do calendário | planning_delete_calendar_events | Exclui um ou mais eventos do calendário. | Gravar |
+| Lista de calendários | `planning_get_calendar_list` | Retorna a lista de calendários. | Ler |
+| Localizar países com um calendário de feriados | `planning_get_holiday_countries` | Retorna os países disponíveis para calendários de feriados. | Ler |
+| Visualizar feriados | `planning_preview_holidays` | Visualiza feriados antes de serem adicionados a um calendário. | Ler |
+| Localizar feriados | `planning_get_calendar_holidays` | Retorna os feriados de um calendário. | Ler |
+| Localizar linha do tempo do calendário | `planning_get_calendar_timeline` | Retorna a linha do tempo de um calendário. | Ler |
+| Pesquisar eventos do calendário | `planning_search_calendar_events` | Procura eventos em um calendário. | Ler |
+| Criar um calendário | `planning_create_calendar` | Cria um calendário. | Gravar |
+| Atualizar um calendário | `planning_update_calendar` | Atualiza um calendário. | Gravar |
+| Excluir um calendário | `planning_delete_calendar` | Exclui um calendário. | Gravar |
+| Criar eventos de calendário | `planning_create_calendar_events` | Cria um ou mais eventos de calendário. | Gravar |
+| Atualizar eventos do calendário | `planning_update_calendar_event` | Atualiza um evento de calendário. | Gravar |
+| Excluir eventos do calendário | `planning_delete_calendar_events` | Exclui um ou mais eventos do calendário. | Gravar |
 
 </div>
 

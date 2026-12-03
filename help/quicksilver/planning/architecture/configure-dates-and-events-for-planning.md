@@ -5,9 +5,9 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1376'
+source-wordcount: '1495'
 ht-degree: 6%
 ---
 <!--add to TOC-->
@@ -133,13 +133,17 @@ Dependendo do ambiente acessado, a configuração de trimestres personalizados, 
 
 1. (Opcional e condicional) Para exibir trimestres e semanas personalizados no Workfront Planning, vá para uma página de tipo de registro e abra uma exibição de linha do tempo. A exibição mostra os novos trimestres e semanas personalizados.
 
+   >[!TIP]
+   >
+   >Se você apenas as configurou, talvez precise atualizar a página.
+
+
    Para obter informações, consulte [Gerenciar a exibição da linha do tempo](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 
    >[!IMPORTANT]
    >
    > Não é possível salvar trimestres personalizados se houver lacunas ou sobreposições entre os trimestres.
    >![Trimestres personalizados com aviso de sobreposição](assets/custom-quarters-with-overlap-warning-red-outline.png)
-   >Intervalos e sobreposições entre os trimestres são permitidos somente para [!DNL Workfront] clientes.
 
    <!--
     1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
@@ -174,6 +178,8 @@ Além de trimestres e semanas personalizados, você pode adicionar eventos e fer
 #### Configurar trimestres personalizados
 
 1. Comece configurando **Datas e eventos** conforme descrito acima, em seguida, clique em **Trimestres personalizados**.
+
+   ![Trimestres personalizados para o Planning](assets/custom-quarters-in-setup-dates-and-times-for-planning.png)
 
 1. Digite um nome para o trimestre personalizado. Por exemplo, &quot;T1 fiscal de 2021&quot;.
 1. Datas de início e término do Select para o trimestre personalizado.
@@ -221,11 +227,14 @@ Além de trimestres e semanas personalizados, você pode adicionar eventos e fer
 
    ![Feriados regionais na Configuração](assets/regional-holidays-in-setup.png)
 
-1. Comece digitando o nome de um país na caixa de pesquisa **Calendários não selecionados** e clique no ícone + para adicioná-lo à lista Calendários selecionados.
+1. Comece digitando o nome de um país na caixa de pesquisa **Calendários não selecionados** e clique no ícone + para adicioná-lo à lista **Calendários selecionados** ou selecione feriados individuais para adicionar ao calendário.
 
-   Na visualização do calendário à direita, você começa a ver feriados associados a esse calendário.
+   Na visualização do calendário à direita, você começa a ver os feriados associados ao calendário ou feriados escolhidos.
 
    O Workfront configura os calendários disponíveis e eles não podem ser editados.
+1. (Opcional) Expanda um dos calendários selecionados e desmarque os feriados que você não deseja incluir.
+
+   O calendário é salvo automaticamente.
 
 1. Vá para **Menu Principal** > **Planejamento** > um espaço de trabalho > um tipo de registro > um modo de exibição de linha do tempo para exibir a seção **Feriados e eventos** na parte superior do modo de exibição de linha do tempo. Você deve selecionar para exibir esta seção nas **Configurações** do seu modo de exibição.
 
@@ -246,8 +255,13 @@ Além de trimestres e semanas personalizados, você pode adicionar eventos e fer
      >O calendário de Eventos personalizados está disponível por padrão, mas um administrador pode renomeá-lo.
    * No **menu suspenso**, selecione outro calendário ou clique em **Novo calendário de eventos** para criar um. Adicione um **Nome** e clique em **Criar**.
    * Clique em **Carregar arquivo** para adicionar um arquivo CSV, Excel ou iCalendar (.ics) que contenha seus eventos.
+   * Clique duas vezes em um dia no calendário para abrir a caixa **Novo evento** e adicionar um evento personalizado, escolha um **Nome**, um **Calendário de eventos**, uma **Cor**, uma **Data de início** e uma **Data de término** para salvá-lo.
 
    Na visualização do calendário à direita, você começa a ver os eventos do calendário selecionado.
+
+   O calendário é salvo automaticamente.
+1. (Opcional) Para remover um evento do calendário, passe o mouse sobre o nome do evento na lista à esquerda do calendário, em seguida, clique em **Mais** > **Excluir**. O evento é removido imediatamente do calendário e não pode ser recuperado.
+
 1. Vá para **Menu Principal** > **Planejamento** > um espaço de trabalho > um tipo de registro > um modo de exibição de linha do tempo para exibir a seção **Feriados e eventos** na parte superior do modo de exibição de linha do tempo. Você deve selecionar para exibir esta seção nas **Configurações** do seu modo de exibição.
 
    Para obter informações, consulte [Gerenciar a exibição da linha do tempo](/help/quicksilver/planning/views/manage-the-timeline-view.md).

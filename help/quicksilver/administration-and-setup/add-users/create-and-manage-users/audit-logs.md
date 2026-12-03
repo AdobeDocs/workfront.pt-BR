@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
+source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
 workflow-type: tm+mt
-source-wordcount: '1537'
+source-wordcount: '1589'
 ht-degree: 3%
 ---
 # Visão geral dos logs de auditoria
@@ -80,6 +80,7 @@ Os seguintes campos são registrados em cada entrada do log de auditoria:
 
 ## Tipos de log de auditoria e as ações que os acionam
 
+* [Todos os tipos de log](#all-log-types)
 * [Nível de Acesso](#access-level)
 * [Perfis comerciais](#business-profiles)
 * [Regras de negócios](#business-rules)
@@ -98,6 +99,20 @@ Os seguintes campos são registrados em cada entrada do log de auditoria:
 * [Preferências de tarefas e problemas](#tasks-issues-preferences)
 * [Usuário](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### Todos os tipos de log
+
+Os logs de auditoria registram o seguinte:
+
+* Um login bem-sucedido
+* Um logout explícito
+* Um evento de logon com falha processado pela Workfront, incluindo eventos recebidos de seu serviço de autenticação após a integração do Adobe Admin Console.
+
+A cobertura depende do fluxo de autenticação. Esses logs não são um registro completo de falhas nas tentativas de autenticação do Adobe IMS ou do provedor de identidade externo, e nem toda expiração ou encerramento de sessão é necessariamente registrado.
+
+As entradas não distinguem o navegador da atividade móvel e não representam necessariamente um novo logon interativo.
+
+Quando um administrador do Workfront usa Fazer logon como, a entrada de auditoria de logon resultante exibe Sistema no campo Nome do usuário em vez do nome de um usuário individual. A atribuição do sistema também é usada para outros eventos de contexto do sistema e não identifica, por si só, uma ação Fazer logon como.
 
 ### Nível de acesso {#access-level}
 
@@ -277,21 +292,29 @@ O sistema gera uma entrada de log de auditoria Funções de trabalho quando um u
 
 Para obter mais informações sobre como configurar funções de trabalho, consulte [Criar e gerenciar funções de trabalho](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
-### Tentativa de login {#login-attempt}
-
-<!--Delete me October 2026-->
-
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+
+### Login Attempt {#login-attempt}
+
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
 -->
 
-O sistema gera uma entrada de log de auditoria de Tentativa de login quando um usuário executa uma das seguintes ações:
+<!--
+Old note for this section:
+Delete me October 2026
+-->
 
-* Faz logon, logout ou falha em uma tentativa de logon no Workfront (em um navegador e no aplicativo móvel)
-* Faz logon, logout ou falha em uma tentativa de logon em qualquer integração do Workfront (como Workfront para Slack)
-* Faz logon ou logout da API do Workfront
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
-Os logs de tentativa de logon não registram quando um administrador do Workfront usa o recurso &quot;Login como&quot;.
+The system generates a Login Attempt audit log entry when a user does one of the following actions:
+
+* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
+* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
+* Logs in or logs out of the Workfront API
+
+Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -301,6 +324,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### Prioridade {#priority}
 

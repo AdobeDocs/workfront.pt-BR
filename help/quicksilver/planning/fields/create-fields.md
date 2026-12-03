@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '6309'
+source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=pt-BR ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -561,7 +561,7 @@ Os tipos de campo Porcentagem capturam informações em um formato de número se
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro.
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 casas decimais.
-   * **Permitir números negativos**: selecione esta opção se desejar permitir valores percentuais negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir números negativos**: Select esta opção se desejar permitir valores percentuais negativos neste campo. Essa opção não está selecionada por padrão.
 
      >[!NOTE]
      >
@@ -612,14 +612,14 @@ Os tipos de campo Moeda capturam as informações em um formato de número prece
      * **Cobrança**: se eles tiverem **Exibir Taxas de Cobrança**, poderão ver o campo; se eles tiverem **Editar Taxas de Cobrança**, poderão editar os valores do campo.
      * **Custo**: se eles tiverem **Exibir Taxas de Custo**, poderão ver o campo; se eles tiverem **Editar Taxas de Custo**, poderão editar os valores do campo.
 
-     >[!NOTE]
-     >
-     >Somente os campos do tipo Moeda exigem permissões para Dados financeiros. Para obter informações, consulte [Conceder acesso a dados financeiros](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
-
-
    </div>
 
-   * **Permitir números negativos**: Select esta opção se desejar permitir valores de moeda negativos neste campo. Essa opção não está selecionada por padrão.
+   >[!NOTE]
+   >
+   ><span class="preview">Somente campos do tipo Moeda exigem permissões para Dados Financeiros. Para obter informações, consulte [Conceder acesso a dados financeiros](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>
+
+
+   * **Permitir números negativos**: selecione esta opção se desejar permitir valores de moeda negativos neste campo. Essa opção não está selecionada por padrão.
    * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
    >[!NOTE]
@@ -686,7 +686,7 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
    >
    >* Você pode fazer referência a um campo que esteja a até 4 campos (e objetos) de distância do tipo de registro atual. Por exemplo, se você estiver criando um campo de fórmula para um tipo de registro Atividade (1) e a Atividade estiver conectada ao tipo de registro Campanha (2) que está conectado a um Projeto Workfront (3), poderá fazer referência ao campo Orçamento do projeto (4) na fórmula que está sendo criada para o tipo de registro Atividade.
    >
-   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Opcional) Clique em **Maximizar** para abrir a caixa Fórmula em uma área maior.
@@ -716,6 +716,9 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
      >
      >Se o resultado da fórmula não corresponder ao formato selecionado, o campo mostrará uma mensagem de erro onde ele é exibido.
 
+1. 
+   * Atualize o campo **Acesso ao campo** para indicar as permissões que você deseja que outros usuários tenham para esse campo.
+
 1. Clique em **Criar**.
 
    O novo campo de fórmula é adicionado como uma coluna ao tipo de registro e seus valores podem ser associados a registros.
@@ -741,7 +744,7 @@ Você pode usar o tipo de campo Pessoas para adicionar um usuário a um registro
 1. Adicione as seguintes informações na guia **Novo campo**:
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro.
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   * **Permitir vários valores**: Select esta opção se desejar permitir que os usuários adicionem mais de um usuário neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir vários valores**: selecione esta opção se desejar permitir que os usuários adicionem mais de um usuário neste campo. Essa opção não está selecionada por padrão.
 
    >[!NOTE]
    >
@@ -844,7 +847,7 @@ Você pode usar o tipo de campo Data da última modificação para adicionar a d
 
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro. <!--this might change and they might prepopulate it with "Created date"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   * **Formato de Data**: Select dos seguintes formatos:
+   * **Formato de Data**: selecione um dos seguintes formatos:
 
      * **Localidade**: corresponde à localidade do seu navegador.
      * **Padrão**: 16/05/2023
