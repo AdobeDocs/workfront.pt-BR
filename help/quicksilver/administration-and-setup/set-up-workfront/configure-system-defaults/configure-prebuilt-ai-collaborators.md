@@ -6,12 +6,18 @@ description: Como administrador do Adobe Workfront, você pode configurar Colabo
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: c95c5a71a2706d4ddbf3e53a579b348bd072a04e
+source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 7%
+source-wordcount: '721'
+ht-degree: 4%
 ---
 # Configurar colaboradores de IA pré-criados
+
+<!--
+becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
+-->
+
+<div class="preview">As informações destacadas nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
 
 ## Visão geral
 
@@ -48,15 +54,31 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 +++
 
+<!--
+becky check me: Updated the steps below for the new Add Collaborator page. Confirm that the Adobe Native cards and the Ready to use toggles are how an administrator turns on a prebuilt collaborator, and confirm the Ready to use list.
+-->
+
 ## Pré-requisitos
 
 Sua organização deve ter o Adobe CX Coworker habilitado. Para obter mais informações, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 ## Configurar um colaborador de IA pré-criado
 
+### No ambiente de produção
+
 Você configura um Colaborador de IA pré-criado ao configurar um Agente de trabalho. Na área **Escolher origem do agente**, selecione **Adobe Nativo** e selecione o Colaborador pré-criado que deseja usar na lista abaixo.
 
-Para obter as etapas completas, consulte [Configurar um Agente de Trabalho no Workfront](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront).
+Para obter as etapas completas, consulte [Configurar um Agente de Trabalho no ambiente de Produção](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront).
+
+### No ambiente de Pré-visualização
+
+<div class="preview">
+
+Você ativa um Colaborador de IA pré-criado na página **Adicionar Colaborador**. Em **Colaboradores Nativos da Adobe**, clique no colaborador que você deseja configurar, como o **Coordenador de entrada** ou o **CX Coworker**. Alguns colaboradores pré-criados estão listados em **Pronto para uso**, onde você os ativa com um botão de alternância.
+
+Para obter as etapas das áreas Detalhes e Acionadores, consulte [Configurar um colaborador no ambiente de Visualização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
+
+</div>
 
 Depois que o Collaborator é configurado, os usuários podem atribuí-lo a tarefas ou problemas. Para obter mais informações, consulte [Usar Agentes de Trabalho](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md).
 
@@ -77,38 +99,47 @@ O Coordenador de entrada verifica os detalhes, formulários personalizados e ane
 >Você pode atribuir o Coordenador de entrada a uma regra de roteamento quando a regra for criada, mas não pode atribuí-la posteriormente.
 
 <!--
-### Context Carrier {#context-carrier}
+becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
+1. The four collaborators and their descriptions. The descriptions come from the Add Collaborator page cards, combined with earlier source descriptions.
+2. The Requirement lines. They came from earlier sources (Context Carrier, Production Specialist, Version Comparer, Metadata Manager). Confirm they are still accurate.
+3. The Context Summarizer was called Context Carrier and Campaign Summarizer in earlier sources. Confirm that they are the same collaborator.
+4. The steps for turning on and using each collaborator are not documented yet (the previous "Steps to be added" placeholders were removed from the visible text). The only information is that you turn each one on with a toggle on the Add Collaborator page.
+5. Whether more Ready to use collaborators display below the screenshot, such as the Resource PTO Detector (still commented out below).
+-->
 
-The Context Carrier keeps brief information flowing downstream so that context doesn't get scattered. It helps campaign managers and project managers keep the project team current without writing reports.
+## Pronto para usar os colaboradores de IA
 
-Requirements: A Workfront project and a Workfront Planning project must be connected to a Planning record. The Context Carrier must be triggered to run.
+<div class="preview">
 
-Steps to be added.
+Os seguintes colaboradores de IA estão prontos para uso. Na página **Adicionar Colaborador**, na área **Pronto para usar**, ative o botão de alternância para o colaborador que deseja usar.
 
-### Production Specialist {#production-specialist}
+### Summarizer de contexto {#context-summarizer}
 
-The Production Specialist produces images in every size you need, so designers don't have to resize them manually.
+O Context Summarizer resume uma campanha e publica o resumo como uma atualização em seus projetos conectados. Ele mantém informações breves fluindo downstream para que o contexto não seja espalhado. Isso ajuda os gerentes de campanha e os gerentes de projeto a manterem a equipe de projeto atualizada sem escrever relatórios.
 
-Requirement: Users must assign the Production Specialist to a task or issue.
+Requisitos: Um projeto do Workfront e um projeto do Workfront Planning devem estar conectados a um registro do Planning. O Context Summarizer deve ser acionado para execução.
 
-Steps to be added.
+### Especialista de produção {#production-specialist}
 
-### Version Comparer {#version-comparer}
+O Especialista em produção produz imagens em todos os tamanhos necessários, portanto, os designers não precisam redimensioná-las manualmente. Ele cria versões redimensionadas nos tamanhos das listas de tarefas e pergunta antes de fazer upload delas.
 
-The Version Comparer compares versions of a document so project teams can move content faster instead of spotting differences by hand.
+Requisito: Os usuários devem atribuir o Especialista de produção a uma tarefa ou problema.
 
-Requirement: The document must have more than one version.
+### Comparador de versão {#version-comparer}
 
-Steps to be added.
+O Comparador de versões compara duas versões de um documento para que as equipes de projeto possam mover o conteúdo mais rapidamente, em vez de detectar diferenças manualmente. Ele comenta com um breve resumo do que mudou.
 
-### Metadata Manager {#metadata-manager}
+Requisito: O documento deve ter mais de uma versão.
 
-The Metadata Manager helps marketing teams find, tag, and label documents while work is in progress instead of later in the process.
+### Gerenciador de metadados {#metadata-manager}
 
-Requirement: The Metadata Manager is available when you upload a document. Users must trigger it from the toolbar.
+O Gerenciador de metadados ajuda as equipes de marketing a localizar, marcar e rotular documentos enquanto o trabalho está em andamento, em vez de posteriormente. Ele sugere metadados de imagem pesquisáveis e pergunta antes de aplicá-los.
 
-Steps to be added.
+Requisito: o Gerenciador de metadados está disponível ao fazer upload de um documento. Os usuários devem acioná-lo na barra de ferramentas.
 
+</div>
+
+<!--
 ### Resource PTO Detector {#resource-pto-detector}
 
 The Resource PTO Detector helps project teams make sure delivery isn't affected by time off, by identifying tasks assigned to people who are out of office.
@@ -116,8 +147,4 @@ The Resource PTO Detector helps project teams make sure delivery isn't affected 
 Requirements: Tasks must be assigned, and PTO must be logged in Workfront.
 
 Steps to be added.
-
-### Campaign Summarizer {#campaign-summarizer}
-
-Description and steps to be added.
 -->
