@@ -17,18 +17,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 4%
+source-wordcount: '973'
+ht-degree: 3%
 ---
 
 # Definir permissões padrão para registros
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">As informações destacadas nesta página referem-se a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>\
+<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 {{planning-important-intro}}
 
@@ -104,6 +102,11 @@ Considere o seguinte ao configurar as permissões de registro padrão:
 
 ## Configurar permissões de registro padrão para um espaço de trabalho
 
+>[!IMPORTANT]
+>
+><span class="preview">Não é mais possível configurar permissões de registro padrão para um espaço de trabalho no ambiente de Visualização.</span>
+
+
 1. Ir para um espaço de trabalho > **Mais** menu ![Mais menu](assets/more-menu.png) > **Configurações** > **Tipos de registros**.
 
    ![Área de configurações de tipos de registros do Workspace](assets/workspace-record-types-settings-area.png)
@@ -129,6 +132,10 @@ Considere o seguinte ao configurar as permissões de registro padrão:
 
 ## Configurar permissões de registro padrão para um tipo de registro
 
+Dependendo do ambiente usado para acessar registros, a configuração das permissões de registro padrão para um tipo de registro é diferente.
+
+### Configurar permissões de registro padrão para um tipo de registro na Produção
+
 1. Ir para um tipo de registro > **Mais** menu ![Mais menu](assets/more-menu.png) > **Configurações** > **Configurações de registro**.
 
    ![Guia Configurações de registro na área Configurações de tipo de registro](assets/record-settings-tab-in-record-type-settings-area.png)
@@ -146,3 +153,27 @@ Considere o seguinte ao configurar as permissões de registro padrão:
    >* Você só pode selecionar entidades que já tenham permissões do Contribute ou do Manage para o tipo de registro.
 
    As alterações são salvas automaticamente. Depois de salva, a regra entra em vigor imediatamente e se aplica automaticamente a todos os registros criados para esse tipo de registro a partir de agora.
+
+
+<div class="preview">
+
+### Configurar permissões de registro padrão para um tipo de registro na Visualização
+
+1. Ir para um tipo de registro > **Mais** menu ![Mais menu](assets/more-menu.png) > **Configurações** > **Configurações de registro**.
+
+   ![Guia Configurações de registro na área Configurações de tipo de registro](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. Select **Todos com acesso ao tipo de registro podem exibir** no menu suspenso de permissões, para conceder a todos acesso para exibir todos os registros neste tipo de registro.
+1. (Opcional) Desmarque a configuração **Desativado** para **Permissões herdadas** do tipo de registro. Nenhum usuário herdará permissões do tipo de registro quando esta opção for desmarcada.
+
+   Os criadores de registros sempre têm permissões para gerenciar seus registros.
+
+1. No menu suspenso de permissões, selecione **Somente pessoas convidadas podem acessar** e, em seguida, adicionar usuários, grupos, equipes, funções ou empresas no campo **Pessoas da Select**.
+1. Ajuste as permissões para cada entidade adicionada.
+
+   >[!NOTE]
+   >
+   >O criador do registro é sempre incluído e não pode ser removido.
+
+   As alterações são salvas automaticamente. Depois de salva, a regra entra em vigor imediatamente e se aplica automaticamente a todos os registros criados para esse tipo de registro a partir de agora.
+
+</div>

@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fb5bc6f0563c8009b4b4496ffceef621c89c660c
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '598'
+source-wordcount: '653'
 ht-degree: 4%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -51,9 +51,10 @@ A tabela a seguir mostra os limites para quantos objetos você pode criar no Wor
 | Número de espaços de trabalho para uma instância do Workfront | Ilimitado* |
 | Número de seções para um espaço de trabalho | 50 |
 | Número de tipos de registro para um espaço de trabalho | 100 (isso inclui tipos de registro de todas as seções e aqueles que são criados ao usar um modelo de espaço de trabalho) |
-| Número de registros de um tipo de registro | 25.000 |
-| Número de registros de um espaço de trabalho | Seleção de Planejamento: 25.000 <br> Prime do Planning: 500.000 <br> Ultimate do Planning: 1.000.000 |
-| Número do total de registros para uma instância do Workfront Planning | Seleção de Planejamento: 500.000 <br> Prime de Planejamento: 2.000.000 <br> Ultimate de Planejamento: Ilimitado |
+| Número de registros de um tipo de registro na Produção | 25,000 |
+| <span class="preview">Número de registros para um tipo de registro na Visualização</span> | <span class="preview">Planning Select: 25.000 <br> Planning Prime: 50.000 <br> Planning Ultimate: 100.000</span> |
+| Número de registros de um espaço de trabalho | Planning Select: 25.000 <br> Planning Prime: 500.000 <br> Planning Ultimate: 1.000.000 |
+| Número do total de registros para uma instância do Workfront Planning | Planning Select: 500.000 <br> Planning Prime: 2.000.000 <br> Planning Ultimate: Ilimitado |
 | Número de campos para um tipo de registro ou taxonomia | 500 |
 | Número de caracteres de um campo de texto de linha única | 1.000 caracteres |
 | Número de caracteres para um campo de parágrafo | 10.000 caracteres |
@@ -78,6 +79,10 @@ A tabela a seguir mostra os limites para quantos objetos você pode criar no Wor
 | <span class="preview">Número de campos de pesquisa por tipo de registro</span> | 40 |
 | <span class="preview">Número de campos de pesquisa de texto longo por tipo de registro</span> | 5 |
 | <span class="preview">Número de caracteres no valor de uma única célula de campo de pesquisa de texto longo (na exibição de tabela)</span> | 50.000 caracteres |
+| <span class="preview">Número de espaços de trabalho para os quais um tipo de registro global pode ser importado </span> | 100 |
+| <span class="preview">Número de campos que um tipo de registro global pode ter </span> | <span class="preview">500 no espaço de trabalho original primário <br> 100 campos locais em todos os outros espaços de trabalho secundários</span> |
+
+
 
 *Recomendamos não ter muitos espaços de trabalho, pois eles podem se tornar difíceis de gerenciar e seus fluxos de trabalho podem estar muito fragmentados.
 

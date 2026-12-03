@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1436'
+source-wordcount: '1654'
 ht-degree: 2%
 ---
 
@@ -29,11 +29,11 @@ ht-degree: 2%
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">As informações nesta página se referem a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>
+
+<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 Você pode compartilhar o campo de um registro do Workfront Planning com outras pessoas para garantir a colaboração ao usar o Adobe Workfront Planning.
 
@@ -130,6 +130,25 @@ Para obter mais informações sobre requisitos de acesso do Workfront, consulte 
 * As alterações de permissão para campos não acionam notificações.
 * Para tipos de registros globais, as permissões de campo se aplicam a todos os espaços de trabalho secundários e não podem ser ajustadas localmente.
 * Quando alguém adiciona um campo a um tipo de registro global no espaço de trabalho principal, uma exibição privada é criada.  Essa exibição não pode ser acessada no espaço de trabalho do registro global secundário. Você deve abrir o registro global no espaço de trabalho secundário com uma nova visualização em que o campo adicionado, se as permissões não forem restritas, será exibido como um campo oculto.
+
+<div class="preview">
+
+* Você pode exigir que os usuários tenham acesso a Dados financeiros em seu nível de acesso antes que eles possam acessar um campo do tipo moeda.
+
+  Veja a seguir uma lista de qual acesso será necessário para os Dados financeiros e quais permissões elas receberão no campo:
+
+  * **Nenhuma permissão necessária**: eles não precisarão de acesso a Dados financeiros para acessar o campo.
+  * **Geral**: se tiverem acesso ao **Exibir Finanças Gerais**, poderão exibir o campo; se tiverem **Editar Finanças Gerais**, poderão editar os valores do campo.
+  * **Cobrança**: se tiverem acesso **Exibir Taxas de Cobrança**, poderão ver o campo; se tiverem **Editar Taxas de Cobrança**, poderão editar os valores do campo.
+  * **Custo**: se eles tiverem acesso **Exibir Taxas de Custo**, poderão ver o campo; se eles tiverem **Editar Taxas de Custo**, poderão editar os valores do campo.
+
+  >[!NOTE]
+  >
+  >Somente os campos do tipo Moeda exigem permissões para Dados financeiros. Para obter informações, consulte [Conceder acesso a dados financeiros](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+  Para obter mais informações, consulte [Criar campos](/help/quicksilver/planning/fields/create-fields.md).
+
+  </div>
 
 
 <!--

@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '6105'
+source-wordcount: '6309'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=pt-BR ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -249,9 +249,9 @@ Para obter informações, consulte [Importar campos do Workfront](/help/quicksil
 
    >[!TIP]
    >
-   >Não é possível criar campos para tipos de registro global em seus espaços de trabalho secundários <!--in the Production environment-->.
+   >Não é possível criar campos para tipos de registro global em seus espaços de trabalho secundários no ambiente de Produção.
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview">Você pode criar campos para um tipo de registro global no espaço de trabalho secundário no ambiente de Pré-visualização. Os campos locais de um espaço de trabalho secundário só são visíveis nesse espaço de trabalho. </span>
 
 
 1. Clique no cartão de um tipo de registro.
@@ -309,12 +309,9 @@ Para obter informações, consulte [Importar campos do Workfront](/help/quicksil
 
    >[!IMPORTANT]
    >
-   >Não é possível alterar o tipo Field do campo depois de salvá-lo.
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* Não é possível alterar o tipo Field do campo depois de salvá-lo.
+   >
+   >* Você pode usar qualquer palavra-chave que possa estar relacionada a qualquer um dos nomes de tipo de campo. Por exemplo, uma pesquisa por &quot;Orçamento&quot; exibirá o tipo de campo Número ou Moeda.
 
 1. Continue adicionando cada campo, conforme descrito nas seções abaixo.
 1. (Opcional e condicional) Depois de adicionar um campo, passe o mouse sobre o nome do campo no cabeçalho da coluna da exibição de tabela e clique no menu suspenso **Mais** e depois em **Editar campo** para editar o campo.
@@ -493,7 +490,7 @@ Você pode usar um campo de data para capturar informações adicionais no forma
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
    * **Formato de data**: o tipo de formato de data que você deseja exibir neste campo. <!--update this casing - submitted bug for it-->
-   * Selecione entre os seguintes formatos:
+   * Select nos seguintes formatos:
      * **Curto**: 9/6/26
      * **Medium**: 9 de junho de 2026
      * **Longo** 9 de junho de 2026
@@ -503,7 +500,7 @@ Você pode usar um campo de data para capturar informações adicionais no forma
 
      * **24hr**: Por exemplo: 18:00
      * **12hr**: Por exemplo: 18:00
-     * **Mostrar o mesmo fuso horário a todos os usuários** e selecionar um **Fuso horário**: selecione esta opção se desejar mostrar o mesmo carimbo de data/hora para todas as pessoas que visualizam o campo, independentemente do fuso horário de seus usuários. O fuso horário selecionado é adicionado ao cabeçalho da coluna para esse campo.
+     * **Mostrar o mesmo fuso horário a todos os usuários**, em seguida, selecione um **Fuso horário**: o Select se desejar mostrar o mesmo carimbo de data/hora para todas as pessoas que visualizam o campo, independentemente do fuso horário de seus usuários. O fuso horário selecionado é adicionado ao cabeçalho da coluna para esse campo.
    * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
 1. Clique em **Criar**.
@@ -533,7 +530,7 @@ Os tipos de campo de número capturam informações em um formato de número.
    * <span class="preview">**Tornar os valores deste campo exclusivos para todos os registros**: ative essa configuração se desejar que os valores de campo de todos os registros desse tipo sejam exclusivos. Por exemplo, se esse campo armazenar um identificador de número exclusivo como Número de série, o número deverá ser exclusivo para cada registro. Se o campo for importado em um espaço de registro secundário de um tipo de registro global, a restrição de campo também se aplica ao espaço de trabalho secundário. No entanto, os valores são restritos apenas para registros que pertencem ao mesmo espaço de trabalho. À medida que você cria ou edita registros, quaisquer valores duplicados são realçados com um aviso. O aviso se aplica a todos os registros, independentemente de como você os cria ou edita (manualmente, por meio de importação, uso do formulário de solicitação ou uso do servidor MCP do Workfront). </span>
 
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 casas decimais.
-   * **Permitir números negativos**: selecione esta opção se desejar permitir números negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir números negativos**: use esta opção para Select se desejar permitir números negativos neste campo. Essa opção não está selecionada por padrão.
    * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
    >[!NOTE]
@@ -564,7 +561,7 @@ Os tipos de campo Porcentagem capturam informações em um formato de número se
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro.
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 casas decimais.
-   * **Permitir números negativos**: Select esta opção se desejar permitir valores percentuais negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir números negativos**: selecione esta opção se desejar permitir valores percentuais negativos neste campo. Essa opção não está selecionada por padrão.
 
      >[!NOTE]
      >
@@ -603,9 +600,26 @@ Os tipos de campo Moeda capturam as informações em um formato de número prece
 1. Adicione as seguintes informações na guia **Novo campo**:
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   * **Moeda**: o tipo de moeda que você deseja exibir neste campo. Esta é uma lista de moedas de acordo com a Organização Internacional de Normalização (ISO).
+   * **Moeda**: o tipo de moeda que você deseja exibir neste campo. Esta é uma lista de moedas de acordo com a Organização Internacional de Padronização (ISO).
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 decimais.
-   * **Permitir números negativos**: selecione esta opção se desejar permitir valores de moeda negativos neste campo. Essa opção não está selecionada por padrão.
+
+   <div class="preview">
+
+   * **Tipo de acesso a Dados Financeiros**: o Select oferece a opção para o tipo de acesso a Dados Financeiros que os usuários devem ter em seu nível de acesso para que possam exibir ou editar este campo. Select das seguintes opções;
+
+     * **Nenhuma permissão necessária**: eles não precisarão de acesso a Dados financeiros para acessar este campo.
+     * **Geral**: se tiverem **Exibir Finanças Gerais**, poderão exibir o campo; se tiverem **Editar Finanças Gerais**, poderão editar os valores do campo.
+     * **Cobrança**: se eles tiverem **Exibir Taxas de Cobrança**, poderão ver o campo; se eles tiverem **Editar Taxas de Cobrança**, poderão editar os valores do campo.
+     * **Custo**: se eles tiverem **Exibir Taxas de Custo**, poderão ver o campo; se eles tiverem **Editar Taxas de Custo**, poderão editar os valores do campo.
+
+     >[!NOTE]
+     >
+     >Somente os campos do tipo Moeda exigem permissões para Dados financeiros. Para obter informações, consulte [Conceder acesso a dados financeiros](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+
+   </div>
+
+   * **Permitir números negativos**: Select esta opção se desejar permitir valores de moeda negativos neste campo. Essa opção não está selecionada por padrão.
    * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
    >[!NOTE]
@@ -672,7 +686,7 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
    >
    >* Você pode fazer referência a um campo que esteja a até 4 campos (e objetos) de distância do tipo de registro atual. Por exemplo, se você estiver criando um campo de fórmula para um tipo de registro Atividade (1) e a Atividade estiver conectada ao tipo de registro Campanha (2) que está conectado a um Projeto Workfront (3), poderá fazer referência ao campo Orçamento do projeto (4) na fórmula que está sendo criada para o tipo de registro Atividade.
    >
-   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Opcional) Clique em **Maximizar** para abrir a caixa Fórmula em uma área maior.
@@ -727,7 +741,7 @@ Você pode usar o tipo de campo Pessoas para adicionar um usuário a um registro
 1. Adicione as seguintes informações na guia **Novo campo**:
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro.
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   * **Permitir vários valores**: selecione esta opção se desejar permitir que os usuários adicionem mais de um usuário neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir vários valores**: Select esta opção se desejar permitir que os usuários adicionem mais de um usuário neste campo. Essa opção não está selecionada por padrão.
 
    >[!NOTE]
    >
@@ -830,7 +844,7 @@ Você pode usar o tipo de campo Data da última modificação para adicionar a d
 
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro. <!--this might change and they might prepopulate it with "Created date"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   * **Formato de Data**: selecione um dos seguintes formatos:
+   * **Formato de Data**: Select dos seguintes formatos:
 
      * **Localidade**: corresponde à localidade do seu navegador.
      * **Padrão**: 16/05/2023
