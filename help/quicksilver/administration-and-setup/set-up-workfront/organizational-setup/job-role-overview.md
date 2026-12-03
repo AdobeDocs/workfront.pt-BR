@@ -32,12 +32,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 7%
+source-wordcount: '504'
+ht-degree: 6%
 ---
 # Visão geral das funções de trabalho
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">As informações destacadas nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
+
 
 Uma função de trabalho representa uma capacidade funcional ou um conjunto de habilidades que um usuário pode preencher. Este artigo descreve os vários usos das funções de trabalho no [!DNL Adobe Workfront].
 
@@ -50,6 +55,9 @@ Para obter mais informações sobre o gerenciamento de funções de trabalho, co
 Você pode usar funções de trabalho para as seguintes finalidades:
 
 * Você pode associar um usuário a funções de trabalho para indicar as habilidades que ele pode realizar. Você pode associar um usuário a várias funções de trabalho. Para obter informações, consulte [Adicionar usuários](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md) e [Editar o perfil de um usuário](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">Você pode atribuir diferentes funções de trabalho a um usuário por diferentes períodos. O Workfront usa a função de trabalho que é válida na data do trabalho quando calcula custo e receita. Para obter informações, consulte [Editar perfil de usuário](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).</span>
 * Você deve associar usuários a funções de trabalho ao usar as ferramentas de gerenciamento de recursos do [!DNL Workfront]. Em alguns casos, esse é um pré-requisito para gerenciar seus recursos no [!DNL Workfront]. Para obter informações, consulte [Introdução ao Gerenciamento de recursos](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md).
 * Você pode adicionar funções de trabalho a Conjuntos de recursos. Todos os usuários associados às funções adicionadas se tornam parte do pool de recursos. Para obter informações, consulte [Criar pools de recursos](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)
 * Você pode usar funções de trabalho como espaços reservados para atribuí-los a itens de trabalho quando ainda não sabe quem pode concluir o trabalho.

@@ -13,12 +13,17 @@ product_v2:
 feature_v2:
   - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
     internal-label: Work management
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3766'
 ht-degree: 0%
 ---
 # Visão geral da hierarquia de receita e custo
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">As informações destacadas nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
+
 
 {{ultimate-package}}
 
@@ -49,6 +54,21 @@ Para cálculos de receita real, as taxas de faturamento se baseiam na data das h
 >[!NOTE]
 >
 >As atribuições de tarefa não estão definidas com datas de efetivação. Em vez disso, as atribuições extraem as taxas aplicáveis do sistema, seja de um cartão de taxa, perfil de usuário ou sobreposição no nível da atribuição. As datas de efetivação garantem que a taxa correta seja aplicada com base no tempo do trabalho, mas não definem diretamente as atribuições.
+
+<!-- becky check me: Added the next section to explain date effective job roles on users. Confirm: (1) the hierarchy steps below that use the user's primary job role now use the role that is valid on the date of the hours (actual) or across the planned dates (planned, averaged when the roles change); (2) a rate set on the user's profile still comes first; (3) the Exceptions section above says only the Primary role is used. Confirm that this is still true for dated roles. -->
+
+<div class="preview">
+
+### Funções de trabalho de data efetiva para usuários
+
+Se um usuário tiver funções de trabalho com data de efetivação, a taxa de funções de trabalho nas hierarquias deste artigo será a taxa de funções de trabalho do usuário válida na data do trabalho:
+
+* Para custo e receita reais, o Workfront usa a função de trabalho do usuário na data em que as horas foram registradas.
+* Para custo e receita planejados, o Workfront usa as funções de trabalho do usuário nas datas planejadas. Se as funções do usuário mudarem durante esse período, as taxas serão calculadas como média.
+
+Uma taxa definida diretamente no perfil do usuário sempre tem prioridade sobre uma taxa de função de trabalho. Para obter informações sobre como definir funções de trabalho por data, consulte [Editar perfil de um usuário](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+
+</div>
 
 ## Visão geral da função de trabalho para faturamento
 
