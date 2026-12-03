@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 2%
 ---
 # Adicionar regras de lógica a formulários e campos personalizados
+
+{{preview-fast-release-general}}
 
 As regras lógicas permitem personalizar ainda mais os campos no formulário.
 
@@ -133,8 +135,8 @@ A lógica de exibição define quais campos personalizados aparecem no formulár
 1. Clique em **Forms Personalizado**.
 1. Crie um novo formulário personalizado ou abra um formulário existente. Consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obter detalhes.
 1. Adicione campos ao formulário conforme necessário. Pelo menos um campo de múltipla escolha (botão de opção, lista suspensa ou caixa de seleção) deve ser posicionado antes do campo de destino que será exibido.
-1. Selecione o campo de destino e clique em **Adicionar Lógica**.
-1. Selecione a guia **Exibição** no construtor de lógica.
+1. Select o campo de destino e clique em **Adicionar Lógica**.
+1. Select na guia **Exibição** do construtor de lógica.
 1. Clique em **Adicionar Regra de Exibição**.
 
    ![Exibir construtor de lógica](assets/simple-display-logic1.png)
@@ -191,11 +193,15 @@ Usando a condição a seguir, o campo KPI Vendido só ficará visível quando o 
 1. Clique em **Forms Personalizado**.
 1. Crie um novo formulário personalizado ou abra um formulário existente. Consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obter detalhes.
 1. Adicione campos ao formulário conforme necessário.
-1. Selecione o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
-1. Selecione a guia **Exibição** no construtor de lógica.
+1. Select o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
+1. Select na guia **Exibição** do construtor de lógica.
 1. Ative o **Modo avançado**.
 
    Essa opção pode ser ativada automaticamente para tipos de campo que não são compatíveis com o modo simples da lógica de exibição.
+
+   >[!NOTE]
+   >
+   ><span class="preview">Se a lógica de exibição básica já tiver sido aplicada ao campo, a lógica básica existente será convertida automaticamente em uma fórmula de lógica de exibição avançada quando você ativar o modo avançado. Não é necessário recriar a lógica.</span>
 
    ![Modo avançado para lógica de exibição](assets/advanced-display-logic-blank-editor.png)
 
@@ -216,8 +222,8 @@ A lógica de salto define campos de formulário personalizados que são ignorado
 1. Clique em **Forms Personalizado**.
 1. Crie um novo formulário personalizado ou abra um formulário existente. Consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obter detalhes.
 1. Adicione campos ao formulário conforme necessário. O campo de definição para a lógica de salto deve ser um campo de múltipla escolha (botão de opção, lista suspensa ou caixa de seleção).
-1. Selecione o campo de definição e clique em **Adicionar lógica** no canto inferior esquerdo da tela.
-1. Selecione a guia **Ignorar** no construtor de lógica.
+1. Select o campo de definição e clique em **Adicionar lógica** no canto inferior esquerdo da tela.
+1. Select na guia **Ignorar** no construtor de lógica.
 1. Clique em **Adicionar Regra de salto**.
 
    ![Ignorar construtor de lógica](assets/skip-logic1.png)
@@ -227,7 +233,7 @@ A lógica de salto define campos de formulário personalizados que são ignorado
    1. O campo de definição é mostrado no construtor. É o campo que você selecionou para aplicar a lógica de salto.
    1. A primeira opção é escolher o valor da seleção. Somente os valores já definidos para o campo estão disponíveis.
    1. A segunda opção é **Selecionada** ou **Não Selecionada**. Escolher **Selecionado** significa que quando o valor é selecionado, o campo de destino é exibido e os campos intermediários são ignorados. Escolher **Não selecionado** significa que quando qualquer outro valor é selecionado no campo de definição, o campo de destino é exibido e os campos intermediários são ignorados.
-   1. A terceira opção é o campo de destino ou para onde pular. Selecione um nome de campo ou **Fim do formulário**. Talvez seja necessário clicar na palavra &quot;vazio&quot; primeiro antes de selecionar uma opção.
+   1. A terceira opção é o campo de destino ou para onde pular. Select um nome de campo ou **Fim do formulário**. Talvez seja necessário clicar na palavra &quot;vazio&quot; primeiro antes de selecionar uma opção.
 
       ![Ignorar construtor de lógica](assets/skip-logic2.png)
 
@@ -268,8 +274,8 @@ Quando o formulário personalizado é anexado a um projeto e o status do projeto
 1. Clique em **Forms Personalizado**.
 1. Crie um novo formulário personalizado ou abra um formulário existente. Consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obter detalhes.
 1. Adicione campos ao formulário conforme necessário.
-1. Selecione o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
-1. Selecione a guia **Valor padrão** no construtor de lógica.
+1. Select o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
+1. Select a guia **Valor padrão** no construtor de lógica.
 
    ![Construtor de lógica de valor padrão](assets/default-value-blank-editor.png)
 
@@ -313,8 +319,8 @@ Para obter mais exemplos de lógica de validação, consulte [Exemplos de lógic
 1. Clique em **Forms Personalizado**.
 1. Crie um novo formulário personalizado ou abra um formulário existente. Consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obter detalhes.
 1. Adicione campos ao formulário conforme necessário.
-1. Selecione o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
-1. Selecione a guia **Validação** no construtor de lógica.
+1. Select o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
+1. Use o Select na guia **Validação** no construtor de lógica.
 
    ![Construtor de lógica de validação](assets/validation-logic-blank-editor.png)
 
@@ -355,8 +361,8 @@ IF(
 1. Clique em **Forms Personalizado**.
 1. Crie um novo formulário personalizado ou abra um formulário existente. Consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obter detalhes.
 1. Adicione campos ao formulário conforme necessário.
-1. Selecione o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
-1. Selecione a guia **Formatação** no construtor de lógica.
+1. Select o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
+1. Select na guia **Formatação** do construtor de lógica.
 
    ![Construtor de lógica de formatação](assets/formatting-logic-blank-editor.png)
 
@@ -418,8 +424,8 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 1. Clique em **Forms Personalizado**.
 1. Crie um novo formulário personalizado ou abra um formulário existente. Consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) para obter detalhes.
 1. Adicione campos ao formulário conforme necessário.
-1. Selecione o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
-1. Selecione a guia **Editabilidade** no construtor de lógica.
+1. Select o campo ao qual aplicar lógica e clique em **Adicionar Lógica**.
+1. Use o Select na guia **Editabilidade** no construtor de lógica.
 
    ![Construtor de lógica de edição](assets/editability-blank-editor.png)
 
