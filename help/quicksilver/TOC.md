@@ -3,9 +3,9 @@ user-guide-title: Guia do Workfront
 user-guide-description: Use os documentos, tutoriais e recursos adicionais para saber como implementar e usar efetivamente o Adobe Workfront em sua organização.
 role: User
 feature-set: Workfront
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: 48d02c946361b528b95998d8bf6288d6ae5d1de7
 workflow-type: tm+mt
-source-wordcount: '14786'
+source-wordcount: '14791'
 ht-degree: 90%
 ---
 # Guia do Workfront {#using}
@@ -650,6 +650,7 @@ ht-degree: 90%
         * [Criar um formulário personalizado](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)
         * [Criar um formulário com base em uma cópia](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-from-copy.md)
         * [Adicionar campos calculados a um formulário](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md)
+        * [Criar e usar constantes de fórmula](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md)
         * [Adicionar regras de lógica a formulários e campos personalizados](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)
         * [Exemplos de lógica avançada em formulários personalizados](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/advanced-logic-examples.md)
         * [Restringir o acesso a dados financeiros em campos personalizados](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/restrict-access-to-financial-data.md)

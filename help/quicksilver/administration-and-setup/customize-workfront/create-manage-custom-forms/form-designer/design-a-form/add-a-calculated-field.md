@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4867969d04ee8f7317558ee0d31a1c707bdf57c0
+source-git-commit: a4641e0761e653ccc6925b4511336386dfadad64
 workflow-type: tm+mt
-source-wordcount: '2792'
+source-wordcount: '2841'
 ht-degree: 9%
 ---
 # Adicionar campos calculados a um formulário
@@ -64,6 +64,8 @@ Um campo personalizado calculado pode conter:
 >[!NOTE]
 >
 >As alterações em um campo direto acionam automaticamente uma atualização do valor do campo calculado. (Campos diretos são campos disponíveis no Workfront API Explorer ou campos personalizados em um formulário personalizado anexado a um objeto.) As alterações em uma referência ou fórmula exigem um recálculo manual dos valores do campo.
+
+<span class="preview">Para reutilizar uma expressão em vários formulários personalizados, você pode fazer referência a uma constante de fórmula em seu cálculo. Para obter mais informações, consulte [Criar e usar constantes de fórmula](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
 ## Requisitos de acesso
 
@@ -106,8 +108,8 @@ Você também pode ter um cálculo diferente para o mesmo campo, no novo formul�
 >As alterações em expressões calculadas podem fazer com que o valor do campo em objetos fique desatualizado. Para garantir que o cálculo sempre esteja atualizado nesses campos, siga um destes procedimentos:
 >
 >* Depois de salvar um objeto com os dados editados em um formulário personalizado anexado, clique no ícone **Mais** ícone ![Mais ícone](assets/more-icon.png) na página principal do objeto e **Recalcular Expressões Personalizadas**.
->* Selecione a opção **Recalcular Expressões Personalizadas** ao editar objetos em massa.
->* Selecione a opção Update previous calculations ao editar um campo personalizado calculado em um formulário personalizado.
+>* Select a opção **Recalcular Expressões Personalizadas** ao editar objetos em massa.
+>* Use a opção Atualizar cálculos anteriores ao editar um campo personalizado calculado em um formulário personalizado.
 
 Para reutilizar um campo personalizado calculado existente:
 
@@ -189,7 +191,7 @@ Para reutilizar um campo personalizado calculado existente:
      </tr>
      <tr>
       <td>Marcar como favorito</td>
-      <td><span class="preview">Selecione esta opção para que o campo apareça como um campo Sugerido ao criar filtros, visualizações e agrupamentos em listas e relatórios, e na parte superior da biblioteca de campos no designer de formulário.</span></td>
+      <td><span class="preview">Select essa opção faz com que o campo apareça como um campo Sugerido ao criar filtros, exibições e agrupamentos em listas e relatórios, e na parte superior da biblioteca de campos no designer de formulário.</span></td>
      </tr>
      <tr>
       <td>Ativo</td>
@@ -331,6 +333,8 @@ Para reutilizar um campo personalizado calculado existente:
       Expanda um nome de objeto em **Campos** para ver todos os campos disponíveis para esse objeto. A lista é limitada a 200 itens. Se você souber o nome do campo, poderá pesquisá-lo.
 
       Você também pode começar a digitar uma expressão ou campo na caixa de texto grande e selecioná-lo quando ele for exibido. Cada item é exibido com um &quot;F&quot; para o campo ou um &quot;E&quot; para a expressão.
+
+      <span class="preview">Para inserir uma expressão reutilizável, selecione uma constante de fórmula na seção **Constantes de fórmula**. Para obter mais informações, consulte [Criar e usar constantes de fórmula](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
       Se você digitar um parêntese de abertura, o parêntese de fechamento será adicionado automaticamente.
 
