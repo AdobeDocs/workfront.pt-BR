@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5688'
-ht-degree: 2%
+source-wordcount: '6105'
+ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=pt-BR ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -340,9 +340,9 @@ Os campos de texto de linha única capturam informações alfanuméricas limitad
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou na página Detalhes do registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre o cabeçalho da coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**Tornar os valores deste campo exclusivos para todos os registros**: ative essa configuração se desejar que os valores de campo de todos os registros desse tipo sejam exclusivos. Por exemplo, se esse campo armazenar um identificador de texto exclusivo como Código de série, o código deverá ser exclusivo para cada registro. Se o campo for importado em um espaço de registro secundário de um tipo de registro global, a restrição de campo também se aplica ao espaço de trabalho secundário. No entanto, os valores são restritos apenas para registros que pertencem ao mesmo espaço de trabalho. À medida que você cria ou edita registros, quaisquer valores duplicados são realçados com um aviso. O aviso se aplica a todos os registros, independentemente de como você os cria ou edita (manualmente, por meio de importação, uso do formulário de solicitação ou uso do servidor MCP do Workfront). </span>
+
+   * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 1. Clique em **Criar**.
 
    O novo campo de linha única é adicionado como uma coluna ao tipo de registro e seus valores podem ser associados a registros.
@@ -369,6 +369,7 @@ Os campos de parágrafo capturam informações alfanuméricas adicionais sobre u
 1. Adicione as seguintes informações na guia **Novo campo**:
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou na página Detalhes do registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
+   * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 1. Clique em **Criar**.
 
    O novo campo de parágrafo é adicionado como uma coluna ao tipo de registro e seus valores podem ser associados a registros.
@@ -425,6 +426,7 @@ Você pode usar um campo de seleção múltipla para capturar informações adic
    > ![Mostrar alternância de valor](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Opcional) Use os valores de opção em suas chamadas de API e outras integrações.
+1. Atualize o campo **Acesso ao campo**, para indicar as permissões que você deseja que outros usuários tenham para esse campo.
 
 ### Seleção única {#single-select}
 
@@ -475,6 +477,7 @@ Os campos de seleção única capturam informações adicionais em qualquer form
    > ![Mostrar alternância de valor](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Opcional) Use os valores de opção em suas chamadas de API e outras integrações.
+1. Atualize o **Acesso ao campo** para indicar as permissões que você deseja que outros usuários tenham para este campo.
 
 ### Data {#date}
 
@@ -501,6 +504,7 @@ Você pode usar um campo de data para capturar informações adicionais no forma
      * **24hr**: Por exemplo: 18:00
      * **12hr**: Por exemplo: 18:00
      * **Mostrar o mesmo fuso horário a todos os usuários** e selecionar um **Fuso horário**: selecione esta opção se desejar mostrar o mesmo carimbo de data/hora para todas as pessoas que visualizam o campo, independentemente do fuso horário de seus usuários. O fuso horário selecionado é adicionado ao cabeçalho da coluna para esse campo.
+   * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
 1. Clique em **Criar**.
 
@@ -525,11 +529,12 @@ Os tipos de campo de número capturam informações em um formato de número.
 
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro.
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**Tornar os valores deste campo exclusivos para todos os registros**: ative essa configuração se desejar que os valores de campo de todos os registros desse tipo sejam exclusivos. Por exemplo, se esse campo armazenar um identificador de número exclusivo como Número de série, o número deverá ser exclusivo para cada registro. Se o campo for importado em um espaço de registro secundário de um tipo de registro global, a restrição de campo também se aplica ao espaço de trabalho secundário. No entanto, os valores são restritos apenas para registros que pertencem ao mesmo espaço de trabalho. À medida que você cria ou edita registros, quaisquer valores duplicados são realçados com um aviso. O aviso se aplica a todos os registros, independentemente de como você os cria ou edita (manualmente, por meio de importação, uso do formulário de solicitação ou uso do servidor MCP do Workfront). </span>
+
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 casas decimais.
    * **Permitir números negativos**: selecione esta opção se desejar permitir números negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
    >[!NOTE]
    >
@@ -559,7 +564,7 @@ Os tipos de campo Porcentagem capturam informações em um formato de número se
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro.
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 casas decimais.
-   * **Permitir números negativos**: selecione esta opção se desejar permitir valores percentuais negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir números negativos**: Select esta opção se desejar permitir valores percentuais negativos neste campo. Essa opção não está selecionada por padrão.
 
      >[!NOTE]
      >
@@ -569,6 +574,7 @@ Os tipos de campo Porcentagem capturam informações em um formato de número se
      * **Número**: o valor percentual é exibido como um número seguido pelo sinal de porcentagem.
      * **Barra**: o valor percentual é exibido como uma barra ao lado do número percentual. A cor de preenchimento da barra indica o valor percentual. Esta é a seleção padrão.
      * **Círculo**: o valor percentual é exibido como o contorno de um círculo ao lado do número percentual. A cor de preenchimento do contorno do círculo indica o valor percentual.
+   * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
    >[!NOTE]
    >
@@ -600,6 +606,7 @@ Os tipos de campo Moeda capturam as informações em um formato de número prece
    * **Moeda**: o tipo de moeda que você deseja exibir neste campo. Esta é uma lista de moedas de acordo com a Organização Internacional de Normalização (ISO).
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 decimais.
    * **Permitir números negativos**: selecione esta opção se desejar permitir valores de moeda negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
    >[!NOTE]
    >
@@ -620,6 +627,7 @@ Você pode usar o tipo de campo Caixa de seleção para adicionar uma única op�
 1. Adicione as seguintes informações na guia **Novo campo**:
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
+   * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 1. Clique em **Criar**.
 
    O novo campo de caixa de seleção é adicionado como uma coluna ao tipo de registro e seus valores podem ser associados a registros.
@@ -639,6 +647,7 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
    * **Nome**: insira um nome para o novo campo.
    * **Descrição**: adicionar informações sobre o novo campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
    * **Fórmula**: comece a digitar pelo menos um caractere para acessar uma expressão e, em seguida, selecione-a quando ela for exibida na lista.
+   * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
 1. Clique na expressão selecionada para revelar a definição e exibir sua formatação.
 
@@ -663,7 +672,7 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
    >
    >* Você pode fazer referência a um campo que esteja a até 4 campos (e objetos) de distância do tipo de registro atual. Por exemplo, se você estiver criando um campo de fórmula para um tipo de registro Atividade (1) e a Atividade estiver conectada ao tipo de registro Campanha (2) que está conectado a um Projeto Workfront (3), poderá fazer referência ao campo Orçamento do projeto (4) na fórmula que está sendo criada para o tipo de registro Atividade.
    >
-   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Opcional) Clique em **Maximizar** para abrir a caixa Fórmula em uma área maior.
@@ -733,6 +742,8 @@ Você pode usar o tipo de campo Pessoas para adicionar um usuário a um registro
    >[!TIP]
    >
    >A desativação de usuários escolhidos como usuários padrão nessa configuração preserva os nomes dos usuários como padrão. Ele não remove o usuário desativado do valor do campo e não há nenhuma indicação para outras pessoas de que o usuário foi desativado.
+
+1. Atualize o campo **Acesso ao campo** para indicar as permissões que você deseja que outros usuários tenham para esse campo.
 
 1. Clique em **Criar**.
 

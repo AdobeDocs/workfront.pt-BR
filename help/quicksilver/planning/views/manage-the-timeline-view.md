@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5111'
+source-wordcount: '5209'
 ht-degree: 2%
 ---
 # Gerenciar a exibição de linha do tempo
@@ -239,7 +239,7 @@ Para gerenciar uma exibição de linha do tempo:
 
    * Clique nos ícones da esquerda e da direita no canto superior esquerdo ou use a rolagem horizontal para mover-se para frente e para trás na linha do tempo. Atualizar a página preserva o intervalo de tempo selecionado.
    * Clique em **Hoje** no canto superior direito para centralizar a linha do tempo para a data de hoje.
-   * Selecione uma das seguintes opções no menu drop-down intervalo de tempo para atualizar os incrementos de tempo e atualizar a view:
+   * Select uma das seguintes opções no menu suspenso intervalo de tempo para atualizar os incrementos de tempo e atualizar a visualização:
 
      * **Ano**: exibe trimestres e meses com indicação de ano.
      * **Trimestre**: exibe meses e semanas com indicação de trimestre.
@@ -332,13 +332,13 @@ Considere o seguinte ao trabalhar com filtros na exibição de linha do tempo:
 Para adicionar um filtro a uma exibição de linha do tempo:
 
 1. Crie uma exibição de linha do tempo para uma página de tipo de registro, conforme descrito no artigo [Gerenciar exibições de registro](/help/quicksilver/planning/views/manage-record-views.md).
-1. Selecione uma exibição de linha do tempo e clique em **Filtros** no canto superior esquerdo da tabela.
+1. Select uma exibição de linha do tempo e clique em **Filtros** no canto superior esquerdo da tabela.
 1. <span class>(Condicional)Se você adicionou uma estrutura de detalhamento à exibição de linha do tempo, expanda o tipo de registro na primeira lista suspensa da caixa de filtro. Esse é o tipo de registro cuja exibição da linha do tempo você está exibindo. </span>
 1. Clique em **Adicionar condição** e adicione as seguintes informações:
 
-   * **Selecione um campo** para procurar um campo e selecione-o na lista.
+   * **Select um campo** para procurar um campo e selecioná-lo na lista.
 
-   * **Selecione uma opção** (ou um modificador de filtro) para definir que tipo de condição o campo deve atender.
+   * **Select uma opção** (ou um modificador de filtro) para definir que tipo de condição o campo deve atender.
 
      A tabela abaixo exibe os modificadores disponíveis para cada tipo de campo.
 
@@ -468,7 +468,7 @@ Para adicionar um agrupamento na exibição de linha do tempo:
 1. (Opcional) Clique em **Adicionar condição** para adicionar até três campos para agrupar.
 1. (Opcional e condicional) Dependendo do tipo de campo selecionado para o agrupamento, selecione uma das seguintes opções de classificação para classificar os agrupamentos em ordem crescente ou decrescente:
 
-   * **A -> Z** ou **Z -> A** para Selecionar campos, Campos de texto, Campos de parágrafo, Registros ou objetos conectados, Campos de pessoas
+   * **A -> Z** ou **Z -> A** para campos do Select, campos de texto, campos de parágrafo, registros ou objetos conectados, campos de pessoas
    * **0 -> 9** ou **9 -> 0** para os campos Número, Moeda ou Porcentagem.
    * **mais antigo -> mais recente** ou **mais recente -> mais antigo** para campos de Data
 
@@ -549,7 +549,7 @@ Para adicionar uma classificação na exibição de linha do tempo:
 
    ![Classificar na linha do tempo com classificação de agrupamento](assets/sort-in-timeline.png)
 1. No menu suspenso, selecione **Classificar registros** e clique em um campo listado na lista **Iniciar com um campo sugerido** ou clique em **Escolher um campo diferente**. Em seguida, procure pelo campo e clique nele quando ele for exibido na lista.
-1. Selecione a direção na qual deseja que a classificação de registro seja aplicada (alfabética, descendente reverso etc.).
+1. Select a direção na qual você deseja que a classificação de registro seja aplicada (alfabética, inverter descendente etc.).
 
    Por exemplo, a classificação de um campo de texto pode ser A -> Z ou Z -> A.
 
@@ -565,7 +565,7 @@ Para adicionar uma classificação na exibição de linha do tempo:
    >[!TIP]
    >
    >Se não houver agrupamentos aplicados ao modo de exibição de linha do tempo, a opção **Classificar agrupamentos** não estará disponível.
-1. (Opcional) Selecione a direção na qual deseja que a classificação de agrupamento seja aplicada (alfabética, inverter descendente etc.). A direção na qual uma classificação é aplicada depende do formato do campo selecionado.
+1. (Opcional) Select a direção na qual você deseja que a classificação de agrupamento seja aplicada (alfabética, inverter descendente etc.). A direção na qual uma classificação é aplicada depende do formato do campo selecionado.
 1. (Condicional) Clique em **Redefinir tudo** para redefinir a direção da classificação, se você a modificou do padrão.
 1. Para reordenar a ordem de classificação dos campos, clique em **Agrupamento** na barra de ferramentas e reordene os agrupamentos. A ordem dos campos de classificação também muda.
 1. (Opcional) Para remover a classificação de agrupamento, remova os agrupamentos da exibição de linha do tempo.
@@ -678,6 +678,22 @@ Atualize as configurações de exibição da linha do tempo para indicar quais i
 
 1. (Opcional) Se você estiver usando a opção **Detalhamento**, repita as etapas que começam com a etapa 4 para cada registro conectado exibido na linha do tempo.
 
+1. <span class="preview">Clique em **Feriados e eventos**. Se o administrador do Workfront adicionou calendários de feriados e eventos ao sistema, selecione os calendários que você deseja ver na linha do tempo.</span>
+
+1. <span class="preview">Escolha entre as seguintes opções:</span>
+
+   * <span class="preview">Select **Eventos personalizados** para ver eventos</span>
+   * <span class="preview">Select um calendário em **Feriados** para ver os feriados desse país</span>
+
+   <span class="preview">Ambas as opções são selecionadas por padrão, se disponíveis.</span>
+
+1. <span class="preview">(Condicional e opcional) Se você for um administrador do sistema, clique em uma das opções a seguir para ir para a área Configuração e configurar eventos ou calendários de feriados:</span>
+
+   * <span class="preview">**Editar calendários de eventos**</span>
+   * <span class="preview">**Editar calendários de feriados**</span>
+
+   Para obter informações, consulte [Configurar trimestres personalizados para o Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
+
 1. Clique em **Salvar**.
 
    Os registros são exibidos na exibição de linha do tempo com as especificações selecionadas.
@@ -715,13 +731,13 @@ Para obter informações, consulte [Tipos de registro de conexão](/help/quicksi
 
 1. Crie uma exibição de linha do tempo para um tipo de registro, conforme descrito no artigo [Gerenciar exibições de registros](/help/quicksilver/planning/views/manage-record-views.md).
 1. No modo **Padrão** ou **Compacto**, clique em **Detalhamento** no canto superior direito do modo de exibição de linha do tempo.
-1. Expanda a caixa **Selecionar um tipo de registro vinculado** e selecione um tipo de registro conectado. <!--add a new screen shot - submitted a bug to remove the "the"-->
+1. Expanda a caixa **Select um tipo de registro vinculado** e selecione um tipo de registro conectado. <!--add a new screen shot - submitted a bug to remove the "the"-->
 
    ![Seletor de detalhamento e botão na exibição de linha do tempo](assets/breakdown-picker-and-button-on-timeline.png)
 
    >[!TIP]
    >
-   >    Se você não tiver registros conectados ou se os registros conectados não tiverem pelo menos dois campos de data, a caixa **Selecionar um tipo de registro vinculado** não estará disponível.
+   >    Se você não tiver registros conectados ou se os registros conectados não tiverem pelo menos dois campos de data, a caixa **Select um tipo de registro vinculado** não estará disponível.
 
 1. Escolha uma **Data de início** e um **Campo de data de término**.
 
@@ -746,7 +762,7 @@ Para obter informações, consulte [Tipos de registro de conexão](/help/quicksi
 
    >[!TIP]
    >
-   >Selecione **Não mostrar isto novamente** na **Alternar para o modo de exibição Padrão?** antes de alternar a exibição.
+   >Select **Não mostrar novamente** no **Alternar para o modo de exibição Padrão?** antes de alternar a exibição.
    >
    >Esta preferência é lembrada somente para o navegador atual. Se você alterar navegadores ou computadores, terá que selecionar esta preferência novamente.
    >
