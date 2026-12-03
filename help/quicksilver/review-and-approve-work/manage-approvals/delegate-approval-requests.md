@@ -36,12 +36,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
+source-git-commit: b2851ec8394a87b9ea4c73950c170bcb73aeb2e1
 workflow-type: tm+mt
-source-wordcount: '1203'
-ht-degree: 3%
+source-wordcount: '1499'
+ht-degree: 2%
 ---
 # Delegar solicitação de aprovação
+
+{{highlighted-preview}}
 
 Você pode delegar temporariamente o trabalho ao qual está atribuído enquanto estiver fora do escritório. Você pode delegar atribuições de tarefas e problemas ou pode delegar solicitações de aprovação. Este artigo descreve como delegar solicitações de aprovação. Para obter informações sobre delegação de atribuições de tarefas e problemas, consulte [Delegar tarefas e problemas](../../manage-work/delegate-work/how-to-delegate-work.md).
 
@@ -50,8 +52,9 @@ Você pode delegar os seguintes tipos de aprovações, independentemente de como
 * Aprovações de projetos
 * Aprovações de tarefas
 * Aprovações de problemas
+* <span class="preview">Aprovações de documentos</span>
 
-Não é possível delegar aprovações de planilhas de horas, documentos ou provas.
+Não é possível delegar aprovações de planilhas de horas, documentos ou provas. <span class="preview">No ambiente de Visualização, agora é possível delegar aprovações de documentos. </span>
 
 >[!NOTE]
 >
@@ -99,7 +102,7 @@ Durante o período de aprovação designado, o usuário ao qual você delega uma
 
   >[!NOTE]
   >
-  > O administrador do Adobe Workfront pode impedir que os usuários acessem determinados tipos de objetos. Quando um usuário não tem acesso a um tipo de objeto e uma aprovação desse tipo é delegada ao usuário, ele não tem acesso de Visualização ao objeto. No entanto, o usuário ainda pode aprovar ou rejeitar solicitações de aprovação da página **Página inicial**, conforme descrito em [Aprovando trabalho](../../review-and-approve-work/manage-approvals/approving-work.md).\
+  >O administrador do Adobe Workfront pode impedir que os usuários acessem determinados tipos de objetos. Quando um usuário não tem acesso a um tipo de objeto e uma aprovação desse tipo é delegada ao usuário, ele não tem acesso de Visualização ao objeto. No entanto, o usuário ainda pode aprovar ou rejeitar solicitações de aprovação da página **Página inicial**, conforme descrito em [Aprovando trabalho](../../review-and-approve-work/manage-approvals/approving-work.md).\
   >Por exemplo, o usuário A pertence ao grupo A. O administrador do Workfront restringiu os direitos de acesso do Grupo A para que os usuários desse grupo não possam exibir tarefas no Workfront. Se uma solicitação de aprovação de tarefa for delegada ao Usuário A, o Usuário A não poderá exibir a tarefa à qual a aprovação está associada. No entanto, o usuário A pode aprovar ou rejeitar a solicitação de aprovação da página inicial.
 
   Para obter informações sobre como o administrador do Workfront pode restringir o acesso a tipos de objetos na Instalação, consulte [Criar ou modificar níveis de acesso personalizados](../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md). 
@@ -110,6 +113,35 @@ Depois que a delegação de aprovação é interrompida ou cancelada, o usuário
 * Continua a ter acesso de Visualização aos itens de trabalho\
   Os usuários que receberam acesso de visualização a objetos por meio de uma delegação de aprovação retêm esse acesso mesmo após a delegação de aprovação parar ou ser cancelada. Para remover o acesso de Visualização a quaisquer objetos aos quais o usuário tinha acesso durante o tempo em que as aprovações estavam sendo delegadas, você deve ir para o objeto e remover os direitos de acesso diretamente do objeto.
 
+<div class="preview">
+
+## Entender o acesso do usuário para aprovações de documentos delegados na Pré-visualização
+
+Durante o período de delegação, o usuário ao qual você delegar poderá fazer o seguinte para suas aprovações de documentos:
+
+* Tome decisões sobre solicitações de aprovação e revisão de documentos existentes atribuídas a você, incluindo solicitações sobre as quais você já tomou uma decisão.
+* Tome decisões sobre novas solicitações de aprovação e revisão de documentos recebidas durante o período de delegação.
+* Visualize os documentos que estão aguardando sua aprovação.
+* Execute ações do widget Minhas aprovações, da página de detalhes do documento ou do painel de resumo.
+
+Eles podem realizar apenas as ações disponíveis para a sua função:
+
+* Se você for um aprovador, ele pode selecionar Aprovar, Aprovar com alterações ou Precisa trabalhar.
+* Se você for um revisor, ele poderá selecionar Análise completa. Eles não podem tomar decisões de aprovação no documento.
+
+As decisões que o usuário toma contam como suas decisões, de modo que as aprovações de documentos continuam em movimento enquanto você está fora. Ao retornar, você pode revisar suas decisões e alterar ou revogar qualquer uma delas, se necessário.
+
+No fluxo de trabalho de aprovação, as decisões delegadas mostram ambos os nomes, para que você possa ver quem tomou cada decisão em seu nome.
+
+Depois que a delegação for interrompida, o usuário ao qual você delegou não poderá mais tomar ou alterar decisões nas aprovações de documentos, incluindo revisões que já tenham aberto. Eles mantêm o acesso de Visualização aos documentos aos quais receberam acesso por meio da delegação. Para remover esse acesso, remova-o de cada documento.
+
+>[!IMPORTANT]
+>
+>Isso não se aplica a aprovações de prova. Aprovações de provas não podem ser delegadas, e os usuários com aprovações de documentos delegadas não têm acesso a aprovações de provas.
+
+
+</div>
+
 ## Delegar suas aprovações a outro usuário {#delegate-your-approvals-to-another-user}
 
 Você pode delegar os seguintes tipos de aprovações, independentemente de como a aprovação foi atribuída a você (seja atribuída diretamente a você, a uma equipe da qual você é membro ou à sua função de trabalho):
@@ -117,16 +149,18 @@ Você pode delegar os seguintes tipos de aprovações, independentemente de como
 * Aprovações de projetos
 * Aprovações de tarefas
 * Aprovações de problemas
+* <span class="preview">Aprovações de documentos</span>
 
-Não é possível delegar aprovações de planilhas de horas, documentos ou provas.
+Não é possível delegar aprovações de planilhas de horas, documentos ou provas. <span class="preview">No ambiente de Visualização, agora é possível delegar aprovações de documentos.</span>
 
 Considere o seguinte ao delegar aprovações:
 
 * Quando você delega aprovações, todas as suas aprovações são delegadas. Você não pode delegar solicitações de aprovação individuais.
 * Você pode delegar aprovações a apenas um usuário; não pode delegar aprovações a vários usuários ao mesmo tempo.\
-  Todas as aprovações de todos os projetos, tarefas e problemas são delegadas ao usuário que você designar.
+  Todas as aprovações de todos os projetos, tarefas, problemas e <span class="preview">documentos</span> são delegadas ao usuário que você designar.
 * No máximo 5 usuários podem delegar aprovações para o mesmo usuário ao mesmo tempo. Em outras palavras, um único usuário não pode ser designado como aprovador temporário para mais de 5 usuários ao mesmo tempo.
-* A atividade relacionada às aprovações é exibida na guia Atualizações. Você deve ter a opção Mostrar atualizações do sistema habilitada. O usuário que delega a aprovação e o usuário ao qual as aprovações estão sendo delegadas recebem uma notificação por email sobre a atividade de aprovação.
+* A atividade relacionada às aprovações é exibida na guia Updates > System activity. O usuário que delega a aprovação e o usuário ao qual as aprovações estão sendo delegadas recebem uma notificação por email sobre a atividade de aprovação.
+
 
 ### Delegar aprovações da área Página inicial
 
@@ -146,11 +180,11 @@ Para delegar aprovações a outro usuário:
 1. Especifique as seguintes informações na seção Delegar minhas aprovações:
 
    * **Nome**: comece a digitar o nome do usuário ao qual deseja delegar aprovações e clique no nome quando ele aparecer no menu suspenso.
-   * **Data de início**: selecione a data para que as aprovações comecem a ser encaminhadas. O encaminhamento começa às 12h na data selecionada.\
+   * **Data de início**: o Select exibe a data para as aprovações começarem a ser encaminhadas. O encaminhamento começa às 12h na data selecionada.\
      A Data inicial deve ser a data atual ou uma data futura.
    * **Data final**: siga um destes procedimentos:
-     * Selecione a data para que as aprovações parem de ser encaminhadas. O encaminhamento termina às 23h59 na data selecionada.
-     * Selecione **Nenhuma data de término** para configurar o Workfront para delegar aprovações indefinidamente.
+     * Select a data para as aprovações pararem de ser encaminhadas. O encaminhamento termina às 23h59 na data selecionada.
+     * **Não há data de término** para configurar o Workfront para delegar aprovações indefinidamente.
 
 1. Clique em **Salvar**.
 
@@ -166,11 +200,11 @@ Para delegar aprovações a outro usuário:
 1. Especifique as seguintes informações na seção Delegar minhas aprovações:
 
    * **Nome**: comece a digitar o nome do usuário ao qual deseja delegar aprovações e clique no nome quando ele aparecer no menu suspenso.
-   * **Data de início**: selecione a data para que as aprovações comecem a ser encaminhadas. O encaminhamento começa às 12h na data selecionada.\
+   * **Data de início**: o Select exibe a data para as aprovações começarem a ser encaminhadas. O encaminhamento começa às 12h na data selecionada.\
      A Data inicial deve ser a data atual ou uma data futura.
    * **Data final**: siga um destes procedimentos:
-     * Selecione a data para que as aprovações parem de ser encaminhadas. O encaminhamento termina às 23h59 na data selecionada.
-     * Selecione **Nenhuma data de término** para configurar o Workfront para delegar aprovações indefinidamente.
+     * Select a data para as aprovações pararem de ser encaminhadas. O encaminhamento termina às 23h59 na data selecionada.
+     * **Não há data de término** para configurar o Workfront para delegar aprovações indefinidamente.
 
 ## Atualizar ou interromper uma delegação de aprovações {#update-or-stop-an-approval-delegation}
 
@@ -198,10 +232,11 @@ Você pode exibir somente os seguintes tipos de delegações de aprovação no w
 * Aprovações de projetos
 * Aprovações de tarefas
 * Aprovações de problemas
+* <span class="preview">Aprovações de documentos</span>
 
 Para exibir aprovações delegadas:
 
 1. Clique no **[!UICONTROL Menu Principal]** ![Ícone do Menu Principal](assets/main-menu-icon.png) no canto superior direito e clique em **[!UICONTROL Página Inicial]**.
 1. (Condicional) Clique em **Personalizar** para adicionar o widget **Minhas aprovações**.
 1. No widget **Minhas aprovações**, clique no menu suspenso **Filtro** e clique em **Aprovações delegadas**.\
-   Todas as aprovações delegadas a você são exibidas na lista.
+   Todas as aprovações delegadas a você são exibidas na lista. <span class="preview">Aprovações de documentos delegados mostram o nome do usuário que os delegou a você.</span>
