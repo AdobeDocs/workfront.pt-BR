@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
+source-wordcount: '1653'
 ht-degree: 5%
 ---
 # Gerenciar exibições de registro
 
-<!--
+<span class="preview">As informações destacadas nesta página referem-se a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >Alguns elementos de visualização não estão disponíveis para todas as visualizações.
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* Por padrão, as exibições de registros são organizadas nas seguintes seções:
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **Minhas Exibições**: Exibições que você criou.
+  * **Exibições compartilhadas**: exibições compartilhadas com você por outras pessoas.
+  * **Exibições do Sistema**: Exibições criadas pelo sistema. As exibições do sistema estão disponíveis somente para exibições de lista.
 
-    You cannot rename of modify default view sections. 
+  Não é possível renomear seções de exibição padrão de modificação.
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* É possível criar seções personalizadas para suas exibições e movê-las ou as exibições compartilhadas com você para as seções personalizadas. Não é possível mover exibições do sistema para uma exibição personalizada.
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Semelhanças e diferenças entre visualizações de registro
 
@@ -284,6 +278,8 @@ A tabela a seguir mostra as semelhanças e diferenças entre as exibições de t
 | Exibir em tela inteira | ✓ | ✓ | ✓ |  |
 | Criar registros na exibição | ✓ | ✓ | ✓ | ✓ |
 | Dividir registros por suas conexões |          | ✓ |    |  |
+| Copiar ou duplicar exibição | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview">Exibir seções personalizadas</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## Criar ou editar exibições {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Para obter informações sobre exibições de lista, consulte [Gerenciar a exibi
    * Linha do tempo
    * Calendário
 
-1. Escolha um tipo de exibição e clique em **Criar**. Uma nova exibição é adicionada ao menu suspenso <!--<span class="preview">in the **My views** section</span>-->.
+1. Escolha um tipo de exibição e clique em **Criar**. Uma nova exibição é adicionada ao menu suspenso <span class="preview">na **seção Minhas exibições**</span>.
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">As exibições compartilhadas estão listadas na seção **Exibições compartilhadas**. </span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Para obter informações sobre exibições de lista, consulte [Gerenciar a exibi
 
    ![Criar caixa de exibição](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview">(Opcional) A partir de uma exibição criada ou compartilhada com você, passe o mouse sobre o nome da exibição e clique no menu **Mais** ![Mais menu](assets/more-menu.png) > **Mover para a seção** > escolha uma seção para mover a exibição para outra seção</span>
+
+   <span class="preview">Ou</span>
+
+   <span class="preview">Clique em **Nova seção** para criar uma seção.</span>
+
+   <span class="preview">A caixa **Nova seção** é aberta.</span>
+
+1. <span class="preview">(Condicional) Na caixa **Nova seção**, adicione um nome à seção e clique em **Criar**.</span>
+
+   <span class="preview">![Nova caixa de seção para exibições](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">O modo de exibição selecionado está posicionado sob a nova seção. Você pode mover exibições entre seções a qualquer momento.</span>
+
+   <span class="preview">As seções que você criar estarão visíveis somente para você. Outros usuários podem criar suas próprias seções.</span>
+
+1. <span class="preview">(Opcional) Passe o mouse sobre o nome de uma seção, clique no menu **Mais** ![Mais menu](assets/more-menu.png) e clique em **Renomear** para renomear uma seção.</span>
+
 1. (Opcional) Para editar um modo de exibição existente, clique no menu suspenso à direita do nome do modo de exibição atual, digite o nome de um modo de exibição no campo **Pesquisa** e pressione Enter no teclado.
 
    >[!TIP]
@@ -382,7 +386,6 @@ Para obter informações sobre exibições de lista, consulte [Gerenciar a exibi
    A visualização é exibida como uma nova guia. As exibições são exibidas na ordem cronológica de quando foram criadas ou compartilhadas com você.
 1. (Opcional) Clique no menu **Mais** ![Mais exibições de ícones de seta para baixo](assets/more-caret-down-icon-views.png) ao lado da última exibição para exibir todas as exibições do tipo de registro selecionado.
 
-   Exibições adicionais são exibidas no menu **Mais** após a última guia de exibição. O número ao lado do menu **Mais** mostra o número de exibições adicionais.
 1. (Opcional) Para renomear uma exibição depois de sua criação, clique no menu suspenso exibição e no menu **Mais** ![Mais menu](assets/more-menu.png) > **Renomear** para atualizar o nome da exibição
 
    Ou

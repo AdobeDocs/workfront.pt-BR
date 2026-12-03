@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 1%
 ---
 # Enviar solicitações do Planejamento do Adobe Workfront para criar registros
@@ -197,8 +197,12 @@ Ativar essa configuração torna os formulários de solicitação do Workfront P
    >
    >* Você tem acesso para exibir pelo menos um espaço de trabalho.
 
-1. Clique na **Que solicitação você deseja enviar?** barra para abrir uma lista de formulários de solicitação.
-1. Selecione um formulário de solicitação na lista ou comece a digitar o nome do formulário de solicitação e selecione-o quando ele aparecer na lista.
+1. Clique dentro da **Que solicitação você deseja enviar?** caixa de conversa para abrir uma lista de formulários de solicitação
+
+   Ou
+
+   <span class="preview">No ambiente de Visualização, clique em **Solicitar** dentro da caixa de conversa. </span>
+1. Select um formulário de solicitação na lista ou comece digitando o nome do formulário de solicitação e selecione-o quando ele aparecer na lista.
 
    Uma janela é aberta com o nome do formulário de solicitação na parte superior.
 

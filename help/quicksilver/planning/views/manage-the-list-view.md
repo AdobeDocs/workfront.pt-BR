@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 1%
 ---
 
@@ -127,6 +127,10 @@ Para obter mais informações sobre requisitos de acesso do Workfront, consulte 
 
 ## Gerenciar uma exibição de lista {#manage-a-list-view}
 
+>[!NOTE]
+>
+>Nem todas as áreas exibidas usando uma exibição de lista têm todos os elementos descritos nesta seção.
+
 As exibições de lista do Workfront Planning são semelhantes às listas aprimoradas do Workfront. A maioria dos elementos das exibições aprimoradas também existe nas exibições de lista no Workfront Planning.
 
 Para obter mais informações, consulte [Usar listas aprimoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >As visualizações são compartilhadas em todo o sistema. Se você criar uma visualização Projetos para um tipo de registro, poderá visualizá-la em outros tipos de registro que exibem projetos conectados.
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview">Você pode criar seções personalizadas para seus modos de exibição. Para obter mais informações, consulte [Gerenciar exibições de registros](/help/quicksilver/planning/views/manage-record-views.md). </span>
 
-   1. Passe o mouse sobre o nome de um modo de exibição existente e clique no menu **Mais** ![Mais menu](assets/more-menu.png), em seguida, clique em um dos seguintes:
-      * **Renomear**, para dar um novo nome à exibição
-      * **Compartilhar**, para compartilhar a exibição com outras pessoas. Quando alguém compartilha uma exibição com você, ela é exibida na área **Exibições Compartilhadas** do menu suspenso de exibições.
-      * **Excluir**, para excluir o modo de exibição.
-      * **Copiar com preferências** <span class="preview"><!--or **Copy with my changes**</span>-->, para copiar o modo de exibição com as alterações feitas, em vez de copiar o modo de exibição original que foi compartilhado com você. Isso está disponível somente em Exibições do sistema e Exibições compartilhadas.
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. Passe o mouse sobre o nome de um modo de exibição existente e clique no menu **Mais** ![Mais menu](assets/more-menu.png). Em seguida, dependendo do tipo de modo de exibição que você está acessando, clique em um dos seguintes:
+      * **Renomear**, para dar um novo nome à exibição. Isto está disponível somente para **Minhas Exibições**.
+      * **Compartilhar**, para compartilhar a exibição com outras pessoas. Quando alguém compartilha uma exibição com você, ela é exibida na área **Exibições Compartilhadas** do menu suspenso de exibições. Disponível para **Minhas Exibições** e **Exibições Compartilhadas**.
+      * **Excluir**, para excluir o modo de exibição. Não disponível para **Exibições do Sistema**.
+      * <span class="preview">**Copiar**, para copiar o modo de exibição.</span>
+      * **Copiar com preferências** <span class="preview">ou **Copiar com minhas alterações**</span>, para copiar o modo de exibição com as alterações feitas, em vez de copiar o modo de exibição original que foi compartilhado com você. Isso está disponível somente em **Exibições do Sistema** e **Exibições Compartilhadas**.
+      * <span class="preview">Mover para seção para mover o modo de exibição para uma seção existente ou nova que você criar. Para obter mais informações, consulte [Gerenciar exibições de registros](/help/quicksilver/planning/views/manage-record-views.md). </span>
+
+
 
       >[!NOTE]
       >

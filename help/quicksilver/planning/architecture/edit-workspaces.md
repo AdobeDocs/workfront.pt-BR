@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 578d30796b90bde9123847cc231e1a7948de4d52
 workflow-type: tm+mt
-source-wordcount: '819'
+source-wordcount: '952'
 ht-degree: 3%
 ---
 # Editar espaços de trabalho
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">As informações nesta página se referem a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>
+
+<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 
 {{planning-important-intro}}
@@ -185,6 +185,12 @@ Old:
    >Não é possível editar os espaços de trabalho na guia **Espaços de trabalho de amostra**. Recomendamos usar o pacote de modelos de vários espaços de trabalho para criar espaços de trabalho semelhantes aos da guia Espaço de trabalho de amostra e editar os seus próprios. Para obter informações, consulte [Criar espaços de trabalho](/help/quicksilver/planning/architecture/create-workspaces.md).
 1. (Opcional) Clique em **Mostrar tudo** para exibir espaços de trabalho adicionais. O link **Mostrar tudo** é exibido somente quando há mais de duas linhas de cartões de espaço de trabalho.
 1. (Opcional) Clique em K **Mostrar menos** para limitar o número de espaços de trabalho exibidos na tela.
+1. <span class="preview">(Opcional e condicional) Na guia **Espaços de Trabalho em que estou**, passe o mouse sobre um cartão de espaço de trabalho, clique no menu **Mais** e clique em **Fixar**.</span>
+
+   <span class="preview">O espaço de trabalho está fixado na parte superior da guia. Todos os outros espaços de trabalho são exibidos depois dos espaços de trabalho fixados, em ordem alfabética.</span>
+
+1. <span class="preview">(Opcional e condicional) Clique no ícone ![](assets/pin-icon.png) do **Pin** em um espaço de trabalho fixado ou no menu **Mais** e em **Desfixar** para remover um espaço de trabalho da área de espaços de trabalho fixados na parte superior da guia.</span>
+
 1. Para editar um espaço de trabalho, siga um destes procedimentos:
 
    * Passe o mouse sobre o cartão de espaço de trabalho e clique no menu **Mais** ![Mais menu](assets/more-menu.png) no canto superior direito do cartão
@@ -210,7 +216,7 @@ Old:
 
    * Adicione um nome ao espaço de trabalho. <!--did they add a label for this field?-->
    * **Descrição**: adicionar informações sobre o espaço de trabalho.
-   * Selecione um ícone para associar ao espaço de trabalho.
+   * Select um ícone para associar ao espaço de trabalho.
 
 1. Clique em **Salvar** para fechar a caixa Editar espaço de trabalho e aplicar as alterações.
 
@@ -227,7 +233,7 @@ Old:
 1. (Opcional) Para excluir uma seção do espaço de trabalho, faça o seguinte:
 
    1. Passe o mouse sobre o nome de uma seção, em seguida, clique no menu **Mais** ![Mais menus](assets/more-menu.png) e clique em **Excluir**. <!--add screen shot when UI is final?-->
-   1. Selecione uma nova seção para mover todos os tipos de registros para ela e clique em **Excluir**. <!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
+   1. Select uma nova seção para mover todos os tipos de registros para ela, em seguida, clique em **Excluir**. <!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
 
       Todos os tipos de registro são movidos para a seção de seleção, e a seção é excluída.
 

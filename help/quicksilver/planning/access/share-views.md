@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2111'
+source-wordcount: '2113'
 ht-degree: 1%
 ---
 # Compartilhar exibições
@@ -259,7 +259,7 @@ Você pode compartilhar exibições que criou ou exibições para as quais tem p
 
 1. Clique em **Salvar**.
 
-   Os usuários com os quais você compartilhou a visualização recebem uma notificação no aplicativo e por email sobre permissões para ela. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   Os usuários com os quais você compartilhou a visualização recebem uma notificação no aplicativo e por email sobre permissões para ela. <!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. Compartilhar o link copiado com outras pessoas. Os usuários que recebem o link devem ser usuários ativos e fazer logon no Workfront para acessar a página de tipo de registro e exibi-la na exibição selecionada.
 
@@ -293,9 +293,9 @@ Para compartilhar uma exibição publicamente no Workfront Planning:
 
    Isso abre a página do tipo de registro.
 
-1. Na guia exibição, execute um dos procedimentos a seguir:
+1. No menu suspenso Exibir, execute um dos procedimentos a seguir:
 
-   * Passe o mouse sobre o nome da guia da exibição que você deseja compartilhar e clique no menu **Mais** ![Mais menu](assets/more-menu.png) à direita do nome da exibição e clique em **Compartilhar**.
+   * Passe o mouse sobre o nome da exibição que você deseja compartilhar e clique no menu **Mais** ![Mais menu](assets/more-menu.png) à direita do nome da exibição e clique em **Compartilhar**.
 
    ![Mais menus para exibições expandidas com a opção de compartilhamento](assets/more-menu-for-views-expanded-with-share-option.png)
    * Clique em **Compartilhar** > **Compartilhar a exibição atual**
@@ -390,9 +390,9 @@ Na notificação por email, clique em **Exibir todas as notificações** e cliqu
 {{step1-to-planning}}
 
 1. Abra o espaço de trabalho cuja exibição você deseja interromper o compartilhamento e clique em um cartão de tipo de registro. Isso abre a página do tipo de registro.
-1. Na guia exibição, execute um dos procedimentos a seguir:
+1. No menu suspenso Exibir, execute um dos procedimentos a seguir:
 
-   * Passe o mouse sobre o nome da guia da exibição que você deseja compartilhar e clique no menu **Mais** ![Mais menu](assets/more-menu.png) à direita do nome da exibição e clique em **Compartilhar**.
+   * Passe o mouse sobre o nome da exibição que você deseja compartilhar e clique no menu **Mais** ![Mais menu](assets/more-menu.png) à direita do nome da exibição e clique em **Compartilhar**.
 
    * Clique em **Compartilhar** > **Compartilhar a exibição atual**
 

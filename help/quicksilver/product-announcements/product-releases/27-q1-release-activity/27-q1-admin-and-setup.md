@@ -4,10 +4,10 @@ description: Aprimoramentos do administrador no primeiro trimestre de 2027
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 0ea55dca0d6ac19d484741b3418e1238ac68c44e
+source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
 workflow-type: tm+mt
-source-wordcount: '554'
-ht-degree: 3%
+source-wordcount: '1119'
+ht-degree: 2%
 ---
 
 # Aprimoramentos do administrador no primeiro trimestre de 2027
@@ -15,6 +15,120 @@ ht-degree: 3%
 Esta página descreve as melhorias de Administrador feitas com a versão do Primeiro trimestre de 2027 no ambiente de Pré-visualização. Essas melhorias serão disponibilizadas no ambiente de produção, conforme indicado.
 
 Para obter uma lista de todas as alterações disponíveis neste momento no ciclo de lançamento do Primeiro trimestre de 2027, consulte [Visão geral da versão do Primeiro trimestre de 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
+
+## Nova preferência de sistema para aplicar lógica de exibição avançada em edições em massa
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+>[!BADGE Fluxo de trabalho Prime ou superior]{type=Informative}
+
+Agora é possível configurar se a lógica de exibição avançada funcionará ao editar objetos em massa, usando uma nova configuração nas preferências do sistema.
+
+Quando **Habilitar lógica de exibição avançada na edição em massa** é selecionado, a lógica de exibição avançada é avaliada e aplicada durante a edição em massa de objetos. A visibilidade e o comportamento dos campos são controlados dinamicamente com base nas regras e condições configuradas.
+
+Quando a opção não está selecionada, a lógica não é aplicada aos campos em objetos selecionados em massa.
+
+No momento, a opção é apenas para lógica de exibição avançada e não para outros tipos de lógica.
+
+Para obter mais informações, consulte [Configurar preferências do sistema](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md) e [Adicionar regras de lógica a formulários e campos personalizados](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md).
+
+## Converter lógica de exibição básica em lógica de exibição avançada
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+>[!BADGE Fluxo de trabalho Prime ou superior]{type=Informative}
+
+Quando você tem a lógica de exibição básica aplicada a um campo em um formulário personalizado e ativa a opção de lógica avançada, a lógica básica existente é convertida automaticamente em uma fórmula de lógica de exibição avançada. Não é necessário recriar a lógica.
+
+Para obter mais informações, consulte [Adicionar regras de lógica a formulários e campos personalizados](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md).
+
+## Adicionar aplicativos personalizados como páginas fixadas em modelos de layout
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Atualmente, os usuários do sistema têm a capacidade de ir para um aplicativo personalizado no Workfront e configurá-lo como uma página pessoal fixa. Esse aprimoramento permite que os administradores adicionem um aplicativo personalizado como uma página fixada em um modelo de layout.
+
+Os aplicativos personalizados devem ser criados separadamente antes de se tornarem disponíveis como opções de página fixa no modelo de layout.
+
+Para obter mais informações, consulte [Personalizar páginas fixadas usando um modelo de layout](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-pinned-pages.md) e [Criar aplicativos personalizados para o Workfront com o Adobe App Builder](/help/quicksilver/app-builder/app-builder.md).
+
+<!--
+
+## Control MCP tools access by access level
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now control what each user can do through the Workfront MCP server by setting an MCP tools access level on each access level. Choose from No access, Read, Create, or Update/Delete. Users see, and can call, only the MCP tools their access level allows.
+
+You can set the access for a single access level or for multiple access levels at once.
+
+The Read-only MCP tools and Write MCP tools options in System Preferences have been replaced by MCP tools access levels.
+
+For more information, see [Grant access to MCP tools](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-mcp-tools.md).
+
+## Share companies
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now share companies in Adobe Workfront, the same way you share other objects such as projects and tasks. Users with permission to share companies can grant other users, teams, roles, groups, companies, or business profiles View or Manage permissions on a company. You can also set whether only invited people can access a company or everyone in the system can view it, and copy a link to a company to send to someone.
+
+Administrators can control who can share companies by enabling the Share option for companies in an access level.
+
+For more information, see [Share a company](/help/quicksilver/workfront-basics/grant-and-request-access-to-objects/share-a-company.md) and [Grant access to companies](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-companies.md).
+
+-->
+
+## Alterações nos trimestres personalizados
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+A área Trimestres personalizados em Configuração foi renomeada para Datas e eventos.
+
+Dependendo dos pacotes que sua empresa adquiriu, você pode experimentar o seguinte como administrador do sistema:
+
+* Para clientes com um pacote do Workfront, a área Trimestres personalizados em Configuração foi renomeada para Datas e eventos. A funcionalidade nessa área não foi alterada para esses clientes.
+* Para clientes com um pacote Workfront e Planning, além de renomear a área Trimestres personalizados como Datas e eventos, as três seções a seguir também foram adicionadas à nova área:
+  * Trimestres personalizados
+  * Feriados regionais
+  * Eventos personalizados
+
+Agora você pode configurar um calendário personalizado nas áreas adicionais que incluem feriados ou eventos personalizados. Feriados e eventos personalizados são exibidos nas exibições de linha do tempo e calendário no Workfront Planning. Elas não estão visíveis no Workfront.
+
+Para obter mais informações, consulte [Configurar trimestres, datas e eventos personalizados](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
+
+## Constantes da fórmula
+
+>[!NOTE]
+>
+>Visualização: 2 de dezembro de 2026
+>Versão rápida de produção: a ser definida
+>Produção para todos: a ser definida
+
+Agora, os administradores podem criar constantes de fórmula: expressões reutilizáveis definidas globalmente que podem ser referenciadas em campos calculados. Defina uma expressão uma vez em **Configuração** > **Forms Personalizado** > **Constantes de fórmula** e faça referência a ela com a sintaxe {CONST:constantName} em campos calculados em vários formulários personalizados sem duplicar a lógica de cálculo. As constantes da fórmula também podem fazer referência a outras constantes da fórmula.
+
+<!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
 
 ## Promoção do ambiente disponível para o Workfront Planning
 
@@ -48,7 +162,7 @@ Ao compartilhar um formulário personalizado, agora é possível definir permiss
 
 Para obter mais informações, consulte [Compartilhar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/share-access-to-a-custom-form.md).
 
-## Marcar um campo personalizado como favorito
+## Marcar um campo personalizado como um campo em destaque
 
 >[!NOTE]
 >
@@ -56,9 +170,9 @@ Para obter mais informações, consulte [Compartilhar um formulário personaliza
 >Versão rápida de produção: 17 de dezembro de 2026
 >Produção para todos: 21 de janeiro de 2027
 
-Agora é possível marcar um campo personalizado como favorito, na lista de campos ou no designer de formulário personalizado. Quando você trabalha em determinadas listas e relatórios (como listas de projetos, tarefas e problemas) e cria filtros, visualizações e agrupamentos, os campos favoritos são exibidos na parte superior da lista de campos disponíveis na seção Sugerido.
+Agora é possível marcar um campo personalizado como um campo em destaque, na lista de campos ou no designer de formulário personalizado. Quando você trabalha em determinadas listas e relatórios (como listas de projetos, tarefas e problemas) e cria filtros, visualizações e agrupamentos, esses campos aparecem na parte superior da lista de campos disponíveis na seção **Campos de destaque**.
 
-Os campos marcados como favoritos também aparecem na parte superior da biblioteca de campos no designer de formulário.
+Os campos marcados como em destaque também aparecem na parte superior da biblioteca de campos no designer de formulário.
 
 Para obter mais informações, consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 

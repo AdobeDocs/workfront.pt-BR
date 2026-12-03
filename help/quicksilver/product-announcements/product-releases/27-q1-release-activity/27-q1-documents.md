@@ -4,10 +4,10 @@ description: Aprimoramentos nos documentos do primeiro trimestre de 2027
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: ff4e9e992a9f0cb216bc788a5811e7a34fb51f1b
 workflow-type: tm+mt
-source-wordcount: '548'
-ht-degree: 2%
+source-wordcount: '624'
+ht-degree: 1%
 ---
 
 # Aprimoramentos nos documentos do primeiro trimestre de 2027
@@ -15,6 +15,20 @@ ht-degree: 2%
 Esta página descreve as melhorias de Documentos feitas com a versão do Primeiro trimestre de 2027 para o ambiente de Pré-visualização. Essas melhorias serão disponibilizadas no ambiente de produção, conforme indicado.
 
 Para obter uma lista de todas as alterações disponíveis neste momento no ciclo de lançamento do Primeiro trimestre de 2027, consulte [Visão geral da versão do Primeiro trimestre de 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
+
+## Delegar aprovações de documento unificado
+
+>[!NOTE]
+>
+>Visualização: 3 de dezembro de 2026
+>Versão rápida de produção: 17 de dezembro de 2026
+>Produção para todos: 21 de janeiro de 2027
+
+Agora você pode delegar as aprovações dos documentos unificados a outro usuário, que pode aprovar, rejeitar ou marcar as revisões como concluídas em seu nome durante o período de delegação. As decisões delegadas mostram ambos os nomes no fluxo de trabalho de aprovação, portanto, fica claro quem tomou cada decisão.
+
+As aprovações de documentos e provas herdadas permanecem sem suporte.
+
+Para obter mais informações, consulte [Delegar solicitação de aprovação](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
 
 ## Avalie cenários do Workfront Fusion para o armazenamento em nuvem do Adobe e revisão e aprovação unificadas
 
@@ -51,24 +65,6 @@ O Adobe Cloud Drive v1.2.0 apresenta novas maneiras de fazer upload de arquivos,
 * **Abrir no Workfront:** Abra o local do Workfront de um item diretamente do Localizador, do Explorador de Arquivos ou da Atividade de Sincronização.
 
 Para obter mais informações, consulte [Usar a Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md) e [Solucionar Problemas da Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md).
-
-<!--
-
-## Delegate unified document approvals
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf during the delegation period. Delegated decisions show both names in the approval workflow, so it's clear who made each decision.
-
-Legacy document and proof approvals remain unsupported.
-
-For more information, see [Delegate approval request](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
-
--->
 
 <!--
 
