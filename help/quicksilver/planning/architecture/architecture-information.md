@@ -21,10 +21,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '243'
-ht-degree: 41%
+source-wordcount: '250'
+ht-degree: 40%
 ---
 # Arquitetura: índice do artigo
 
@@ -58,10 +58,11 @@ Os artigos nas seções a seguir descrevem como configurar os espaços de trabal
 * [Definir a área Configurações de um tipo de registro](/help/quicksilver/planning/architecture/configure-record-type-settings.md)
 * [Visão geral da hierarquia e da navegação estrutural](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)
 * [Criar hierarquias de espaços de trabalho](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)
+* [Gerenciar conexões dependentes](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
+* [Configurar regras de negócios do tipo de registro](/help/quicksilver/planning/architecture/configure-business-rules.md)
 
 <div class="preview">
 
-* [Gerenciar conexões dependentes](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
-* [Configurar regras de negócios do tipo de registro](/help/quicksilver/planning/architecture/configure-business-rules.md)
+* [Configurar Trimestres Personalizados para o Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)
 
 </div>

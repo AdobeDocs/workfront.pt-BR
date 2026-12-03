@@ -3,9 +3,9 @@ user-guide-title: Guia do Workfront
 user-guide-description: Use os documentos, tutoriais e recursos adicionais para saber como implementar e usar efetivamente o Adobe Workfront em sua organização.
 role: User
 feature-set: Workfront
-source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
+source-git-commit: 48d02c946361b528b95998d8bf6288d6ae5d1de7
 workflow-type: tm+mt
-source-wordcount: '14779'
+source-wordcount: '14791'
 ht-degree: 90%
 ---
 # Guia do Workfront {#using}
@@ -650,6 +650,7 @@ ht-degree: 90%
         * [Criar um formulário personalizado](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)
         * [Criar um formulário com base em uma cópia](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-from-copy.md)
         * [Adicionar campos calculados a um formulário](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md)
+        * [Criar e usar constantes de fórmula](administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md)
         * [Adicionar regras de lógica a formulários e campos personalizados](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md)
         * [Exemplos de lógica avançada em formulários personalizados](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/advanced-logic-examples.md)
         * [Restringir o acesso a dados financeiros em campos personalizados](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/restrict-access-to-financial-data.md)
@@ -2252,6 +2253,7 @@ ht-degree: 90%
     * [Visão geral dos tipos de registro entre espaços de trabalho](planning/architecture/cross-workspace-record-types-overview.md)
     * [Configurar recursos entre espaços de trabalho para tipos de registro](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [Configurar regras de negócios do tipo de registro](planning/architecture/configure-business-rules.md)
+    * [Configurar trimestres personalizados para o Adobe Workfront Planning](planning/architecture/configure-dates-and-events-for-planning.md)
     * [Definir a área Configurações de um tipo de registro](planning/architecture/configure-record-type-settings.md)
     * [Adicionar tipos de registro existentes de outro espaço de trabalho](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [Visão geral da conexão de tipos de registro](planning/architecture/connect-record-types-overview.md)

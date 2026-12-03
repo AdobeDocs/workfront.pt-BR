@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '2016'
+source-wordcount: '2111'
 ht-degree: 1%
 ---
 # Compartilhar exibições
@@ -41,11 +41,11 @@ ht-degree: 1%
 there are several mentions on how to share public links for global record types in secondary workspaces in this articel; you have to update all of these mentions when something changes
 -->
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">As informações destacadas nesta página referem-se a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>
+
+<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -199,6 +199,7 @@ Old:
 
 
 * As pessoas de fora da organização que têm acesso a uma exibição não podem criar outras exibições, editar a exibição compartilhada ou adicionar, excluir ou editar informações de registro na exibição.
+* <span class="preview"> As exibições que contêm campos locais do espaço de trabalho secundário de um tipo de registro global não estão acessíveis em nenhum outro espaço de trabalho. Os campos de registro global local são visíveis apenas no espaço de trabalho onde foram criados.</span>
 
 ## Compartilhar permissões para uma exibição internamente
 
@@ -248,7 +249,7 @@ Você pode compartilhar exibições que criou ou exibições para as quais tem p
 
    ![Compartilhar exibição com a equipe](assets/share-view-with-team-expanding-arrow-highlighted.png)
 
-1. Selecione um dos seguintes níveis de permissão no menu suspenso:
+1. Select um dos seguintes níveis de permissão no menu suspenso:
    * Exibir
    * Gerenciar
 

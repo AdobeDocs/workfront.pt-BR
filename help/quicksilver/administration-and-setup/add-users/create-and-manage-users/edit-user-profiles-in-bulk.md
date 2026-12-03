@@ -30,12 +30,15 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 8f0db359aea86d62fb75277fbad89deb80a8bea8
 workflow-type: tm+mt
-source-wordcount: '2612'
+source-wordcount: '2675'
 ht-degree: 4%
 ---
 # Editar perfis de usuário em massa
+
+<div class="preview">As informações destacadas nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
+
 
 Você pode editar contas de usuário em massa. Ao editar usuários em massa, somente os campos selecionados especificamente são atualizados com as mesmas informações para todos os usuários selecionados. Todos os outros campos não selecionados permanecem os mesmos para cada usuário individual, mesmo que sejam diferentes para cada usuário.
 
@@ -80,7 +83,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 {{step-1-to-users}}
 
-1. Selecione mais de um usuário e clique no **ícone Editar** ![ícone Editar](assets/edit-icon.png).
+1. Select mais de um usuário, em seguida, clique no **ícone Editar** ![ícone Editar](assets/edit-icon.png).
 
 1. Na caixa **Editar Usuário**, altere as informações em qualquer uma das seções e clique em **Salvar** a qualquer momento.
 
@@ -98,7 +101,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 ### Notificações
 
-Selecione as notificações por email que devem ser ativadas para os usuários.
+Select as notificações por email que devem ser ativadas para os usuários.
 
 Você pode selecionar notificações de resumo instantâneas e diárias. Todas as notificações de resumo diárias são entregues algum tempo depois do mesmo tempo para todos os usuários selecionados.
 
@@ -108,7 +111,7 @@ Para obter mais informações, consulte [Configurar notificações de eventos pa
 
 * **O usuário está ativo**: habilite esta opção para indicar que os usuários estão ativos. Usuários ativos usam uma licença Workfront. A desativação do campo desativa os usuários e os impede de fazer logon no Workfront.
 
-* **Nível de Acesso**: selecione o nível de acesso a ser atribuído a esses usuários. Todos os usuários selecionados terão o mesmo nível de acesso.
+* **Nível de Acesso**: o Select definiu o nível de acesso a ser atribuído a esses usuários. Todos os usuários selecionados terão o mesmo nível de acesso.
 
   Ao atribuir um nível de acesso aos usuários, você pode atribuir um nível igual ou inferior ao seu próprio nível de acesso. (Por exemplo, se o seu nível de acesso for Padrão, você não poderá atribuir o nível de acesso Administrador.)
 
@@ -141,7 +144,7 @@ Para obter mais informações, consulte [Configurar notificações de eventos pa
 * **Empresa**: a empresa dos usuários. Os usuários podem ser associados a apenas uma empresa. Você deve criar uma empresa antes de associá-la a um usuário. Somente empresas ativas são exibidas na lista. Para obter informações sobre como criar empresas, consulte [Criar e editar empresas](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md).
 * **Equipe interna**: especifique a equipe interna dos usuários. Os usuários só podem ter uma equipe inicial.
 * **Outras equipes**: os usuários podem pertencer a várias equipes.
-* **Grupo padrão**: selecione um grupo apropriado para atribuir os usuários. Isso dá aos usuários a capacidade de acessar objetos que são compartilhados com o grupo. Você também pode compartilhar modelos de layout com um Grupo padrão.
+* **Grupo padrão**: o Select é um grupo apropriado para atribuir os usuários. Isso dá aos usuários a capacidade de acessar objetos que são compartilhados com o grupo. Você também pode compartilhar modelos de layout com um Grupo padrão.
 
   Este campo é obrigatório. Todos os usuários devem estar associados a um grupo padrão. Se você não selecionar um, seu Grupo Padrão será atribuído como o Grupo Padrão.
 
@@ -194,6 +197,8 @@ Para obter mais informações, consulte [Configurar notificações de eventos pa
 
   Para obter mais informações sobre como configurar usuários com acesso administrativo, consulte [Conceder acesso aos usuários](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
+  <div class="preview">Se os usuários tiverem funções de trabalho definidas por data, as datas serão mantidas quando você editar os usuários em massa. Para definir funções de trabalho por data, edite o perfil do usuário. Para obter mais informações, consulte <a href="/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md">Editar perfil de usuário</a>.</div>
+
 * (Condicional) Se você selecionou uma ou várias **Outras funções**, o campo **Porcentagem de disponibilidade de FTE** será exibido para cada função. Especifique que porcentagem de tempo dos cronogramas dos usuários está alocada para cada função de trabalho. O valor padrão para a Porcentagem de Disponibilidade FTE para as Outras Funções é 0%.
 
   Se Outras Funções tiverem 0% de Disponibilidade FTE, elas não serão exibidas no Planejador de Recursos, a menos que os usuários sejam atribuídos a tarefas nessas funções.
@@ -222,8 +227,8 @@ Para obter mais informações, consulte [Configurar notificações de eventos pa
   * Como administrador de grupo, você pode ver os Perfis de planilha de horas no nível do sistema, bem como aqueles associados aos grupos que você gerencia.
   * Como um usuário com uma licença Padrão ou de Plano e acesso para editar usuários, você pode ver somente Perfis de planilha de horas no nível do sistema. Para obter mais informações sobre Perfis de Planilha de Horas no nível do grupo, consulte [Criar, editar e atribuir perfis de planilha de horas](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
 
-* **Tipo de Hora Padrão**: Selecione o tipo de hora padrão para os usuários. Esse é o tipo de hora usado por padrão quando os usuários registram tempo.
-* **Tipos de Horas Disponíveis**: Selecione os tipos de horas que devem estar disponíveis para os usuários. Esses tipos de horas estão visíveis em qualquer lugar no Workfront, onde os usuários possam registrar horas. Os usuários só podem ver os tipos de horas que estão ativados no nível do projeto, bem como no nível do usuário. Para obter mais informações sobre quais tipos de horas estão disponíveis para os usuários, consulte [Definir tipos de horas e disponibilidade](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
+* **Tipo de Hora Padrão**: o Select é o tipo de hora padrão para os usuários. Esse é o tipo de hora usado por padrão quando os usuários registram tempo.
+* **Tipos de Horas Disponíveis**: Select os tipos de horas que devem estar disponíveis para os usuários. Esses tipos de horas estão visíveis em qualquer lugar no Workfront, onde os usuários possam registrar horas. Os usuários só podem ver os tipos de horas que estão ativados no nível do projeto, bem como no nível do usuário. Para obter mais informações sobre quais tipos de horas estão disponíveis para os usuários, consulte [Definir tipos de horas e disponibilidade](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
 * **FTE**: este é o equivalente de tempo integral dos usuários. O Workfront usa esse número para calcular a disponibilidade dos usuários com base na Programação Default apenas quando as Preferências de Gerenciamento de Recursos no nível do sistema são definidas como A Programação Default.
 
   O FTE indica a quantidade de tempo que os usuários podem gastar no trabalho. Isso inclui as despesas gerais e o tempo gasto no trabalho do projeto. Por exemplo, o tempo gasto em reuniões ou treinamento também é incluído no FTE.
@@ -279,6 +284,7 @@ Para obter informações sobre como criar formulários personalizados, consulte 
 Digite o comentário que deseja enviar aos usuários e à área Atualizações dos perfis de usuários.
 
 <!--
+
    <table style="table-layout:auto"> 
     <col> 
     <col> 
@@ -423,5 +429,6 @@ Digite o comentário que deseja enviar aos usuários e à área Atualizações d
      </tr> 
     </tbody> 
    </table>
+
 -->
 

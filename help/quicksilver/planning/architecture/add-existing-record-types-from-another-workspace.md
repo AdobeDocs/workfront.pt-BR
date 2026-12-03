@@ -30,20 +30,20 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '781'
+source-wordcount: '891'
 ht-degree: 2%
 ---
 # Adicionar tipos de registro existentes de outro espaço de trabalho
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">As informações destacadas nesta página referem-se a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>
+
+<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 Como um gerenciador de espaço de trabalho, você pode adicionar um tipo de registro que existe em outro espaço de trabalho a um espaço de trabalho gerenciado no Adobe Workfront Planning.
 
@@ -167,36 +167,31 @@ And
 1. Clique em **Continuar**.
 1. (Condicional) Na caixa **Escolher o tipo de registro**, clique no cartão do tipo de registro que deseja adicionar de um espaço de trabalho existente e clique em **Adicionar**.
 
-Se você estiver usando o ambiente de Visualização, clique para selecionar vários tipos de registro e em **Adicionar**. Todos os tipos de registros globais de todos os espaços de trabalho em que estão disponíveis são exibidos na lista.
+   Clique para selecionar vários tipos de registro e, em seguida, clique em **Adicionar**. Todos os tipos de registros globais de todos os espaços de trabalho em que estão disponíveis são exibidos na lista.
 
-O tipo de registro é adicionado ao espaço de trabalho secundário selecionado e o ícone **Tipo de registro global** ![Ícone de registro global no espaço de trabalho secundário](assets/global-icon-secondary-workspace.png) é exibido no cartão do tipo de registro.
-O ícone de tipo de registro global inclui uma seta quando exibida em um tipo de registro no espaço de trabalho secundário, para indicar que o tipo de registro foi adicionado a partir de um tipo de registro existente.
+   O tipo de registro é adicionado ao espaço de trabalho secundário selecionado e o ícone **Tipo de registro global** ![Ícone de registro global no espaço de trabalho secundário](assets/global-icon-secondary-workspace.png) é exibido no cartão do tipo de registro.
 
-As seguintes situações ocorrem:
+   >[!TIP]
+   >
+   >O ícone de tipo de registro global inclui uma seta quando exibida em um tipo de registro no espaço de trabalho secundário, para indicar que o tipo de registro foi adicionado a partir de um tipo de registro existente.
 
-* As seguintes informações também são adicionadas do tipo de registro global existente:
 
-  * Todos os campos originais
-  * Todas as conexões de registro
-* Não é possível exibir registros adicionados do espaço de trabalho original do tipo de registro do espaço de trabalho secundário.
-* Você pode exibir registros adicionados do espaço de trabalho original do tipo de registro nesse espaço de trabalho, somente no espaço de trabalho original, se tiver pelo menos permissões de Exibição para esse espaço de trabalho.
-* O campo somente leitura **Workspace** é adicionado à nova exibição de tabela do tipo de registro. O campo exibe o espaço de trabalho onde cada registro foi criado.
+   As seguintes situações ocorrem:
 
-  >[!NOTE]
-  >
-  >Não é possível editar a aparência do novo tipo de registro, as configurações adicionais ou os campos originais. É possível editar o tipo de registro e todos os campos e configurações originais somente no espaço de trabalho original.
-  >
+   * As seguintes informações também são adicionadas do tipo de registro global existente:
 
-  <!--
-      At release, change the note above with this:
-      >[!NOTE]
-      >
-      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
-      >
-      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
-      >
-      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
-      -->
+     * Todos os campos originais
+     * Todas as conexões de registro
+   * Não é possível exibir registros adicionados do espaço de trabalho original do tipo de registro do espaço de trabalho secundário.
+   * Você pode exibir registros adicionados do espaço de trabalho original do tipo de registro nesse espaço de trabalho, somente no espaço de trabalho original, se tiver pelo menos permissões de Exibição para esse espaço de trabalho.
+   * O campo somente leitura **Workspace** é adicionado ao tipo de registro global em ambos os espaços de trabalho na exibição de tabela. O campo exibe o espaço de trabalho onde cada registro foi criado.
+
+     >[!NOTE]
+     >
+     >No ambiente de Produção, não é possível editar a aparência do tipo de registro importado, as configurações adicionais ou os campos originais. É possível editar o tipo de registro e todos os campos e configurações originais somente no espaço de trabalho original.
+     >
+     ><span class="preview">No ambiente de Visualização, não é possível editar a aparência do novo tipo de registro, as configurações adicionais ou os campos originais, mas você pode adicionar mais campos a ele. Os novos campos são locais para o espaço de trabalho secundário. </span>
+     >      
 
 1. (Opcional) Passe o mouse sobre o ícone do tipo de registro global ![Ícone de registro global no espaço de trabalho secundário](assets/global-icon-secondary-workspace.png) para exibir o nome do espaço de trabalho original do qual o tipo de registro foi adicionado.
 1. (Opcional) Clique em, em seguida arraste e solte o tipo de registro recém-adicionado em qualquer seção no espaço de trabalho.
@@ -209,13 +204,16 @@ As seguintes situações ocorrem:
 
    Para obter mais informações, consulte a seção &quot;Excluir tipos de registros globais&quot; no artigo [Excluir tipos de registros](/help/quicksilver/planning/architecture/delete-record-types.md).
 
+1. <span class="preview">Na exibição de tabela, clique no ícone **+** no canto superior direito para adicionar novos campos. </span>
+
+   <span class="preview">Você pode adicionar até 100 campos a um espaço de trabalho secundário. Os campos locais são visíveis somente em seu próprio espaço de trabalho. </span>
+
+   <span class="preview">Para obter informações, consulte [Criar campos](/help/quicksilver/planning/fields/create-fields.md).</span>
+
 <!--
-This will be released later with another epic: 
-1. In the table view, click the **+** icon in the upper-right corner to add new fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
-1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the new record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.
+1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
 -->
 
-&lt;!—verificando com Lilit se podemos adicionar automações ou solicitar formulários aos RTs globais secundários??—adicionar etapa com links para esses artigos se/ quando sim—>
 
 
 
