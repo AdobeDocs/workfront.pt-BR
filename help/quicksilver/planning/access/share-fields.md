@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1551'
 ht-degree: 2%
 ---
 
@@ -135,12 +135,7 @@ Para obter mais informações sobre requisitos de acesso do Workfront, consulte 
 
 * Você pode exigir que os usuários tenham acesso a Dados financeiros em seu nível de acesso antes que eles possam acessar um campo do tipo moeda.
 
-  Veja a seguir uma lista de qual acesso será necessário para os Dados financeiros e quais permissões elas receberão no campo:
-
-  * **Nenhuma permissão necessária**: eles não precisarão de acesso a Dados financeiros para acessar o campo.
-  * **Geral**: se tiverem acesso ao **Exibir Finanças Gerais**, poderão exibir o campo; se tiverem **Editar Finanças Gerais**, poderão editar os valores do campo.
-  * **Cobrança**: se tiverem acesso **Exibir Taxas de Cobrança**, poderão ver o campo; se tiverem **Editar Taxas de Cobrança**, poderão editar os valores do campo.
-  * **Custo**: se eles tiverem acesso **Exibir Taxas de Custo**, poderão ver o campo; se eles tiverem **Editar Taxas de Custo**, poderão editar os valores do campo.
+  Para obter informações, consulte a seção &quot;Currency&quot; no artigo [Criar campos](/help/quicksilver/planning/fields/create-fields.md).
 
   >[!NOTE]
   >

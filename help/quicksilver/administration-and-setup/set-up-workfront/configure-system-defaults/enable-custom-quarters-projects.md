@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '543'
+source-wordcount: '550'
 ht-degree: 7%
 ---
 # Habilitar trimestres personalizados para projetos do Workfront
@@ -140,7 +140,7 @@ When we release fiscal weeks, replace the table above with this:
 
 1. No ambiente de Produção, clique em **[!UICONTROL Trimestres personalizados]**.
 
-1. <span class="preview">(Condicional) No ambiente de Visualização, clique em **[!UICONTROL Datas e eventos]**</span>
+1. <span class="preview">(Condicional) No ambiente de Visualização, clique em **[!UICONTROL Datas e eventos]**.</span>
 
    <span class="preview">A página **Trimestres personalizados** é aberta na seção **Datas e eventos**.</span>
 
@@ -157,7 +157,7 @@ When we release fiscal weeks, replace the table above with this:
    >
    > Se sua empresa comprou o [!DNL Workfront Planning], você não poderá salvar trimestres personalizados se houver lacunas ou sobreposições entre os trimestres.
    >![Trimestres personalizados com aviso de sobreposição](assets/custom-quarters-with-overlap-warning.png)
-   >Intervalos e sobreposições entre os trimestres são permitidos somente para [!DNL Workfront] clientes.
+   >Intervalos e sobreposições entre os trimestres são permitidos para [!DNL Workfront] somente clientes que não têm um pacote do Planning.
 
 1. (Opcional e condicional) Se sua empresa comprou apenas o [!DNL Workfront], sem o [!DNL Workfront Planning], crie um elemento de relatório que faça referência aos trimestres fiscais.
 

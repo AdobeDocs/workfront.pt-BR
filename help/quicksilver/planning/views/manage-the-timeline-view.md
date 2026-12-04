@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '5209'
 ht-degree: 2%
@@ -689,8 +689,12 @@ Atualize as configurações de exibição da linha do tempo para indicar quais i
 
 1. <span class="preview">(Condicional e opcional) Se você for um administrador do sistema, clique em uma das opções a seguir para ir para a área Configuração e configurar eventos ou calendários de feriados:</span>
 
-   * <span class="preview">**Editar calendários de eventos**</span>
-   * <span class="preview">**Editar calendários de feriados**</span>
+   <div class="preview">
+
+   * **Editar calendários de eventos**
+   * **Editar calendários de feriados**
+
+   </div>
 
    Para obter informações, consulte [Configurar trimestres personalizados para o Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
 
