@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 9%
+source-wordcount: '520'
+ht-degree: 11%
 ---
 # Enviar um relatório no ambiente de pré-visualização da sandbox
 
@@ -88,22 +88,13 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 
 ## Agendar relatórios no ambiente de Pré-visualização
 
-* [Agendar relatórios no ambiente de Pré-visualização](#schedule-reports-in-the-preview-environment)
-
-### Agendar relatórios no ambiente de Pré-visualização
-
-Se um relatório entregue é produzido ou não no ambiente de Pré-visualização depende se **Receber emails deste ambiente de teste** está habilitado ou não.
-
-Para obter informações sobre como habilitar emails do ambiente de sandbox, consulte [Habilitar a entrega de emails do ambiente de sandbox de visualização](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md).
-
-![Receber emails da opção de sandbox](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
 O agendamento de relatórios para entrega no ambiente de Pré-visualização é idêntico ao agendamento de relatórios no ambiente de Produção. Para obter informações sobre como agendar um relatório para entrega, consulte [Visão geral da entrega de relatórios](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
 
-Quando você agenda um relatório para entrega no ambiente de Pré-visualização, os seguintes cenários existem:
+>[!IMPORTANT]
+>
+>Ao agendar um relatório para entrega no ambiente de Pré-visualização, o sistema não envia um email para o usuário que está recebendo o relatório e nenhum arquivo é produzido, mesmo se a configuração Receber emails desse ambiente de teste estiver ativada.
 
-* Quando **Receber emails deste ambiente de teste** está desabilitado para o usuário que está recebendo o relatório, nenhum arquivo é produzido ao agendar o relatório para entrega.
-* Quando **Receber emails deste ambiente de teste** está habilitado para o usuário que está recebendo o relatório, o arquivo produzido ao agendar o relatório para entrega é adicionado na guia Documentos do usuário.
 
 ## Agendar relatórios no ambiente de sandbox de atualização personalizada
 
