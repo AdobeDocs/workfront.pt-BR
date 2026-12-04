@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1318'
-ht-degree: 10%
+source-wordcount: '1425'
+ht-degree: 9%
 ---
 # Criar um relatório de KPI em um painel da tela
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -117,7 +119,7 @@ Há muitas opções de configuração disponíveis para criar um relatório de K
 
    1. No painel esquerdo, clique no ícone **Criar KPI** ![Criar KPI](assets/build-kpi-icon.png).
 
-   1. Clique em **Selecionar campo** e especifique o campo que deseja adicionar ao relatório.
+   1. Clique em **campo do Select** e especifique o campo que deseja adicionar ao relatório.
 
    1. No menu suspenso **Tipo de agregação**, selecione como os dados são acumulados para produzir a saída de KPI. As opções nesse campo variam de acordo com o tipo de campo selecionado na etapa anterior.
 
@@ -132,6 +134,12 @@ Há muitas opções de configuração disponíveis para criar um relatório de K
    1. (Opcional) Para atualizar qualquer uma das configurações de coluna existentes, selecione a coluna que deseja atualizar na seção **Colunas atuais** e atualize as informações desejadas (por exemplo, rótulo, status vinculado e regras de formatação).
 
    1. Clique em **Adicionar coluna** e selecione o campo que deseja exibir como uma coluna na tabela. Repita esse processo para cada coluna que deseja adicionar.
+
+   1. <span class="preview">Configurar opções de classificação padrão:</span>
+
+      1. <span class="preview">Para habilitar a classificação de uma coluna, na guia **Colunas**, clique no ícone **Classificar** ![Classificar](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Para definir crescente ou decrescente como padrão, clique na guia **Classificar** próxima à parte superior da página e clique no ícone de classificação **Crescente** ![Crescente](assets/ascending-icon.png) ou **Decrescente** ![Decrescente](assets/descending-icon.png) próximo à coluna desejada. A visualização da tabela é atualizada para refletir a nova ordem de classificação.</span>
+      1. <span class="preview">Para remover a capacidade de classificar por coluna, clique na guia **Classificar** próxima à parte superior da página e clique no ícone **Excluir** ![Crescente](assets/delete.png) próximo à coluna desejada. A visualização da tabela é atualizada para refletir a nova ordem de classificação.</span>
 
 1. No painel esquerdo, clique no ícone do **Configurações do Grupo de Drilldown** ![Ícone do grupo de Drilldown](assets/drilldown-group-icon.png) e, em seguida, adicione agrupamentos para a tabela de drill-down.
 
@@ -166,11 +174,11 @@ Para obter mais informações sobre exemplos de relatório de KPI, consulte [Cri
 
    1. No painel esquerdo, clique no **ícone Criar KPI** ![Criar KPI](assets/build-kpi-icon.png).
 
-   1. Clique em **Selecionar campo**.
+   1. Clique em **campo do Select**.
 
    1. Localize e selecione a pasta **Aprovação de documentos**.
 
-   1. Selecione **Status**.
+   1. **Status** do Select.
 
    1. No menu suspenso **Tipo de agregação**, selecione **Contagem**.
 
@@ -178,7 +186,7 @@ Para obter mais informações sobre exemplos de relatório de KPI, consulte [Cri
 
    1. No painel esquerdo, clique no ícone **Filtro** ![Filtro](assets/filter-icon.png).
 
-   1. Selecione **Editar filtro**.
+   1. Select **Editar filtro**.
 
    1. Clique em **Adicionar condição**.
 

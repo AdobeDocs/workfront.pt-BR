@@ -21,12 +21,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 9%
+source-wordcount: '493'
+ht-degree: 8%
 ---
 # Agrupar dados de relatório em um painel da tela
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -88,6 +90,8 @@ Em um relatório de tabela, o agrupamento organiza as linhas do próprio relató
 
 1. Clique em **Adicionar agrupamento** e selecione o campo pelo qual deseja agrupar. O agrupamento aparece na visualização à direita.
 
+1. <span class="preview">(Opcional) Para agrupar um campo de data por um período específico, clique em **Agrupar por** e selecione a opção desejada.</span>
+
 1. (Opcional) Repita para adicionar mais agrupamentos.
 
 ## Configurar agrupamentos de detalhamento em relatórios de gráfico e KPI
@@ -97,6 +101,8 @@ No gráfico e nos relatórios de KPI, você não agrupa a visualização princip
 1. Na caixa de diálogo **Configurar**, clique no ícone **Configurações do Grupo de Detalhamento** no painel esquerdo.
 
 1. Clique em **Adicionar agrupamento** e selecione o campo pelo qual deseja agrupar a tabela de detalhamento.
+
+1. <span class="preview">(Opcional) Para agrupar um campo de data por um período específico, clique em **Agrupar por** e selecione a opção desejada.</span>
 
 ## Configurar segmentos em um relatório de tabela dinâmica
 
