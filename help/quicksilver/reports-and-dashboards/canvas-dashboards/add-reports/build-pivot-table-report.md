@@ -5,12 +5,14 @@ title: Criar um relatório de tabela dinâmica em um painel da tela de desenho
 description: É possível adicionar um relatório de tabela dinâmica a um Painel da tela para ver os totais agregados dos dados em um formato de tabela.
 author: Courtney
 feature: Reports and Dashboards
-source-git-commit: 63ee9b3bd23d0715909018835adbc60739ab45c2
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1481'
+source-wordcount: '1588'
 ht-degree: 7%
 ---
 # Criar um relatório de tabela dinâmica em um painel da tela de desenho
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -136,6 +138,12 @@ Há muitas opções de configuração disponíveis para criar um relatório de t
 
    1. Clique em **Adicionar coluna** e selecione o campo que deseja exibir como uma coluna na tabela de detalhamento. Repita esse processo para cada coluna que deseja adicionar.
 
+   1. <span class="preview">Configurar opções de classificação padrão:</span>
+
+      1. <span class="preview">Para habilitar a classificação de uma coluna, na guia **Colunas**, clique no ícone **Classificar** ![Classificar](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Para definir crescente ou decrescente como padrão, clique na guia **Classificar** próxima à parte superior da página e clique no ícone de classificação **Crescente** ![Crescente](assets/ascending-icon.png) ou **Decrescente** ![Decrescente](assets/descending-icon.png) próximo à coluna desejada. A visualização da tabela é atualizada para refletir a nova ordem de classificação.</span>
+      1. <span class="preview">Para remover a capacidade de classificar por coluna, clique na guia **Classificar** próxima à parte superior da página e clique no ícone **Excluir** ![Crescente](assets/delete.png) próximo à coluna desejada. A visualização da tabela é atualizada para refletir a nova ordem de classificação.</span>
+
 1. Clique em **Salvar** para criar o relatório e adicioná-lo ao painel.
 
 ## Criar um exemplo de relatório de tabela dinâmica
@@ -176,9 +184,9 @@ Nesta seção, veremos as etapas para criar um relatório de tabela dinâmica qu
 1. Siga as etapas abaixo para configurar a seção **Filtro**:
 
    1. No painel esquerdo, clique no ícone **Filtro** ![Filtro](assets/filter-icon.png).
-   1. Selecione **Editar filtro** e **Adicionar condição**.
+   1. Select **Editar filtro**, depois **Adicionar condição**.
    1. Clique no filtro de condição vazio e em **Escolher um Campo**.
-   1. Selecione **Status**.
+   1. **Status** do Select.
    1. Altere o operador para **Igual** e escolha *em andamento*.
 
 1. Siga as etapas abaixo para configurar a seção **Configurações de Coluna de Detalhamento**:

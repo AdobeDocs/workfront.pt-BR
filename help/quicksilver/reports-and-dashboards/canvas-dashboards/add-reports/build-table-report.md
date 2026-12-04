@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1179'
-ht-degree: 12%
+source-wordcount: '1290'
+ht-degree: 11%
 ---
 # Criar um relatório de tabela em um painel da tela
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -113,13 +115,18 @@ Há muitas opções de configuração disponíveis para criar um relatório de t
 
 1. Siga as etapas abaixo para configurar a seção **Tabela de compilação**:
 
-   1. No painel esquerdo, clique no ícone **Colunas da tabela** ![Criar tabela](assets/drilldown-column.png).
+1. No painel esquerdo, clique no ícone **Colunas da tabela** ![Criar tabela](assets/drilldown-column.png).
 
-   1. Clique em **Adicionar coluna** e selecione o campo que deseja exibir como uma coluna na tabela. A coluna é exibida na seção de visualização à direita.
+   1. Adicionar ou remover colunas:
 
+      1. Clique em **Adicionar coluna** e selecione o campo que deseja exibir como uma coluna na tabela. A coluna é exibida na seção de visualização à direita.
+      1. Repita a etapa acima para cada coluna que deseja adicionar.
 
+   1. <span class="preview">Configurar opções de classificação padrão:</span>
 
-   1. Repita a etapa acima para cada coluna que deseja adicionar.
+      1. <span class="preview">Para habilitar a classificação de uma coluna, na guia **Colunas**, clique no ícone **Classificar** ![Classificar](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Para definir crescente ou decrescente como padrão, clique na guia **Classificar** próxima à parte superior da página e clique no ícone de classificação **Crescente** ![Crescente](assets/ascending-icon.png) ou **Decrescente** ![Decrescente](assets/descending-icon.png) próximo à coluna desejada. A visualização da tabela é atualizada para refletir a nova ordem de classificação.</span>
+      1. <span class="preview">Para remover a capacidade de classificar por coluna, clique na guia **Classificar** próxima à parte superior da página e clique no ícone **Excluir** ![Crescente](assets/delete.png) próximo à coluna desejada. A visualização da tabela é atualizada para refletir a nova ordem de classificação.</span>
 
 1. No painel esquerdo, clique no ícone **Filtro** ![Filtro](assets/filter-icon.png) e configure as condições que determinam quais dados são exibidos.
 
@@ -200,7 +207,7 @@ Para obter mais informações sobre exemplos de relatório de tabela, consulte [
    1. No painel esquerdo, clique no ícone da **guia Filtro** ![filtro](assets/filter-tab.png).
    1. Clique em **Editar Filtro** e depois em **Adicionar condição**.
    1. Clique no filtro de condição vazio e em **Escolher um Campo**.
-   1. Selecione **Status**.
+   1. **Status** do Select.
    1. Altere o operador para **Igual** e digite _aprovação pendente_ na caixa de texto.
       ![exemplo de filtro de tabela de aprovação pendente](assets/pending-approval-table-filter.png)
    1. (Opcional) Adicione mais filtros conforme descrito na seção **Filtros opcionais** abaixo.

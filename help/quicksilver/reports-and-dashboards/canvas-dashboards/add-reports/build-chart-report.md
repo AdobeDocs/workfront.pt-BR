@@ -23,12 +23,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '1831'
+source-wordcount: '1957'
 ht-degree: 7%
 ---
 # Criar um relatório de gráfico em um painel da tela
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -139,7 +141,7 @@ Há muitas opções de configuração disponíveis para criar um relatório de g
 1. (Opcional) Ative **Ocultar eixo**.
 1. (Opcional) Insira um **Valor da linha de referência** para definir um destino ou limite no gráfico.
 1. Escolha um **Tipo de linha** no menu suspenso.
-1. Selecione o botão **Atualizar campo** na segunda seção, localize e selecione o segundo campo que deseja exibir no gráfico.
+1. Clique no botão **Atualizar campo** na segunda seção e localize e selecione o segundo campo que deseja exibir no gráfico.
 
 
 ### Gráfico de pizza
@@ -188,13 +190,21 @@ Siga as etapas abaixo para configurar a seção **Configurações de Coluna de D
 
 1. Clique em **Adicionar coluna** e selecione o campo que deseja exibir como uma coluna na tabela. Repita esse processo para cada coluna que deseja adicionar.
 
+1. <span class="preview">Configurar opções de classificação padrão:</span>
+
+   1. <span class="preview">Para habilitar a classificação de uma coluna, na guia **Colunas**, clique no ícone **Classificar** ![Classificar](assets/add-sort-icon.png).</span>
+   1. <span class="preview">Para definir crescente ou decrescente como padrão, clique na guia **Classificar** próxima à parte superior da página e clique no ícone de classificação **Crescente** ![Crescente](assets/ascending-icon.png) ou **Decrescente** ![Decrescente](assets/descending-icon.png) próximo à coluna desejada. A visualização da tabela é atualizada para refletir a nova ordem de classificação.</span>
+   1. <span class="preview">Para remover a capacidade de classificar por coluna, clique na guia **Classificar** próxima à parte superior da página e clique no ícone **Excluir** ![Crescente](assets/delete.png) próximo à coluna desejada. A visualização da tabela é atualizada para refletir a nova ordem de classificação.</span>
+
 ### Configurações do grupo de detalhamento
 
-No painel esquerdo, clique no ícone **Configurações do Grupo de Detalhamento** ![Configurações do Grupo](assets/drilldown-group-icon.png) e adicione agrupamentos para a tabela de detalhamento.
+1. No painel esquerdo, clique no ícone **Configurações do Grupo de Detalhamento** ![Configurações do Grupo](assets/drilldown-group-icon.png) e adicione agrupamentos para a tabela de detalhamento.
 
-Para obter mais informações, consulte [Configurar agrupamentos de detalhamento no gráfico e relatórios de KPI](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) em [Agrupar dados de relatório em um Painel da Tela](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+1. <span class="preview">(Opcional) Para agrupar um campo de data por um período específico, clique em **Agrupar por** e selecione a opção desejada.</span>
 
-Clique em **Salvar** para criar o relatório e adicioná-lo ao painel.
+   Para obter mais informações, consulte [Configurar agrupamentos de detalhamento no gráfico e relatórios de KPI](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) em [Agrupar dados de relatório em um Painel da Tela](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+
+1. Clique em **Salvar** para criar o relatório e adicioná-lo ao painel.
 
 ## Criar um exemplo de relatório de gráfico
 
@@ -226,11 +236,11 @@ Nesta seção, veremos as etapas para criar um gráfico de colunas que mostra as
 
    1. No menu suspenso **Tipo de coluna**, selecione **Simples**.
 
-   1. Selecione o botão **Atualizar campo** na seção **Eixo inferior (X)**, localize e selecione o campo **Tarefa** > **Projeto** > **Proprietário** > **Nome**.
+   1. Use o botão **Atualizar campo** sob a seção **Eixo inferior (X)** e localize e selecione o campo **Tarefa** > **Projeto** > **Proprietário** > **Nome**.
 
       ![Atualizar campo](assets/bottom-x-axis.png)
 
-   1. Clique no botão **Selecionar campo** sob a seção **Eixo esquerdo (Y)**, localize e selecione o campo **Tarefa** > **Nome**.
+   1. Clique no botão **Campo do Select** sob a seção **Eixo esquerdo (Y)**, localize e selecione o campo **Tarefa** > **Nome**.
 
    1. No menu suspenso **Tipo de agregação**, selecione **Contagem**.
 
@@ -240,19 +250,19 @@ Nesta seção, veremos as etapas para criar um gráfico de colunas que mostra as
 
    1. No painel esquerdo, clique no ícone **Filtro**.
 
-   1. Selecione **Editar filtro**.
+   1. Select **Editar filtro**.
 
    1. Clique em **Adicionar condição**.
 
    1. Clique na área de condição vazia e selecione **Selecionar campo**.
 
-   1. Selecione o campo **Percentual concluído**.
+   1. Select o campo **Percentual concluído**.
 
    1. No menu suspenso **Operadores**, selecione **Menor que** e digite *100* no campo avaliador.
 
    1. Clique em **Adicionar condição** e em **Escolher campo**.
 
-   1. Selecione o campo **Data de conclusão planejada**.
+   1. Select o campo **Data de conclusão planejada**.
 
    1. No menu suspenso **Operadores**, selecione **Menor que**.
 
