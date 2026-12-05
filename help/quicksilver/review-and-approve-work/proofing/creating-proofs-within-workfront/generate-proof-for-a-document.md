@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 11%
+source-wordcount: '651'
+ht-degree: 10%
 ---
 # Criar uma prova para um documento
 
@@ -88,7 +88,8 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
    >[!TIP]
    >
-   >Você pode habilitar a configuração **Gerar provas automaticamente ao carregar documentos** no seu perfil de usuário para automatizar esse processo. Para obter mais informações, consulte [Configurar minhas configurações](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
+   >Você pode habilitar a configuração **Gerar provas automaticamente ao carregar documentos** no seu perfil de usuário para automatizar esse processo. Para obter mais informações, consulte [Configurar minhas configurações](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md). <br>
+   >Essa configuração não funcionará se o documento for carregado para uma pasta vinculada ao Adobe Experience Manager Assets. Para obter mais informações, consulte [Criar prova de um ativo vinculado do Experience Manager Assets ou do Assets Essentials](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md).
 
 1. Na página **Nova prova** exibida, você pode
 
@@ -99,7 +100,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 1. Vá para o projeto, tarefa ou problema em que deseja criar uma nova versão de uma prova existente.
 1. Clique na guia **Documentos**.
-1. Selecione o documento no qual deseja adicionar uma nova versão.
+1. Select o documento ao qual você deseja adicionar uma nova versão.
 1. Clique em **Adicionar novo** > **Versão** > **Prova**.
 1. Na página **Nova versão da prova** exibida, você pode
 
