@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1756
+source-wordcount: '1781'
 ht-degree: 3%
-
 ---
-
 # Copiar e duplicar tarefas
 
 Você pode copiar uma tarefa de um projeto para outro ou duplicar uma tarefa dentro do mesmo projeto.
@@ -119,13 +117,13 @@ Considere o seguinte ao copiar uma tarefa:
 * Ao copiar uma tarefa de um projeto para outro, as datas da tarefa podem ser recalculadas. O recálculo levará em consideração o cronograma que o novo projeto usa e as informações de Cronograma de início do projeto.
 * Formulários personalizados são copiados com a tarefa. As informações nos campos personalizados são transferidas para as tarefas copiadas somente quando você seleciona copiar Dados Personalizados ao copiar a tarefa.
 * Você tem a chance de optar por copiar alguns itens associados à tarefa para a tarefa copiada durante o processo de cópia. No entanto, por padrão, os seguintes objetos não são transferidos para a tarefa copiada:
-   * Problemas
-   * Horas registradas
-   * Comentários do usuário <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
+  * Problemas
+  * Horas registradas
+  * Comentários do usuário <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
 * Os seguintes itens são movidos para a tarefa copiada por padrão:
 
-   * As etapas são transferidas para a tarefa copiada e removidas da tarefa original.
-   * As subtarefas são transferidas para a nova tarefa.
+  * As etapas são transferidas para a tarefa copiada e removidas da tarefa original.
+  * As subtarefas são transferidas para a nova tarefa.
 
 * É possível copiar uma tarefa de cada vez ou várias tarefas de cada vez ao editar tarefas em uma lista.
 
@@ -150,7 +148,7 @@ Considere o seguinte ao copiar uma tarefa:
    >
    >Você pode copiar tarefas em uma lista somente quando salva automaticamente suas alterações. Para obter informações sobre como salvar opções ao editar tarefas, consulte [Editar tarefas em uma lista](../../../manage-work/tasks/manage-tasks/edit-tasks-in-a-list.md).
 
-1. Selecione a tarefa ou tarefas que deseja copiar e siga um destes procedimentos:
+1. Select a(s) tarefa(s) que deseja copiar e siga um destes procedimentos:
 
    * Clique no **Mais menu** na parte superior da lista de tarefas e clique em **Copiar para**.
    * Clique com o botão direito do mouse nas tarefas selecionadas e clique em **Copiar para**.
@@ -184,7 +182,7 @@ Além de copiar tarefas em uma lista de tarefas, você também pode copiar uma t
    >
    >![Caixa Copiar tarefa em várias tarefas](assets/copy-task-multiple-tasks-box-with-list-of-task-names-nwe-350x130.png)
 
-1. Digite o nome do **Projeto de destino** para o qual você deseja copiar a tarefa no campo **Selecionar projeto de destino**.
+1. Digite o nome do **Projeto de destino** para o qual você deseja copiar a tarefa no campo **Projeto de destino do Select**.
 
    >[!TIP]
    >
@@ -207,7 +205,7 @@ Além de copiar tarefas em uma lista de tarefas, você também pode copiar uma t
 
    >[!TIP]
    >
-   >Selecionar e desmarcar **Selecionar tudo** desmarca todas as opções.
+   >Selecionar e desmarcar **Select all** desmarca todas as opções.
 
    Desmarque as opções a seguir para não transferi-las para a tarefa copiada. A tabela a seguir descreve o que acontece quando as opções são desmarcadas:
 
@@ -262,22 +260,22 @@ Além de copiar tarefas em uma lista de tarefas, você também pode copiar uma t
     </tbody> 
    </table>
 
-1. (Opcional) Clique em **Selecionar pai** no painel esquerdo e selecione a tarefa no projeto de destino que você deseja que se torne a principal da tarefa copiada.
+1. (Opcional) Clique em **Pai do Select** no painel esquerdo e selecione a tarefa no projeto de destino em que você deseja se tornar o pai da tarefa copiada.
 
    >[!TIP]
    >
    >Ao selecionar para copiar várias tarefas em uma lista, todas as tarefas selecionadas se tornarão as filhas da tarefa pai selecionada.
 
-   Selecione um pai seguindo um destes procedimentos:
+   O Select é um pai executando um dos procedimentos a seguir:
 
    * Na lista de tarefas, selecione um dos pais no plano de projeto.
    * Clique no ícone de pesquisa ![Ícone de pesquisa](assets/search-icon.png) e procure uma tarefa pai por nome.
 
    A tarefa é exibida na lista.
 
-   ![Selecionar tarefa pai ao mover uma tarefa com funcionalidade de pesquisa &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Tarefa pai do Select ao mover uma tarefa com funcionalidade de pesquisa &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
-1. Selecione o botão de opção do pai depois de encontrá-lo.
+1. Clique no botão de opção para o pai depois de encontrá-lo.
 
    Se você não selecionar uma tarefa pai, as tarefas serão copiadas como tarefas principais em vez de subtarefas e serão colocadas no final da lista de tarefas no projeto de destino.
 
@@ -286,7 +284,7 @@ Além de copiar tarefas em uma lista de tarefas, você também pode copiar uma t
    Ou
 
    Clique em **Copiar tarefas** ao selecionar várias tarefas em uma lista.
-As tarefas copiadas agora estão no projeto especificado e são subtarefas da tarefa pai selecionada ou as últimas tarefas do projeto.
+   As tarefas copiadas agora estão no projeto especificado e são subtarefas da tarefa pai selecionada ou as últimas tarefas do projeto.
 
 ## Tarefas duplicadas
 
@@ -302,14 +300,14 @@ Você pode duplicar rapidamente uma tarefa em uma lista de tarefas, se precisar 
 * Não é possível selecionar quais informações estão duplicadas para a nova tarefa. Quase todas as informações da tarefa original serão transferidas para a tarefa duplicada, incluindo o relacionamento principal, por padrão.
 * Os itens a seguir não são transferidos para a nova tarefa:
 
-   * Horas registradas
-   * Notas
-   * Problemas
-   * Somente as predecessoras que estão no mesmo grupo de tarefas copiadas também são copiadas com suas tarefas sucessoras.
+  * Horas registradas
+  * Notas
+  * Problemas
+  * Somente as predecessoras que estão no mesmo grupo de tarefas copiadas também são copiadas com suas tarefas sucessoras.
 
-     **EXEMPLO**
+    **EXEMPLO**
 
-     Por exemplo, se você copiar a Tarefa 2 e sua antecessora, a Tarefa 1, ao mesmo tempo, terá uma cópia da Tarefa 2 e uma cópia da Tarefa 1. A cópia da Tarefa 1 será a predecessora da cópia da Tarefa 2. Mas se você copiar apenas a Tarefa 2 sem copiar seu antecessor, sua cópia não terá antecessor.
+    Por exemplo, se você copiar a Tarefa 2 e sua antecessora, a Tarefa 1, ao mesmo tempo, terá uma cópia da Tarefa 2 e uma cópia da Tarefa 1. A cópia da Tarefa 1 será a predecessora da cópia da Tarefa 2. Mas se você copiar apenas a Tarefa 2 sem copiar seu antecessor, sua cópia não terá antecessor.
 
 * Quando você duplica uma tarefa pai, todas as tarefas filho também são duplicadas, mesmo quando as tarefas filho não estão selecionadas.
 * É possível duplicar uma ou várias tarefas ao mesmo tempo.
@@ -330,10 +328,10 @@ Você pode duplicar rapidamente uma tarefa em uma lista de tarefas, se precisar 
 
    * (Condicional) Clique no ícone **Modo de Plano** ícone ![Modo de lista ou ícone pequeno do modo de salvamento](assets/qs-list-mode-or-save-mode-icon-small.png) > **Salvamento manual** > **Padrão** ou **Planejamento de Linha do Tempo** e faça o seguinte:
 
-      1. Selecione a(s) tarefa(s) que deseja duplicar e clique em **Duplicar**.
-      1. (Opcional) Clique em **Desfazer** para reverter suas alterações e não duplicar as tarefas.
-      1. (Opcional e condicional) Clique em **Refazer** se você já clicou em **Desfazer** para manter as alterações e duplicar as tarefas.
+     1. Select a(s) tarefa(s) que deseja duplicar e clique em **Duplicar**.
+     1. (Opcional) Clique em **Desfazer** para reverter suas alterações e não duplicar as tarefas.
+     1. (Opcional e condicional) Clique em **Refazer** se você já clicou em **Desfazer** para manter as alterações e duplicar as tarefas.
 
-      1. Clique em **Salvar** para salvar as alterações.
+     1. Clique em **Salvar** para salvar as alterações.
 
-         As tarefas são duplicadas e adicionadas ao mesmo projeto que as tarefas originais.
+        As tarefas são duplicadas e adicionadas ao mesmo projeto que as tarefas originais.

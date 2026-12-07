@@ -465,7 +465,7 @@ Embora seja uma prática recomendada usar IDs sempre que possível, às vezes é
   Veja como você pode usar os dois métodos no mesmo arquivo de importação:
 
   * Adicione uma coluna na planilha à esquerda da coluna **setRoleID**.
-  * Nomeie a nova coluna como **#setRoleID nome de ROLE**.
+  * Nomeie a nova coluna como **#setRoleID nome da FUNÇÃO**.
   * Para atribuir funções a registros existentes, insira os nomes das funções na coluna **#setRoleID nome de ROLE**.
 
     Para atribuir funções a novos registros de função, insira a ID que você atribuiu na folha Função ROLE no campo setRoleID.

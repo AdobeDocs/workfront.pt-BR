@@ -86,9 +86,9 @@ Para obter mais informações sobre como criar relatórios, consulte [Criar um r
 
 1. Na página **Novo Relatório**, selecione a guia **Filtros**.
 
-1. Clique em **Adicionar uma Regra de Filtro** e em **Selecionar um campo**.
+1. Clique em **Adicionar uma Regra de Filtro** e depois em **Select um campo**.
 
-1. Na caixa de diálogo **Selecionar um campo**, selecione **Hora** e depois **Data de Entrada**.
+1. Na caixa de diálogo **Select a field**, selecione **Hora** e **Data de Entrada**.
    ![Filtrar relatório de horas por período](assets/qs-filtering-hour-report-by-timeframe-350x357.png)
 
 1. Na lista suspensa exibida, selecione uma das seguintes opções:
@@ -98,12 +98,12 @@ Para obter mais informações sobre como criar relatórios, consulte [Criar um r
     <col> 
     <tbody> 
      <tr> 
-      <td role="rowheader">Igual</td> 
+      <td role="rowheader">Igual (diferencia maiúsculas de minúsculas)</td> 
       <td>Após selecionar esse modificador, especifique a data em que as horas foram inseridas.</td> 
      </tr>
 
    <tr> 
-      <td role="rowheader">Não Igual</td> 
+      <td role="rowheader">Não Igual (diferencia maiúsculas de minúsculas)</td> 
       <td>Após selecionar esse modificador, especifique a data em que as horas foram informadas para excluir essa data do seu relatório. O relatório mostra horas registradas em todas as datas, esperadas para a data especificada.</td> 
      </tr>
 
@@ -134,12 +134,12 @@ Para obter mais informações sobre como criar relatórios, consulte [Criar um r
 
    <tr> 
       <td role="rowheader">Nulo</td> 
-      <td>Selecione este modificador para exibir apenas as horas em que a Data de Entrada está ausente.</td> 
+      <td>Select usa esse modificador para exibir apenas as horas em que a Data de entrada está ausente.</td> 
      </tr>
 
    <tr> 
       <td role="rowheader">Não nulo</td> 
-      <td>Selecione esse modificador para exibir apenas as horas em que a Data de Entrada tem um valor.</td> 
+      <td>Select usa esse modificador para exibir apenas as horas em que a Data de Entrada tem um valor.</td> 
      </tr>
 
    </tbody> 

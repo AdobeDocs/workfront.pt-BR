@@ -83,12 +83,12 @@ Você pode aplicar o filtro a seguir a um relatório de tarefas para exibir tare
 1. No **Menu Principal** ![Ícone do Menu Principal](assets/main-menu-icon.png) no canto superior direito ou no **Menu Principal** ![Linhas do Menu Principal](assets/lines-main-menu.png) no canto superior esquerdo, se disponível, clique em **Relatórios**.
 
 1. Clique em **Novo Relatório**.
-1. Selecione um **Relatório de Tarefa**.
+1. Select um **Relatório de Tarefa**.
 1. Clique em **Filtros**.
 1. Clique em **Adicionar uma Regra de Filtro**.
 1. Na linha **Comece a digitar o nome do campo ...**, comece a digitar **Número de Filhos** e clique em **Tarefa >> Número de Filhos** quando ele for exibido na lista.
 
-1. Selecione **Igual (Diferencia maiúsculas de minúsculas)** para o modificador e digite **0** para o número de filhos.\
+1. Select **Igual (Diferencia maiúsculas de minúsculas)** para o modificador, em seguida, digite **0** para o número de filhos.\
    ![Filtro de tarefa pai](assets/parent-task-filter-from-the-ui-350x76.png)
 
    Ou
@@ -112,11 +112,11 @@ Você pode aplicar o filtro a seguir a um relatório de tarefas para exibir tare
 1. No **Menu Principal** ![Ícone do Menu Principal](assets/main-menu-icon.png) no canto superior direito ou no **Menu Principal** ![Linhas do Menu Principal](assets/lines-main-menu.png) no canto superior esquerdo, se disponível, clique em **Relatórios**.
 
 1. Clique em **Novo Relatório**.
-1. Selecione um **Relatório de Tarefa**.
+1. Select um **Relatório de Tarefa**.
 1. Clique em **Filtros**.
 1. Clique em **Adicionar uma Regra de Filtro**.
 1. Na linha **Comece a digitar o nome do campo ...**, comece a digitar a **ID do Pai** e selecione a **Tarefa >> ID do Pai** quando ela for exibida na lista.
-1. Selecione **Não está em branco** para o modificador.
+1. O Select **Não Está em Branco** para o modificador.
 
    ![A ID do pai não está em branco](assets/filter-parent-id-not-blank-350x100.png)
 
@@ -137,14 +137,14 @@ Você pode aplicar o filtro a seguir a um relatório de tarefa para exibir taref
 1. No **Menu Principal** ![Ícone do Menu Principal](assets/main-menu-icon.png) no canto superior direito ou no **Menu Principal** ![Linhas do Menu Principal](assets/lines-main-menu.png) no canto superior esquerdo, se disponível, clique em **Relatórios**.
 
 1. Clique em **Novo Relatório**.
-1. Selecione um **Relatório de Tarefa**.
+1. Select um **Relatório de Tarefa**.
 1. Clique em **Filtros**.
 1. Clique em **Adicionar uma Regra de Filtro**.
 1. Na linha **Comece a digitar o nome do campo ...**, comece a digitar **Número de Filhos** e selecione **Tarefa >> Número de Filhos** na lista.
-1. Selecione **Igual (Diferencia maiúsculas de minúsculas)** para o modificador e digite **0** para o número de filhos.
+1. Select **Igual (Diferencia maiúsculas de minúsculas)** para o modificador, em seguida, digite **0** para o número de filhos.
 1. Clique em **Adicionar outra regra de filtro**.
 1. No campo **Comece a digitar o nome ...**, comece a digitar a **ID do Pai** e selecione **Tarefa >> ID do Pai** na lista.
-1. Selecione **Está em Branco** para o modificador.
+1. Select **Está em Branco** para o modificador.
 
    ![A ID do pai está em branco e sem filhos](assets/filter-parent-id-blank-and-zero-children-350x121.png)
 

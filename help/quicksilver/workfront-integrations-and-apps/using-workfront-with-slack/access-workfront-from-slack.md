@@ -134,7 +134,7 @@ Para fazer login em [!DNL Workfront] a partir de [!DNL Slack]:
 
    `/wf help`
 
-1. Selecione um dos seguintes comandos:
+1. Select a partir dos seguintes comandos:
 
    * `/wf home`
 

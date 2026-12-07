@@ -75,7 +75,7 @@ Este artigo explica como localizar o objeto e, em seguida, resolver o problema d
 1. Clique na lista suspensa **[!UICONTROL Filtro]** e depois em **[!UICONTROL Novo Filtro]**.
 
 1. Clique em **[!UICONTROL Adicionar uma regra de filtro]**, comece a digitar &quot;nome de formulário personalizado&quot; e selecione esse valor quando ele for exibido na lista.
-1. Selecione **[!UICONTROL Igual]** para o modificador de filtro, comece digitando o nome de cada formulário do qual você fez uma observação na Etapa 1, em seguida, selecione-o quando ele for exibido.
+1. Select **[!UICONTROL Equal]** para o modificador de filtro, comece digitando o nome de cada formulário do qual você fez uma anotação na Etapa 1, em seguida, selecione-o quando ele for exibido.
 
    **Exemplo:** O Nome Do Formulário Personalizado É Igual Ao Formulário 1, Formulário 2, Formulário 3.
 

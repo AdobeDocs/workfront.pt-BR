@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
 workflow-type: tm+mt
-source-wordcount: 1417
+source-wordcount: '1417'
 ht-degree: 4%
-
 ---
-
 # Mover tarefas
 
 <!--Audited: 5/2025-->
@@ -135,15 +133,15 @@ Considere o seguinte ao mover uma tarefa:
 
 * Você pode mover alguns itens associados à tarefa para a tarefa movida durante o processo de movimentação. No entanto, por padrão, os seguintes objetos são transferidos para a tarefa movida:
 
-   * Problemas
-   * Horas registradas
-   * Comentários do usuário
-   * Formulários personalizados e informações de campos personalizados
-   * Subtarefas
+  * Problemas
+  * Horas registradas
+  * Comentários do usuário
+  * Formulários personalizados e informações de campos personalizados
+  * Subtarefas
 
 * Por padrão, os seguintes itens não são movidos com a tarefa:
 
-   * Etapas
+  * Etapas
 
 * Quando sua organização usa o armazenamento em nuvem herdado do Workfront e do Adobe, não é possível mover tarefas entre projetos que usam tipos de armazenamento diferentes.
 
@@ -165,7 +163,7 @@ Considere o seguinte ao mover uma tarefa:
 
 1. (Opcional e condicional) Se quiser mover as tarefas selecionadas no mesmo projeto, clique nas tarefas selecionadas e arraste-as e solte-as no local para onde deseja movê-las no projeto. As alterações na hierarquia da tarefa são salvas imediatamente e as informações associadas a cada tarefa são movidas com as tarefas.
 
-1. (Condicional) Selecione a(s) tarefa(s) que deseja mover e siga um destes procedimentos:
+1. (Condicional) Select a(s) tarefa(s) que deseja mover e siga um destes procedimentos:
 
    * Clique no **Mais** ícone ![Mais](assets/main-more-icon.png) na parte superior da lista de tarefas e clique em **Mover para**.
    * Clique com o botão direito do mouse nas tarefas selecionadas e clique em **Mover para**.
@@ -196,7 +194,7 @@ Além de mover tarefas de uma lista de tarefas, você pode mover uma tarefa no n
    >
    >![Exibir nomes de tarefa](assets/move-task-multiple-tasks-box-with-list-of-task-names-nwe-350x142.png)
 
-1. No campo **Selecionar projeto de destino**, digite o nome do projeto para o qual deseja mover a tarefa. Se desejar mover a tarefa dentro do mesmo projeto, digite o nome do projeto atual.
+1. No campo **Projeto de destino do Select**, digite o nome do projeto para o qual deseja mover a tarefa. Se desejar mover a tarefa dentro do mesmo projeto, digite o nome do projeto atual.
 
    >[!TIP]
    >
@@ -288,20 +286,20 @@ Além de mover tarefas de uma lista de tarefas, você pode mover uma tarefa no n
 
 
 
-1. (Opcional) Na seção **Selecionar pai**, selecione a tarefa no projeto de destino que se tornará a principal da tarefa movida.
+1. (Opcional) Na seção **Pai do Select**, selecione a tarefa no projeto de destino que se tornará pai da tarefa movida.
 
    >[!TIP]
    >
    >Ao selecionar para mover várias tarefas em uma lista, todas as tarefas selecionadas se tornam as filhas da tarefa principal selecionada.
 
-   Selecione um pai seguindo um destes procedimentos:
+   O Select é um pai executando um dos procedimentos a seguir:
 
    * Na lista de tarefas, selecione um dos pais no plano de projeto.
    * Clique no ícone de pesquisa ![Ícone de pesquisa](assets/search-icon.png) e procure uma tarefa pai por nome.
 
    A tarefa é exibida na lista.
 
-   ![Selecionar tarefa pai ao mover uma tarefa com funcionalidade de pesquisa &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Tarefa pai do Select ao mover uma tarefa com funcionalidade de pesquisa &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
    >[!NOTE]
    >
