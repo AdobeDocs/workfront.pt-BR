@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
+source-git-commit: fc4a98977aa187128daed5091bce6982d5978c32
 workflow-type: tm+mt
-source-wordcount: 1221
+source-wordcount: '1248'
 ht-degree: 3%
-
 ---
-
 # Compreender as métricas do projeto
 
 As métricas do projeto fornecem uma visualização geral em formato de gráfico sobre o desempenho de um projeto.
@@ -123,7 +121,9 @@ Na área Métricas, você pode ver o estado geral de um projeto, bem como:
 * Quem tem itens de trabalho em aberto atribuídos a eles
 * Detalhes sobre tarefas ou problemas que estão vencidos ou próximos da Data de conclusão planejada
 
-Você também pode detalhar cada gráfico para analisar mais detalhadamente tarefas ou problemas em uma categoria específica.
+Tarefas concluídas, incompletas e vencidas, o gráfico de barras de tarefas, o gráfico de rosca, o gráfico de barras do destinatário e as listas abertas quando você clica nelas.
+
+<!--old: You can also drill in to each chart to look more closely at tasks or issues in a specific category.-->
 
 Para saber mais sobre essas tarefas ou problemas, consulte [Exibir detalhes de métricas](#view-metrics-details).
 
@@ -143,11 +143,12 @@ Os indicadores-chave de desempenho (KPIs) são exibidos na parte superior da ár
 
 Esses KPIs estão divididos nas seguintes categorias:
 
-| Tarefas concluídas | **Tarefas concluídas** mostra o número de tarefas com status Concluído. Esse número também inclui tarefas que têm um status personalizado igual a Concluído. |
+| Categorias de KPI | Definição |
 |---|---|
+| Tarefas concluídas | **Tarefas concluídas** mostra o número de tarefas com status Concluído. Esse número também inclui tarefas que têm um status personalizado igual a Concluído. |
 | Tarefas incompletas | **Tarefas incompletas** mostra o número de tarefas que não estão com status Concluído ou Fechado ou com status igual a Concluído. |
 | Tarefas vencidas | **Tarefas atrasadas** mostra o número de tarefas que passaram da Data de conclusão planejada e que não estão com status Concluído ou Fechado ou com status igual a Concluído ou Fechado. |
-| Total de tarefas | **Total de tarefas** mostra o número total de tarefas no projeto. |
+| Total de tarefas | **Total de tarefas** mostra o número de tarefas no projeto que não têm subtarefas. As tarefas pai não são contadas. <!--old: shows the total number of tasks in the project--> |
 
 >[!TIP]
 >
@@ -179,10 +180,11 @@ O gráfico de rosca localizado abaixo dos KPIs do projeto permite que você veri
 
 ![Tarefas ou problemas por status concluído](assets/tasks-issues-by-complete-status-350x250.png)
 
-No menu suspenso acima do gráfico, você pode selecionar:
+No menu suspenso acima do gráfico, você pode selecionar os seguintes objetos:
 
-| Todas as tarefas | Selecionar **tarefas** mostra o número total de tarefas no projeto, bem como a proporção entre tarefas concluídas e incompletas. |
+| Objeto | Descrição |
 |---|---|
+| Todas as tarefas | Selecionar **tarefas** mostra o número de tarefas no projeto que não têm subtarefas <!--old: shows you the total number of tasks in the project-->, bem como a proporção entre tarefas concluídas e incompletas. As tarefas pai não são contadas. |
 | Todos os problemas | Selecionar **problemas** mostra o número total de problemas no projeto, bem como a proporção entre problemas concluídos e incompletos. |
 
 >[!TIP]
@@ -235,11 +237,11 @@ Você pode interagir com os gráficos na área Métricas para analisar diferente
 
       Ou
 
-      Selecione um número específico para exibir tarefas ou problemas em uma página específica.
+      Select um número específico para exibir tarefas ou problemas em uma página específica.
 
       ![Paginação](assets/pagination-300x152.png)
 
-   1. Selecione uma tarefa ou problema para ver mais detalhes.
+   1. Select uma tarefa ou problema para ver mais detalhes.
 
       A tarefa ou problema é aberto em uma nova guia.
 
