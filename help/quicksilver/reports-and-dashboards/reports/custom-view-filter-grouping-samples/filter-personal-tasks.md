@@ -83,7 +83,7 @@ Para criar esse filtro:
 1. Ir para uma lista de tarefas ou um relatório de tarefas.
 1. No menu suspenso **Filtro**, clique em **Novo filtro**.
 1. (Condicional) Clique em **Adicionar uma regra de filtro** se você estiver acessando o filtro a partir de um relatório ou comece a selecionar seus critérios de filtro no primeiro campo, se estiver acessando o filtro a partir de uma lista.
-1. (Condicional) Selecione os seguintes critérios de filtragem:
+1. (Condicional) O Select segue os seguintes critérios de filtragem:
 
    * De um filtro de lista: **Tarefa** > **Pessoal** **É verdadeiro**
    * De um filtro de relatório: **Tarefa** > **Pessoal** > **Igual (diferencia maiúsculas de minúsculas)** > **Verdadeiro**.

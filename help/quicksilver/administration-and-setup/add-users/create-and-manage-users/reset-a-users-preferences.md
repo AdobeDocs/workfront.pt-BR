@@ -130,9 +130,9 @@ Ao redefinir as preferências do usuário, algumas preferências são revertidas
 
 {{step-1-to-setup}}
 
-1. Selecione **Fazer Logon Como**.
+1. Select **Fazer Logon Como**.
 1. Comece digitando o nome do usuário cujas preferências você deseja redefinir, em seguida, clique no nome quando ele aparecer na lista suspensa.
-1. Selecione **Fazer Logon**.
+1. Select **Fazer Logon**.
 1. No campo URL na parte superior do navegador da Web, adicione `/resetUser` depois de `workfront`.
 
    >[!NOTE]

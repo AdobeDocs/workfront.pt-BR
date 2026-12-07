@@ -126,7 +126,7 @@ Para obter informações sobre como criar um relatório, consulte [Criar um rela
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Mostrar esta coluna quando estiver em um Painel</strong></td> 
-      <td>Selecione esse campo se desejar que a coluna seja exibida quando o relatório for colocado em um painel. A coluna sempre é exibida quando você observa o relatório fora de um painel.</td> 
+      <td>Select esse campo se desejar que a coluna seja exibida quando o relatório for colocado em um painel. A coluna sempre é exibida quando você observa o relatório fora de um painel.</td> 
      </tr> 
     </tbody> 
    </table>
@@ -152,31 +152,31 @@ Para obter informações sobre como criar um relatório, consulte [Criar um rela
     <tbody> 
      <tr> 
       <td role="rowheader"><strong>Cor do texto</strong></td> 
-      <td> <p>Selecione a cor na qual o texto é exibido usando o seletor de cores.</p> <p><b>Nota</b></p> <p> Se o campo contiver um hiperlink, as seleções de cor do texto não serão aplicadas a esse campo.</p> </td> 
+      <td> <p>Select a cor na qual o texto é exibido usando o seletor de cores.</p> <p><b>Nota</b></p> <p> Se o campo contiver um hiperlink, as seleções de cor do texto não serão aplicadas a esse campo.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Formato do texto</strong></td> 
-      <td>Selecione se o texto deve ser exibido em negrito ou itálico.</td> 
+      <td>Select se o texto deve ser exibido em negrito ou itálico.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Alinhamento do texto</strong></td> 
-      <td>Selecione se deseja alinhar o texto à direita, no centro ou à esquerda dentro da coluna.</td> 
+      <td>Select se o texto deve ser alinhado à direita, ao centro ou à esquerda dentro da coluna.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Histórico</strong></td> 
-      <td>Selecione a cor do plano de fundo do texto usando o seletor de cores.</td> 
+      <td>Select a cor do plano de fundo do texto usando o seletor de cores.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Mostrar ícone</strong></td> 
-      <td>Selecione um dos 16 ícones, se desejar exibir um ícone em vez do valor real para essa coluna.</td> 
+      <td>Select a partir de um dos 16 ícones, se desejar exibir um ícone em vez do valor real dessa coluna.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Mostrar texto</strong></td> 
-      <td> <p>Selecione essa opção para exibir um rótulo personalizado para essa coluna, em vez do valor real. Especifique o texto a ser exibido em vez do valor no campo fornecido.</p> <p><b>IMPORTANTE</b></p> <p>Selecionar <strong>Mostrar Texto</strong> desabilita a capacidade de editar o texto em linha nesta coluna.<br>Além disso, você não pode alterar o valor de uma coluna Predecessora porque ela contém lógica interna.</p> </td> 
+      <td> <p>Use essa opção para exibir um rótulo personalizado para essa coluna, em vez do valor real. Especifique o texto a ser exibido em vez do valor no campo fornecido.</p> <p><b>IMPORTANTE</b></p> <p>Selecionar <strong>Mostrar Texto</strong> desabilita a capacidade de editar o texto em linha nesta coluna.<br>Além disso, você não pode alterar o valor de uma coluna Predecessora porque ela contém lógica interna.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Aplicar a toda a linha</strong></td> 
-      <td>Selecione esta opção para aplicar configurações a toda a linha, em vez de aplicar configurações apenas à coluna selecionada.</td> 
+      <td>O Select seleciona essa opção para aplicar configurações a toda a linha, em vez de aplicar configurações somente à coluna selecionada.</td> 
      </tr> 
     </tbody> 
    </table>

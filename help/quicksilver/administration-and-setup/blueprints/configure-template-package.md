@@ -104,7 +104,7 @@ Escolha como deseja instalar o modelo.
 
 Você também pode designar a propriedade do modelo antes de instalar o blueprint. Você pode fazer alterações nesses campos após a instalação do template. Para obter mais informações, consulte [Editar modelos de projeto](../../manage-work/projects/create-and-manage-templates/edit-templates.md).
 
-![[[!UICONTROL Seção &#x200B;]](assets/Blueprints_TemplatePreferences.png) das ] Preferências de modelo
+![[!UICONTROL Seção ](assets/Blueprints_TemplatePreferences.png) das ] Preferências de modelo
 
 1. Na seção [!UICONTROL Preferências de Modelo], especifique um novo nome de modelo.
 1. Especifique o seguinte:
@@ -128,8 +128,8 @@ Você também pode designar a propriedade do modelo antes de instalar o blueprin
     </tr>
    </table>
 
-1. Selecione se o modelo está instalado como ativo ou inativo.
-1. Selecione se deseja usar as preferências definidas para o novo problema, caso as preferências estejam disponíveis.
+1. Select se o modelo estiver instalado como ativo ou inativo.
+1. Select se você deseja usar preferências definidas para novos problemas, se as preferências estiverem disponíveis.
 
    Clique em **[!UICONTROL Ver preferências do problema]** para examinar as preferências específicas que serão instaladas com o blueprint. Os projetos criados a partir do modelo importado usam essas preferências para novos problemas adicionados na seção [!UICONTROL Problemas].
 
@@ -176,7 +176,7 @@ Alguns modelos incluem funções de trabalho prescritas. As funções de trabalh
 
 O blueprint pesquisa pelo nome da função para ver se alguma função existente corresponde. A pesquisa diferencia maiúsculas de minúsculas, portanto, os nomes devem ser uma correspondência exata. Se nenhuma função existente for correspondente, você pode fazer com que o blueprint as crie para você.
 
-![[[!UICONTROL seção &#x200B;]](assets/Blueprints_RoleMapping.png) de Mapeamento de Funções]
+![[!UICONTROL seção ](assets/Blueprints_RoleMapping.png) de Mapeamento de Funções]
 
 1. Se existir uma função, você pode escolher uma das seguintes opções:
 
@@ -287,8 +287,8 @@ O blueprint pesquisa pelo nome do grupo para ver se algum grupo existente corres
 1. Se um grupo não existir, você poderá:
 
    1. Altere o nome do grupo sugerido digitando-o na caixa de texto.
-   1. Selecione **[!UICONTROL Remapear Grupo]** e escolha [!UICONTROL Substituir por um grupo existente], depois procure e selecione um grupo na caixa de seleção.
-   1. Selecione **[!UICONTROL Remapear Grupo]** e escolha **[!UICONTROL Inserir em um grupo existente]**, depois procure e selecione um grupo na caixa de seleção. Esta opção cria um novo subgrupo no grupo existente.
+   1. Select **[!UICONTROL Remapeie o Grupo]**, escolha [!UICONTROL Substituir por um grupo existente] e procure e selecione um grupo na caixa de seleção.
+   1. Select **[!UICONTROL Remapeie o Grupo]**, escolha **[!UICONTROL Inserir em um grupo existente]** e procure e selecione um grupo na caixa de seleção. Esta opção cria um novo subgrupo no grupo existente.
 
 >[!NOTE]
 >
