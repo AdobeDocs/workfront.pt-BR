@@ -115,7 +115,7 @@ Para conectar o Workfront a [!DNL Claude] com uma URL:
 1. Faça login em [Claude](https://claude.ai) usando suas credenciais.
 1. No menu esquerdo, selecione o ícone **Personalizar**.
 1. Na navegação à esquerda, selecione **Conectores**.
-1. Selecione o ícone **+** e selecione **Adicionar conector personalizado**.
+1. Select o ícone **+** e selecione **Adicionar conector personalizado**.
 1. Dê ao conector um nome desejado (como &quot;Workfront&quot;) e insira o URL do servidor MCP:
 
    ```
@@ -213,7 +213,7 @@ A janela do agente é aberta.
 
 1. No campo **Instruções**, descreva o que você deseja que o agente faça. Inclua informações como seus processos e como você usa o Workfront. Recomendamos fornecer uma grande quantidade de detalhes.
 1. Na navegação superior, clique em **Ferramentas** e em **Adicionar uma ferramenta**.
-1. Selecione o bloco **Protocolo de contexto do modelo**.
+1. Select o bloco **Protocolo de contexto do modelo**.
 1. No painel exibido, digite um nome e uma descrição para essa conexão.
 1. No campo URL do servidor, digite o URL:
 
