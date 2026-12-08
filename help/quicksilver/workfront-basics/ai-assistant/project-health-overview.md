@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2092'
+source-wordcount: '2102'
 ht-degree: 4%
 ---
 # Visão geral da integridade do projeto
 
 >[!IMPORTANT]
 >
->* A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho. Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>* A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho. O Assistente de IA não estará disponível após 15 de abril de 2027. Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 >* No momento, o recurso Integridade do projeto está disponível apenas para usuários que participam da fase beta.
 
 O recurso Saúde do projeto do Adobe Workfront utiliza o poder do Assistente de IA para fornecer instantaneamente uma avaliação do desempenho de seus projetos, quais áreas precisam de sua atenção e como evitar problemas que podem custar tempo e dinheiro.
@@ -55,8 +55,8 @@ Para obter mais informações sobre o Assistente de IA, consulte [Visão geral d
 <tr> 
    <td role="rowheader"><p>Pacote do Adobe Workfront</p></td> 
    <td> 
-<p>Selecionar ou superior </p> 
-<p>Fluxo de trabalho Selecionar ou superior</p>
+<p>Select ou superior </p> 
+<p>Fluxo de trabalho Select ou superior</p>
    </td> 
 <tr> 
  <tr> 
@@ -93,7 +93,7 @@ Sua organização deve ter o Assistente de IA habilitado para usar o Project Hea
 
 Para ativar o Assistente de IA e a Integridade do projeto para sua organização, todos os itens a seguir devem ser aplicados:
 
-* Sua organização deve ter um pacote do Workfront ou Workflow Select, Prime ou Ultimate.
+* Sua organização deve ter um pacote do Workfront ou do Workflow Select, Prime ou Ultimate.
 * A Experiência unificada do Adobe deve ser habilitada.
 * A Adobe deve ter um contrato de API Gen da Adobe assinado no arquivo.
 * O administrador do Workfront deve ativar o Assistente de IA para os usuários em sua organização. O Assistente de IA é habilitado por meio de níveis de acesso.

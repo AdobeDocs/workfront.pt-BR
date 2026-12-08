@@ -15,16 +15,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '97'
-ht-degree: 48%
+source-wordcount: '113'
+ht-degree: 46%
 ---
 # Assistente de IA: índice de artigos
 
 >[!IMPORTANT]
 >
->A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho. Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho. O Assistente de IA não estará disponível após 15 de abril de 2027. Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 Esta seção contém os seguintes artigos:
 
@@ -34,5 +34,6 @@ Esta seção contém os seguintes artigos:
 * [Práticas recomendadas para prompts do Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md)
 * [Usar o Assistente de IA para trabalhar com projetos, tarefas e problemas](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
 * [Habilitar ou desabilitar o Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
+* [Assinar o contrato de IA generativa da Adobe](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
 * [Preencher uma solicitação automaticamente usando IA](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
 * [Visão geral da integridade do projeto](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)

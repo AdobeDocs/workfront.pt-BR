@@ -10,18 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2366'
+source-wordcount: '2332'
 ht-degree: 2%
 ---
 # Solicitações e práticas recomendadas do CX Enterprise Coworker
 
 &lt;!—NÃO USE ISSO—Em vez disso, vincule-se ao artigo de solicitações de exemplo do MCP, certifique-se de atualizá-lo com as versões recentes para o MCP—>
-
->[!IMPORTANT]
->
->No momento, o CX Enterprise Coworker não está disponível para organizações nos setores de assistência médica, financeiro ou de alguns outros setores com dados confidenciais. O Assistente de IA está disponível para essas organizações. Para obter mais informações, consulte [Visão geral do Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 Com o CX Enterprise Coworker, você pode usar a linguagem natural para interagir com o Workfront Workflow e o Workfront Planning.
 

@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '722'
+source-wordcount: '718'
 ht-degree: 7%
 ---
 # Conceder acesso às permissões da marca
@@ -64,7 +64,7 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 * Sua organização deve ter o GenStudio Foundation.
   * O Revisor de IA no Workfront fornece a funcionalidade disponível no GenStudio Foundation para revisão de ativos e fluxos de trabalho de aprovação. Não é necessário acessar o GenStudio Foundation diretamente para concluir o trabalho. Seu acesso à funcionalidade do GenStudio Foundation por meio do AI Reviewer se enquadra nos termos de seu contrato do Workfront.
 * A Adobe deve ter um contrato de API Gen da Adobe assinado no arquivo.
-Para obter mais informações sobre como assinar o contrato, consulte [Assinar o contrato da Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement).
+Para obter mais informações sobre como assinar o contrato, consulte [Assinar o contrato da Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## &#x200B;1. Configurar permissões de marca no Admin Console
 
@@ -82,7 +82,7 @@ Para atribuir um perfil:
 1. Clique na guia **Perfis de produto atribuídos**.
 1. Clique em **Atribuir perfil**.
 1. Na janela pop-up, selecione **Adobe GenStudio** na lista de produtos e clique em **Aplicar**.
-1. Selecione o perfil **editores do Adobe GenStudio Foundation**.
+1. Select o perfil **editores do Adobe GenStudio Foundation**.
 1. Clique em **Aplicar**.
 1. Clique em **Salvar**.
 
@@ -97,9 +97,9 @@ Para atribuir permissões aos usuários para criar, editar e publicar marcas, ad
 Para adicionar usuários:
 
 1. Vá para **Admin Console** > **Usuários** > **Grupos de Usuários**.
-1. Selecione seu grupo de usuários.
+1. Select seu grupo de usuários.
 1. Adicione usuários por nome de usuário ou endereço de email.
-1. Selecione entre as correspondências sugeridas para os usuários existentes.
+1. Select a partir das correspondências sugeridas para os usuários existentes.
 
 ### Etapa 4: criar um projeto de marcas
 
@@ -123,7 +123,7 @@ Para criar um projeto:
 Adicione o grupo de usuários ao projeto Marcas para que eles possam acessar e gerenciar ativos.
 
 1. No pop-up **Convidar para o projeto**, adicione o grupo de usuários que você criou.
-1. Selecione **Pode editar** permissões.
+1. O Select **Pode editar** permissões.
 1. Clique em **Convidar**.
 
 ### Resultado
