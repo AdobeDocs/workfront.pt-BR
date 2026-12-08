@@ -25,16 +25,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '872'
-ht-degree: 93%
+source-wordcount: '694'
+ht-degree: 88%
 ---
 # Assistente de IA no Workfront
 
 >[!IMPORTANT]
 >
->A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho. Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho. O Assistente de IA não estará disponível após 15 de abril de 2027. Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 O Assistente de IA do Workfront ajuda você a realizar seu trabalho, oferecendo informações e sugestões no aplicativo em uma conversa em linguagem natural. O Assistente de IA pode proporcionar uma experiência de trabalho mais tranquila ao
 
@@ -52,7 +52,7 @@ O Assistente de IA do Workfront ajuda você a realizar seu trabalho, oferecendo 
  <tbody> 
   <tr> 
    <td role="rowheader">Pacote do Adobe Workfront</td> 
-   <td> <p>Selecionar ou superior </p> </td> 
+   <td> <p>Select ou superior </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Licença do Adobe Workfront</td> 
@@ -72,7 +72,7 @@ Para habilitar o Assistente de IA para sua organização, **todos** os seguintes
 * Sua organização deve ter um plano Select, Prime ou Ultimate do Workfront
 * A Adobe deve ter um contrato de IA generativa da Adobe assinado em arquivo
 
-  Para obter mais informações sobre a assinatura do contrato, consulte [Assinar o contrato de IA generativa da Adobe](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) neste artigo.
+  Para obter mais informações sobre como assinar o contrato, consulte [Assinar o contrato da Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Considerações sobre o Assistente de IA
 
@@ -144,24 +144,7 @@ O Assistente de IA pode consultar dados associados aos seguintes tipos de objeto
 
 Se a sua organização não tiver um contrato de IA generativa da Adobe assinado em arquivo, o Assistente de IA não poderá ser habilitado para a sua organização.
 
-Se um usuário tentar usar o Assistente de IA quando o contrato de IA generativa da Adobe não tiver sido assinado, ele verá uma mensagem:
-
-* Usuários: os usuários são informados de que o Assistente de IA não foi habilitado para a organização e que podem entrar em contato com o administrador do Workfront para solicitá-lo para a organização.
-* Administradores: os administradores são informados de que não há um contrato de IA generativa da Adobe assinado e podem solicitar o envio de uma cópia do contrato para assinatura.
-
-Para solicitar o contrato de IA generativa da Adobe:
-
-1. Como administrador do Workfront, clique no ícone do Assistente de IA ![Ícone do Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png).
-1. Comece a digitar no painel do Assistente de IA.
-1. Quando a mensagem do contrato de IA generativa da Adobe for exibida, clique em **Revisar contrato**.
-1. Insira o nome e o endereço de e-mail da pessoa da sua organização que assinará o contrato de IA generativa da Adobe.
-
-   O contrato será enviado a essa pessoa para assinatura. Após ser assinado e devolvido, o contrato é revisado pela Adobe e, em seguida, o Assistente de IA é habilitado para a sua organização.
-
-   >[!NOTE]
-   >
-   >* Aguarde de 1 a 3 dias úteis após a assinatura e a devolução do contrato para que a Adobe revise e habilite o Assistente de IA.
-   >* Se você não vir as opções do Assistente de IA disponíveis na instância de sua organização após sua ativação, entre em contato com o suporte ao cliente da Workfront.
+Para obter informações sobre a mensagem que os usuários e administradores veem e como solicitar o contrato, consulte [Assinar o contrato da Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Dicas para criar prompts no Assistente de IA
 
