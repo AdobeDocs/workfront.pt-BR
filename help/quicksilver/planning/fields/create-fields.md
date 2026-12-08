@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=pt-BR ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -305,6 +305,12 @@ Para obter informações, consulte [Importar campos do Workfront](/help/quicksil
     -->
    <!--
     * [Object](#object-field-type)
+    
+    <div class="preview">
+
+    * [Document](#document)
+
+    </div>
     -->
 
    >[!IMPORTANT]
@@ -686,7 +692,7 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
    >
    >* Você pode fazer referência a um campo que esteja a até 4 campos (e objetos) de distância do tipo de registro atual. Por exemplo, se você estiver criando um campo de fórmula para um tipo de registro Atividade (1) e a Atividade estiver conectada ao tipo de registro Campanha (2) que está conectado a um Projeto Workfront (3), poderá fazer referência ao campo Orçamento do projeto (4) na fórmula que está sendo criada para o tipo de registro Atividade.
    >
-   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Opcional) Clique em **Maximizar** para abrir a caixa Fórmula em uma área maior.
@@ -716,7 +722,7 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
      >
      >Se o resultado da fórmula não corresponder ao formato selecionado, o campo mostrará uma mensagem de erro onde ele é exibido.
 
-1. &#x200B;
+1. 
    * Atualize o campo **Acesso ao campo** para indicar as permissões que você deseja que outros usuários tenham para esse campo.
 
 1. Clique em **Criar**.
@@ -847,7 +853,7 @@ Você pode usar o tipo de campo Data da última modificação para adicionar a d
 
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro. <!--this might change and they might prepopulate it with "Created date"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   * **Formato de Data**: selecione um dos seguintes formatos:
+   * **Formato de Data**: Select dos seguintes formatos:
 
      * **Localidade**: corresponde à localidade do seu navegador.
      * **Padrão**: 16/05/2023
@@ -949,8 +955,31 @@ Não é possível modificar manualmente o valor de um campo ID de registro.
 
    O novo campo do tipo ID de registro é adicionado como uma coluna ao tipo de registro e seus valores são preenchidos previamente com um valor alfanumérico.
 
+<!--
+<div class="preview">
 
+## Document
 
+You can use the Document field type to store and attach documents to records. 
+
+(************add something about the limits - how many documents, what kind/ format are allowed*************)
+ 
+1. Start creating a field as described in the section [Create fields from scratch](#create-fields-from-scratch) in this article, then select the **Document** field type.
+ 
+(************add screen shot************ )
+
+1. Add the following information in the **New field** tab:
+
+     * **Name**: The name of the field, as it will appear in a table or the record page. 
+     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
+    
+1. Click **Create**.
+
+    The new Record ID-type field is added as a column to the record type and its values are prefilled with an alpha-numeric value. 
+
+</div>
+-->
 <!--
 
 ## Object field type

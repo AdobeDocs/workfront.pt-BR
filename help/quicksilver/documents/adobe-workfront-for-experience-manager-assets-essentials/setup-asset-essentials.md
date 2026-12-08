@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '683'
-ht-degree: 6%
+source-wordcount: '689'
+ht-degree: 5%
 ---
 # Configurar a integração do Experience Manager Assets Essentials
 
@@ -97,8 +97,11 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 
 {{step-1-to-setup}}
 
-1. Selecione **Documentos** ![ícone de documentos](assets/document-icon.png) no painel esquerdo e selecione **Experience Manager Assets**.
-1. Selecione **Adicionar Integração com o Experience Manager**.
+1. Ícone **Documentos** ![documentos](assets/document-icon.png) do Select no painel esquerdo e selecione **Experience Manager Assets**.
+1. Clique em **Adicionar integração com o Experience Manager**.
+
+A caixa **Experience Manager Assets** é aberta.
+
 1. Especifique o seguinte:
 
    <table>
@@ -136,7 +139,7 @@ Mapeie dados de objetos do Workfront para campos de mídia de ativos no Experien
 
 Antes de começar, você deve
 
-* Configure um esquema de metadados no Experience Manager Assets Essentials conforme explicado em [Configurar o mapeamento de metadados de ativos entre o Adobe Workfront e o Experience Manager Assets](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/assets/integrations/configure-asset-metadata-mapping).
+* Configure um esquema de metadados no Experience Manager Assets Essentials conforme explicado em [Configurar o mapeamento de metadados de ativos entre o Adobe Workfront e o Experience Manager Assets](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/integrations/configure-asset-metadata-mapping).
 * (Opcional) Configure campos de formulário personalizados no Workfront. O Workfront tem muitos campos personalizados internos que você pode usar. No entanto, você também pode criar seus próprios campos personalizados. Para obter mais informações, consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 ## Campos Workfront e Experience Manager Assets compatíveis
@@ -151,7 +154,7 @@ Para mapear vários campos de texto de linha única para palavras-chave, insira 
 
 <!--
 Look for essentials article
-For more information on keywords in Experience Manager Assets, including how to create and manage keywords, see [Administering Tags]( https://experienceleague.adobe.com/docs/experience-manager-64/administering/contentmanagement/tags.html?lang=pt-BR).
+For more information on keywords in Experience Manager Assets, including how to create and manage keywords, see [Administering Tags]( https://experienceleague.adobe.com/docs/experience-manager-64/administering/contentmanagement/tags.html?lang=en).
 -->
 
 

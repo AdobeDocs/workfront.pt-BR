@@ -26,19 +26,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a0ba955b089480c01b187e39ed5a8a8226b23ea7
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: 2462
+source-wordcount: '2393'
 ht-degree: 1%
-
 ---
-
 # Criar e editar planos no [!DNL Scenario Planner]
 
-<span class="preview">As informações nesta página se referem a funcionalidades que ainda não estão disponíveis. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes. Após o lançamento para Pré-visualização, os mesmos recursos também estarão disponíveis mensalmente no ambiente de Produção para clientes que ativaram versões rápidas. </span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">Para obter informações sobre versões rápidas, consulte [Habilitar ou desabilitar versões rápidas para sua organização](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Você pode criar planos como parte do uso do [!DNL Workfront Scenario Planner], ao priorizar a estratégia de nível superior da sua empresa. Para obter mais informações sobre planos, consulte [Visão geral dos planos no [!DNL Scenario Planner]](../scenario-planner/plans-overview.md).
 
@@ -147,7 +146,7 @@ Para criar ou editar um plano:
 
 Uma lista de planos existentes que você criou é exibida no [!DNL Workfront Scenario Planner].
 
-1. (Opcional) Clique no ícone **[!UICONTROL Filtro]** ![Ícone Filtro](assets/filter-icon-34x37.png), <span class="preview">ou no ícone **Tabela** ![Ícone Tabela](assets/table-icon.png)</span> na parte superior da lista e selecione um dos seguintes:
+1. (Opcional) No menu suspenso **ícone da** ![ícone da ](assets/table-icon.png), selecione um dos seguintes:
 
    | Filtro | Descrição |
    |---|---|
@@ -184,7 +183,7 @@ Uma lista de planos existentes que você criou é exibida no [!DNL Workfront Sce
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><span>FTE ([!UICONTROL Equivalente em Tempo Integral]) ou [!UICONTROL Horas]</span> </td> 
-      <td> <p><span>Selecione uma das seguintes opções para indicar como você deseja estimar as informações de função de trabalho para este plano:</span> </p> 
+      <td> <p><span>Select uma das seguintes opções para indicar como você deseja estimar as informações de função de trabalho para este plano:</span> </p> 
        <ul> 
       <li> <p><span><strong>FTE</strong>. Este é o </span> padrão </p> 
       <p><b>IMPORTANTE</b></p>  
@@ -196,7 +195,7 @@ Uma lista de planos existentes que você criou é exibida no [!DNL Workfront Sce
    </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Data de início]</td> 
-      <td> <p>Selecione o mês e o ano em que deseja que o plano seja iniciado. Você pode selecionar apenas meses nesse campo. [!DNL Workfront] presume que a data de início do plano é o primeiro dia do mês selecionado e a data de término é o último dia do fim do mês em sua duração. </p> </td> 
+      <td> <p>Select o mês e o ano em que deseja que o plano seja iniciado. Você pode selecionar apenas meses nesse campo. [!DNL Workfront] presume que a data de início do plano é o primeiro dia do mês selecionado e a data de término é o último dia do fim do mês em sua duração. </p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Duration]</td> 

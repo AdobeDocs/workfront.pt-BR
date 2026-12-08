@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '428'
 ht-degree: 8%
@@ -91,7 +91,7 @@ Para criar uma tarefa predecessora para uma tarefa do projeto:
 
 1. No painel esquerdo, clique em **Predecessores**.
 
-1. Na seção **Predecessoras**, clique em **Adicionar Predecessora**. A caixa de diálogo **Adicionar Predecessora** é aberta.
+1. Na seção **Predecessores**, clique em **Adicionar predecessor**. A caixa de diálogo **Adicionar Predecessora** é aberta.
 
 1. (Opcional) Para adicionar um predecessor entre projetos, substitua o nome do projeto no campo **Projeto principal** por outro projeto.
 
@@ -104,7 +104,7 @@ Para criar uma tarefa predecessora para uma tarefa do projeto:
 
 1. No campo **Tarefas**, digite o nome da(s) tarefa(s) que deseja designar como predecessoras e, em seguida, selecione-as quando elas aparecerem no menu suspenso.
 
-1. Selecione um **Tipo de dependência**.
+1. Select um **Tipo de dependência**.
 
    Para obter informações, consulte [Visão geral dos tipos de dependência de tarefa](../../../manage-work/tasks/use-prdcssrs/task-dependency-types.md).
 

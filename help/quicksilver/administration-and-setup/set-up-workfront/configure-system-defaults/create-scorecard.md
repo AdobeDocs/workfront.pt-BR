@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
+source-wordcount: '868'
 ht-degree: 4%
 ---
 # Criar um cartão de pontuação
@@ -87,7 +87,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 {{step-1-to-setup}}
 
-1. Clique em **[!UICONTROL Scorecards]** e em **[!UICONTROL Novo Scorecard]**.
+1. Clique em **[!UICONTROL Scorecards]** e em **[!UICONTROL Novo scorecard]**.
 
    A caixa **Novo Scorecard** é aberta.
 
@@ -113,12 +113,12 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Pontos Negativos]</td> 
-      <td>Selecione esta opção para indicar que [!DNL Workfront] deve subtrair do total de pontos possíveis. Pontuações negativas não podem ser adicionadas ao máximo de pontos possível de um cartão de pontuação.</td> 
+      <td>Select esta opção para indicar que [!DNL Workfront] deve subtrair do total de pontos possíveis. Pontuações negativas não podem ser adicionadas ao máximo de pontos possível de um cartão de pontuação.</td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Tipo de Exibição]</td> 
-      <td>Selecione <strong>[!UICONTROL Value(0-100)]</strong> se desejar exibir um campo numérico no scorecard onde os usuários podem especificar qualquer valor entre 0-100.<p>Ou selecione <strong>[!UICONTROL Suspenso]</strong> ou <strong>[!UICONTROL Botões de Opção]</strong> para criar uma resposta que os usuários possam especificar usando esse controle. Clique em <strong>[!UICONTROL Adicionar resposta]</strong> e digite o <strong>[!UICONTROL Valor]</strong> em pontos percentuais para esta resposta, caso ela seja atendida. Se você escolher 100%, o número de pontos atribuídos para essa pergunta será totalmente atingido. Se você quiser indicar que esta resposta contém apenas uma parte do total de pontos atribuídos a esta pergunta, selecione um valor percentual mais baixo. Por exemplo, se a sua pergunta for avaliada em 10 pontos e você quiser que essa resposta tenha 5 desses pontos, escolha 50% para o seu valor.</p>
-      <p>Selecione <strong>[!UICONTROL Padrão]</strong> para indicar que esta é a resposta padrão.</strong></p>
+      <td>Select <strong>[!UICONTROL Value(0-100)]</strong> se desejar exibir um campo numérico no scorecard onde os usuários podem especificar qualquer valor entre 0-100.<p>Ou selecione <strong>[!UICONTROL Suspenso]</strong> ou <strong>[!UICONTROL Botões de Opção]</strong> para criar uma resposta que os usuários possam especificar usando esse controle. Clique em <strong>[!UICONTROL Adicionar resposta]</strong> e digite o <strong>[!UICONTROL Valor]</strong> em pontos percentuais para esta resposta, caso ela seja atendida. Se você escolher 100%, o número de pontos atribuídos para essa pergunta será totalmente atingido. Se você quiser indicar que esta resposta contém apenas uma parte do total de pontos atribuídos a esta pergunta, selecione um valor percentual mais baixo. Por exemplo, se a sua pergunta for avaliada em 10 pontos e você quiser que essa resposta tenha 5 desses pontos, escolha 50% para o seu valor.</p>
+      <p>Select <strong>[!UICONTROL Padrão]</strong> se você quiser indicar que esta é a resposta padrão.</strong></p>
      </tr> 
     </tbody> 
    </table>
@@ -145,7 +145,7 @@ Você pode criar um cartão de pontuação copiando e editando um existente.
 {{step-1-to-setup}}
 
 1. Clique em **[!UICONTROL Scorecards]** no painel esquerdo.
-1. Selecione um scorecard na lista e clique em **Copiar** na parte superior da lista do scorecard <span class="preview"> ou **Copiar** ![Ícone Copiar scorecard](assets/copy-scorecard-icon.png) na parte inferior da lista</span>.
+1. Select um scorecard na lista e clique em **Copiar** na parte superior da lista do scorecard <span class="preview"> ou **Copiar** ![Ícone Copiar scorecard](assets/copy-scorecard-icon.png) na parte inferior da lista</span>.
 
    A caixa de scorecard **Copiar** é aberta.
 
@@ -164,6 +164,7 @@ Você pode criar um cartão de pontuação copiando e editando um existente.
 1. Clique em **Salvar**.
 
    Isso cria um novo cartão de pontuação com as mesmas informações que o original. Os gerentes de projeto agora podem anexá-lo ao seu caso de negócios de projeto.
+1. (Opcional) Clique em **Exportar** e escolha **CSV** ou **XLSX** para exportar uma lista de scorecards para um arquivo do Excel ou separado por vírgula.
 
 ## Aplicar um cartão de pontuação a um projeto
 

@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
-ht-degree: 8%
+source-wordcount: '577'
+ht-degree: 9%
 ---
 # Criar e gerenciar modelos de layout
 
@@ -100,7 +100,7 @@ Para obter mais informações sobre modelos de layout, consulte [Modelos de layo
 
 1. No painel esquerdo, clique em **Interface** > **Modelos de layout**.
 
-1. Clique em **Novo Modelo de Layout**.
+1. Clique em **Novo modelo de layout**.
 
    Para editar um modelo de layout:
 
@@ -109,7 +109,7 @@ Para obter mais informações sobre modelos de layout, consulte [Modelos de layo
 
      Para obter informações sobre a barra de ações e outros recursos das listas avançadas, consulte [Usar listas avançadas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
-1. Se você estiver criando um novo modelo de layout, digite um **Nome do modelo de layout** e (opcional) uma **Descrição** para ele.
+1. Se você estiver criando um modelo de layout, digite um **Nome do modelo de layout** e (opcional) uma **Descrição** para ele.
 
 1. Personalize áreas da interface do usuário, conforme descrito nos seguintes artigos:
 
@@ -123,6 +123,10 @@ Para obter mais informações sobre modelos de layout, consulte [Modelos de layo
    * [Personalizar a página de aterrissagem usando um modelo de layout](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [Personalizar filtros, visualizações e agrupamentos usando um modelo de layout](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [Personalizar a terminologia da interface de usuário usando um modelo de layout](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. (Opcional) Clique em Exportar para exportar uma lista de modelos de layout para um arquivo com os seguintes formatos:
+
+   * CSV
+   * XLSX
 
 1. Continue a testar seu modelo de layout e disponibilize-o para os usuários conforme descrito nos artigos abaixo:
 
