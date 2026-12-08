@@ -146,7 +146,7 @@ Para criar ou editar um plano:
 
 Uma lista de planos existentes que você criou é exibida no [!DNL Workfront Scenario Planner].
 
-1. (Opcional) No menu suspenso **ícone da** ![ícone da ](assets/table-icon.png), selecione um dos seguintes:
+1. (Opcional) No menu suspenso **ícone da** ![ícone da &#x200B;](assets/table-icon.png), selecione um dos seguintes:
 
    | Filtro | Descrição |
    |---|---|
