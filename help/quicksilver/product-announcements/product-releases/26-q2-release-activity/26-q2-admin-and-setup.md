@@ -27,7 +27,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '665'
 ht-degree: 1%
@@ -50,7 +50,7 @@ Para facilitar o benefício da IA no seu trabalho diário, criamos o Colaborador
 
 Atualmente, a Análise de conteúdo é o único Colaborador de IA disponível. Mais recursos do AI Collaborator estarão disponíveis no futuro.
 
-Para obter mais informações, consulte [Configurar colaboradores de IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Para obter mais informações, consulte [Configurar colaboradores de IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Nomes de fuso horário atualizados
 

@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3286'
 ht-degree: 5%
@@ -81,7 +81,7 @@ Para obter informações, consulte [Visão geral sobre acesso ao Adobe Workfront
 >[!BADGE Fora do cronograma]{type=Neutral}
 
 
-Esta versão apresenta o gerenciamento de acesso automatizado e orientado por direitos para dados do Workfront Planning no Snowflake como parte da Workfront Data Connect.
+Esta versão apresenta o gerenciamento de acesso automatizado e orientado por direitos para dados do Workfront Planning no Snowflake como parte do Workfront Data Connect.
 
 Ele começa estendendo a geração de exibição segura para tabelas do Planning, estabelecendo a base necessária para o controle de acesso downstream e possibilitando concessões baseadas em direitos.
 
@@ -95,7 +95,7 @@ A atualização inclui os seguintes recursos:
 * A nova tarefa concede, revoga ou preserva o acesso com base em qualificações
 * Cobertura de ciclo de vida completo em todas as alterações de provisionamento, criação de conta e direitos contínuos.
 
-O artigo [Dicionário de dados da Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary.md) será atualizado após a data de lançamento.
+O artigo [Dicionário de dados do Workfront Data Connect](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary.md) será atualizado após a data de lançamento.
 
 
 ## Definir permissões padrão para registros
@@ -394,7 +394,7 @@ Para obter informações, consulte [Gerenciar o espaço de trabalho do GenStudio
 
 Os recursos do Workfront Planning agora podem ser acessados no servidor MCP do Workfront, para que as equipes possam fazer referência ao contexto do Planning e executar a configuração e as aprovações com as novas ferramentas do Conector MCP.
 
-Para obter informações, consulte [ferramentas do servidor Adobe Workfront MCP](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+Para obter informações, consulte [ferramentas do servidor Adobe Workfront MCP](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Atualizações da exibição de lista
 

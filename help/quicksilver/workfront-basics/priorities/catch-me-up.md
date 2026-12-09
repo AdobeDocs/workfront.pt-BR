@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 27%
@@ -32,7 +32,7 @@ Capturar-me—ativado pelo Assistente de IA da Workfront—resume atualizações
 
 >[!NOTE]
 >
->Esse recurso só está disponível para clientes na Experiência unificada do Adobe que usam o Assistente de IA. Para obter mais informações sobre o Assistente de IA, consulte [Visão geral do Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Esse recurso só está disponível para clientes na Experiência unificada do Adobe que usam o Assistente de IA. Para obter mais informações sobre o Assistente de IA, consulte [Visão geral do Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 ## Requisitos de acesso
 
@@ -66,7 +66,7 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 
    ![botão me atualizar](assets/catch-me-up-button.png)
 
-1. Selecione o período desejado:
+1. Select o período desejado:
    * **Resumir as últimas 24 horas**
    * **Resumir os últimos 3 dias**
    * **Resumir os últimos 7 dias**

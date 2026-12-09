@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 2%
@@ -27,7 +27,7 @@ ht-degree: 2%
 
 Os agentes de trabalho são colaboradores de IA que podem ser atribuídos diretamente a tarefas, problemas e solicitações do Workfront. Como outros Colaboradores de IA, os Agentes de trabalho são configurados na área Configuração e atribuídos a itens de trabalho como um usuário.
 
-Você pode usar um Agente de Trabalho Nativo da Adobe pronto para uso, como o colaborador da CX Enterprise Coworker ou um Colaborador de IA pré-criado, como o Coordenador de Entrada (para obter mais informações, consulte [Configurar Colaboradores de IA pré-criados](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)), ou um Agente de Trabalho conectado a uma plataforma externa. Os recursos disponíveis e os requisitos de configuração dependem da origem do agente.
+Você pode usar um Agente de Trabalho Nativo da Adobe pronto para uso, como o colaborador da CX Enterprise Coworker ou um Colaborador de IA pré-criado, como o Coordenador de Entrada (para obter mais informações, consulte [Configurar Colaboradores de IA pré-criados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)), ou um Agente de Trabalho conectado a uma plataforma externa. Os recursos disponíveis e os requisitos de configuração dependem da origem do agente.
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
@@ -37,7 +37,7 @@ Você pode usar um Agente de Trabalho Nativo da Adobe pronto para uso, como o co
 >
 >Para obter informações sobre a descontinuação, consulte [Migração e descontinuação da Biblioteca de Agentes](https://support.writer.com/articles/8335689949-migrating-no-code-agents) na documentação do Writer.
 
-Para obter informações e instruções sobre como criar um Agente de trabalho no Workfront, consulte [Configurar um Agente de Trabalho](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) no artigo Configurar Colaboradores de IA.
+Para obter informações e instruções sobre como criar um Agente de trabalho no Workfront, consulte [Configurar um Agente de Trabalho](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) no artigo Configurar Colaboradores de IA.
 
 ## Requisitos de acesso
 
@@ -88,7 +88,7 @@ Alguns exemplos de workflows podem incluir:
 >* O servidor MCP do Workfront não precisa ser adicionado ao agente usado como um Agente de trabalho e não precisa estar conectado para que o Agente de trabalho funcione.
 >* Atualmente, os agentes de trabalho oferecem suporte aos agentes criados no Copilot Studio, Claude, OpenAI e IBM.
 >* Ao configurar um agente no Copilot Studio, defina a segurança como **Sem autenticação**.
->* Para obter informações e instruções sobre como criar um Agente de trabalho no Workfront, consulte [Configurar um Agente de Trabalho](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) no artigo Configurar Colaboradores de IA.
+>* Para obter informações e instruções sobre como criar um Agente de trabalho no Workfront, consulte [Configurar um Agente de Trabalho](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) no artigo Configurar Colaboradores de IA.
 
 ## Informações lidas por um agente de trabalho
 

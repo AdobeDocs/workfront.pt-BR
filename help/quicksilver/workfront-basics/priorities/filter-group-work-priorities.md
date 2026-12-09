@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 11%
@@ -152,7 +152,7 @@ Use a linguagem natural para filtrar rapidamente o trabalho.
 
 >[!NOTE]
 >
->Esse recurso só está disponível para clientes na Experiência unificada do Adobe usando o Assistente de IA. Para obter mais informações sobre o Assistente de IA, consulte [Visão geral do Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Esse recurso só está disponível para clientes na Experiência unificada do Adobe usando o Assistente de IA. Para obter mais informações sobre o Assistente de IA, consulte [Visão geral do Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 {{step1-to-priorities}}
 
@@ -171,7 +171,7 @@ Use a linguagem natural para filtrar rapidamente o trabalho.
 {{step1-to-priorities}}
 
 1. Clique em **Agrupamento** na parte superior esquerda da lista de trabalho.
-1. Selecione um agrupamento para organizar sua lista de trabalho.
+1. Select um agrupamento para organizar sua lista de trabalho.
 
 ![Grupos](assets/groupings-060226.png)
 

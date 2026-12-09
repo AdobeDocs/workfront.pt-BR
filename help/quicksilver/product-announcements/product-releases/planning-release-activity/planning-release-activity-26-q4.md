@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3412'
 ht-degree: 0%
@@ -41,7 +41,7 @@ O CX Coworker agora pode importar 10.000 ou mais registros de planilhas do Excel
 
 Você pode usar a funcionalidade existente para anexar arquivos no Co-worker para visualizar e importar registros usando a mesma saída estruturada, de modo que os resultados permaneçam consistentes para arquivos de qualquer tamanho.
 
-Para obter informações, consulte [Usar o CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+Para obter informações, consulte [Usar o CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 <!--
 
@@ -101,7 +101,7 @@ Adicionamos habilidades ao Colaborador e ao servidor MCP do Workfront para geren
 
 Agora é possível criar, listar, exibir, atualizar e excluir regras de negócios para tipos de registro usando o Colaborador ou o Workfront MCP. As novas habilidades também ajudam a gerar fórmulas de regras de negócios aceitas pelo mecanismo de fórmula, para que você obtenha menos fórmulas inválidas.
 
-Para obter informações, consulte [Habilidades do Workfront no CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md) ou [Usar o servidor MCP do Adobe Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+Para obter informações, consulte [Habilidades do Workfront no CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md) ou [Usar o servidor MCP do Adobe Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 <!--
 
@@ -284,7 +284,7 @@ O parceiro de trabalho está substituindo o Assistente de IA atual como uma mane
 >
 >No momento, o CX Enterprise Coworker não está disponível para organizações nos setores de assistência médica, financeiro ou de alguns outros setores com dados confidenciais. O Assistente de IA ainda está disponível para essas organizações.
 
-Para obter mais informações, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+Para obter mais informações, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ## O ícone do Assistente de IA foi removido da caixa de visualização Detalhes do registro em preparação para o lançamento do CX Enterprise Coworker
 
@@ -303,7 +303,7 @@ Como preparo para a inicialização do Adobe CX Enterprise Coworker no Workfront
 >
 >No momento, o CX Enterprise Coworker não está disponível para organizações nos setores de assistência médica, financeiro ou de alguns outros setores com dados confidenciais. O Assistente de IA ainda está disponível para essas organizações.
 
-Para obter informações, consulte [CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md).
+Para obter informações, consulte [CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 
 ## Experiência aprimorada ao duplicar registros que têm campos conectados com um tipo de conexão Um para um ou Um para muitos
 
@@ -487,7 +487,7 @@ Estamos lançando uma nova habilidade, o Arquiteto de soluções de planejamento
 
 Além da configuração inicial, a habilidade oferece suporte à governança contínua, capturando a deriva da configuração antes que ela cause atrito, sinalizando os limites próximos antes que eles se tornem bloqueadores, aplicando padrões consistentes em todos os espaços de trabalho, independentemente de quem os configura, e dando a qualquer pessoa da equipe respostas precisas sem esperar por um especialista. Juntos, isso abrange o ciclo de vida completo da configuração correta de um espaço de trabalho e sua manutenção conforme o uso cresce.
 
-Para obter informações, consulte [Habilidades disponíveis para instalação direta](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md).
+Para obter informações, consulte [Habilidades disponíveis para instalação direta](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md).
 
 ## Arrastar e soltar linhas na exibição de tabela
 

@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: get-started-with-workfront
 title: 'Noções básicas do Adobe Workfront: índice de artigos'
-description: Revise essas áreas para obter uma compreensão das noções básicas do Adobe Workfront e saber como executar funções básicas, como usar a área Página inicial ou Prioridades, gerenciar o perfil da conta, usar o Assistente de IA ou entender quais são os requisitos do navegador e os idiomas compatíveis. Consulte o Glossário do Workfront para saber mais sobre a terminologia comum no Workfront.
+description: Revise essas áreas para obter uma compreensão das noções básicas do Adobe Workfront e saber como executar funções básicas, como usar a área Página inicial ou Prioridades, gerenciar o perfil da sua conta ou entender quais são os requisitos do navegador e os idiomas compatíveis. Consulte o Glossário do Workfront para saber mais sobre a terminologia comum no Workfront.
 short-description: Conheça os conceitos básicos do Adobe Workfront e saiba como executar suas funções básicas.
 author: Courtney
 feature: Get Started with Workfront
@@ -30,16 +30,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35d1ee552feec33f3f2ae17dff12601ab0d90951
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '217'
-ht-degree: 96%
+source-wordcount: '197'
+ht-degree: 58%
 ---
 # Noções básicas do Adobe Workfront: índice de artigos
 
 <!--Audited: 01/2025-->
 
-Revise essas áreas para obter uma compreensão das noções básicas do Adobe Workfront e saber como executar funções básicas, como usar a área Página inicial ou Prioridades, gerenciar o perfil da conta, usar o Assistente de IA ou entender quais são os requisitos do navegador e os idiomas compatíveis. Consulte o Glossário do Workfront para saber mais sobre a terminologia comum no Workfront.
+Revise essas áreas para obter uma compreensão das noções básicas do Adobe Workfront e saber como executar funções básicas, como usar a área Página inicial ou Prioridades, gerenciar o perfil da sua conta ou entender quais são os requisitos do navegador e os idiomas compatíveis. Consulte o Glossário do Workfront para saber mais sobre a terminologia comum no Workfront.
 
 Esta seção contém as seguintes subseções:
 
@@ -56,7 +56,4 @@ Esta seção contém as seguintes subseções:
 * [Conceder e solicitar permissões para objetos](../workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
 * [Gerenciar sua conta e seu perfil](../workfront-basics/manage-your-account-and-profile/manage-your-account-and-profile.md)
 * [Aplicativos móveis](../workfront-basics/mobile-apps/mobile-apps.md)
-* [Assistente de IA no Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-* [Servidor MCP do Workfront](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-* [CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
 * [Dicas, truques e solução de problemas para o Adobe Workfront Basics](../workfront-basics/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-basics.md)
