@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fff5e72b80bf72d3da5648dcce2109c518beb741
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1811'
+source-wordcount: '1936'
 ht-degree: 2%
 ---
 # Configurar a integração do [!DNL SharePoint]
@@ -132,7 +132,7 @@ Para enviar um documento ao SharePoint:
 
 1. Clique no ícone **Enviar para** ![Enviar para](assets/send-to-icon.png) e selecione SharePoint (API gráfica).
 1. (Opcional) Pesquise na barra de pesquisa o site ou pasta para onde deseja enviar o documento.
-1. Selecione o site ou pasta na lista.
+1. Select o site ou pasta da lista.
 
    * Os sites estão marcados com ![ícone do site](assets/site-icon.png).
 
@@ -142,17 +142,36 @@ Para enviar um documento ao SharePoint:
 
 1. Clique em **Salvar**.
 
+## Adicionar uma nova integração do SharePoint
+
+1. Clique no ícone **[!UICONTROL Menu Principal]** ![Menu Principal](/help/_includes/assets/main-menu-icon-left-nav.png) no canto superior esquerdo do Workfront e clique no ícone **[!UICONTROL Instalação]** ![Instalação](/help/_includes/assets/gear-icon-setup.png).
+1. **[!UICONTROL Documentos]** do Select na navegação à esquerda e selecione **[!UICONTROL [!DNL SharePoint]Integração]**.
+1. Clique em **Adicionar integração com o SharePoint**.
+
+A caixa Integração do SharePoint é aberta.
+
+1. Atualize os seguintes campos:
+
+* **Nome**: nomeie a integração com o SharePoint.
+* **Instância do Host do SharePoint**: adicione uma Instância do Host do SharePoint sem protocolo. Por exemplo, `mycompany.sharepoint.com`.
+* **Domínio do Azure Access**: o domínio `*.onmicrosoft.com` que foi criado quando você se inscreveu no site do Office 365.
+* Autenticação de Conjuntos de Sites: conjunto de sites usado para autenticação no qual todos os usuários têm permissões de gerenciamento. Por exemplo, `/sites/attaskAuthenticate`.
+* **ID do Cliente do SharePoint**: ID do Cliente do SharePoint recebida ao registrar o Workfront com o SharePoint.
+* **Segredo do Cliente do SharePoint**: Segredo do Cliente do SharePoint recebido ao registrar o Workfront com o SharePoint.
+
+1. Clique em **Confirmar**.
+
 ## Exibir e gerenciar a integração do SharePoint
 
 Para exibir e gerenciar as integrações do [!DNL SharePoint] da sua organização:
 
 1. Clique no ícone **[!UICONTROL Menu Principal]** ![Menu Principal](/help/_includes/assets/main-menu-icon-left-nav.png) no canto superior esquerdo do Workfront e clique no ícone **[!UICONTROL Instalação]** ![Instalação](/help/_includes/assets/gear-icon-setup.png).
-1. Selecione **[!UICONTROL Documentos]** na navegação à esquerda e **[!UICONTROL [!DNL SharePoint]Integração]**.
+1. **[!UICONTROL Documentos]** do Select na navegação à esquerda e selecione **[!UICONTROL [!DNL SharePoint]Integração]**.
 
    Uma lista das integrações [!DNL SharePoint] da sua organização é exibida.
 
 1. (Opcional) Para editar uma integração do [!DNL SharePoint], marque a caixa de seleção ao lado dela e clique em **[!UICONTROL Editar]** na barra azul na parte inferior da tela.
-1. (Opcional) Para desabilitar uma integração com o [!DNL SharePoint], marque a caixa de seleção ao lado dela e clique em **[!UICONTROL Desabilitar]**, na barra azul, na parte inferior da tela.
+1. (Opcional) Para desabilitar uma integração com o [!DNL SharePoint], marque a caixa de seleção ao lado dela e clique em **[!UICONTROL Desativar]**, na barra azul, na parte inferior da tela.
 
 ## Informações de segurança, acesso e autorização para a integração do [!DNL SharePoint]
 
@@ -210,11 +229,11 @@ A reconfiguração da integração herdada [!DNL SharePoint] permite que seus us
 > * A nova integração [!DNL SharePoint] é rotulada como &quot;[!UICONTROL [!DNL SharePoint] (API gráfica)].&quot;
 
 1. Clique no ícone **[!UICONTROL Menu Principal]** ![Menu Principal](/help/_includes/assets/main-menu-icon-left-nav.png) no canto superior esquerdo do Workfront e clique no ícone **[!UICONTROL Instalação]** ![Instalação](/help/_includes/assets/gear-icon-setup.png).
-1. Selecione **[!UICONTROL Documentos]** na navegação à esquerda e **[!UICONTROL Provedores de nuvem]**.
+1. **[!UICONTROL Documentos]** do Select na navegação à esquerda e selecione **[!UICONTROL Provedores de Nuvem]**.
 1. Verifique se as opções **[!DNL SharePoint]** e **[!UICONTROL [!DNL SharePoint] (API gráfica)]** estão habilitadas.
 1. Clique em **[!UICONTROL Salvar]**.
-1. Selecione **[!UICONTROL Documentos]** na navegação à esquerda e **[!UICONTROL [!DNL SharePoint]Integração]**.
-1. Selecione a marca de seleção à esquerda da lista para todas as integrações existentes e selecione **[!UICONTROL Desativar]**.
+1. **[!UICONTROL Documentos]** do Select na navegação à esquerda e selecione **[!UICONTROL [!DNL SharePoint]Integração]**.
+1. Select a marca de seleção à esquerda da lista para todas as integrações existentes e, em seguida, selecione **[!UICONTROL Desativar]**.
 
 
 

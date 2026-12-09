@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
+source-wordcount: '1012'
 ht-degree: 6%
 ---
 # Criar tópicos de fila
@@ -156,7 +156,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Formulários personalizados</strong> </td> 
-      <td>Selecione quaisquer formulários personalizados que deseja associar ao tópico da fila. Você deve criar formulários personalizados para ocorrências antes de associá-los a tópicos da fila. Para obter informações sobre como criar formulários personalizados, consulte <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">Criar um formulário personalizado</a>.</td> 
+      <td>Select quaisquer formulários personalizados que você deseja associar ao tópico da fila. Você deve criar formulários personalizados para ocorrências antes de associá-los a tópicos da fila. Para obter informações sobre como criar formulários personalizados, consulte <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">Criar um formulário personalizado</a>.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Aprovação padrão</strong></td> 
@@ -182,7 +182,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
       <td role="rowheader"><strong>Tipos de Solicitação</strong> </td> 
       <td> <p>Escolha que tipo de solicitações este tópico da fila armazena. As opções visíveis estão definidas na guia <strong>Detalhes da fila</strong> do projeto. Este campo é obrigatório. </p> 
        <p><b>NOTA</b>:</p>
-      <p>Os tipos são exibidos como uma seleção na área Solicitações somente se o Tipo de solicitação for selecionado nas páginas Detalhes da fila e Tópico da fila. Para obter informações sobre como configurar a área Detalhes da Fila de um projeto, consulte <a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Criar uma Fila de Solicitações</a>. </p> <p>Selecione entre os seguintes tipos:</p> 
+      <p>Os tipos são exibidos como uma seleção na área Solicitações somente se o Tipo de solicitação for selecionado nas páginas Detalhes da fila e Tópico da fila. Para obter informações sobre como configurar a área Detalhes da Fila de um projeto, consulte <a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Criar uma Fila de Solicitações</a>. </p> <p>Select dos seguintes tipos:</p> 
        <ul> 
         <li>Relatório de erro</li> 
         <li>Pedido de alteração</li> 
@@ -197,6 +197,10 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 1. Clique em **Salvar**.\
    O Tópico de fila agora está disponível para uso e está visível na área Solicitações do Workfront, depois que uma Fila de solicitação e um Grupo de tópico são selecionados.
+1. (Opcional) Clique em **Exportar** em uma lista de tópicos da fila para exportar a lista para um dos seguintes arquivos:
+
+   * CSV
+   * XLSX
 
 ## Editar um Tópico de Fila
 

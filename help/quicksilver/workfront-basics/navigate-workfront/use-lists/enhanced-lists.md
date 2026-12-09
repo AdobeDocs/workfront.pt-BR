@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '4290'
+source-wordcount: '4276'
 ht-degree: 1%
 ---
 # Usar listas aprimoradas
@@ -99,8 +99,9 @@ Abaixo estão alguns tipos de listas de objetos do Workfront que usam o formato 
 | Exibição do administrador dos painéis | Quadros > Exibição do administrador |
 | Documentos no armazenamento em nuvem do Adobe | Projeto, tarefa, problema, portfólio, programa, modelo, tarefa de modelo > Documentos |
 | Listas de planos de cenário <!--and initiatives--> | Menu Principal > Cenários |
-| Listas de metas e indicadores de progresso | <ul><li>Menu principal > Metas</li><li>Menu principal > Metas > Indicadores de progresso</li></ul> |
+
 <!--
+| Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
 | <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
 | <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
 | <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
@@ -151,10 +152,10 @@ Dependendo da lista aprimorada que você estiver visualizando, execute um dos pr
    * Moeda: Você deve especificar informações em um formato de número precedido por um símbolo de moeda.
    * Data: use o calendário para selecionar uma data.
    * Data e hora: use o calendário para selecionar uma data e hora.
-   * Seleção única ou múltipla: selecione uma ou várias opções em um menu suspenso. Se suportado em uma lista, você pode criar novas opções diretamente na lista suspensa quando nenhum resultado for encontrado.
+   * Seleção única ou múltipla: Select uma ou várias opções de um menu suspenso. Se suportado em uma lista, você pode criar novas opções diretamente na lista suspensa quando nenhum resultado for encontrado.
    * Digitação antecipada: digite o nome de um objeto existente (por exemplo, o nome de um grupo ou um projeto) e escolha o nome na lista de sugestões.
    * Parágrafo: Você pode informar várias linhas de informações alfanuméricas.
-   * Destinatário (um ou vários): selecione um ou mais usuários como o destinatário do item de lista.
+   * Destinatário (um ou vários): Select um ou mais usuários como o destinatário do item de lista.
    * Seletor de cores: escolha uma cor no seletor ou digite um código, como hexadecimal ou RGB.
 
    Os campos Destinatário, Lista suspensa de seleção única e Lista suspensa de seleção múltipla são compatíveis com os seguintes comandos de teclado:
@@ -549,8 +550,8 @@ Os filtros ajudam a reduzir a quantidade de informações exibidas na lista.
 
 1. Clique em **Filtro** acima da lista.
 1. Na caixa Filtro, clique em **Adicionar condição**.
-1. Select um campo para filtrar.
-1. O Select é um modificador de filtro, como &quot;É qualquer um de&quot;, &quot;Não é nenhum&quot;, &quot;É antes&quot; ou &quot;É depois&quot;. As opções do modificador são diferentes dependendo do tipo de campo pelo qual você está filtrando.
+1. Selecione um campo para filtrar.
+1. Selecione um modificador de filtro, como &quot;É qualquer um de&quot;, &quot;É nenhum de&quot;, &quot;É antes&quot; ou &quot;É após&quot;. As opções do modificador são diferentes dependendo do tipo de campo pelo qual você está filtrando.
 
    <!--
 

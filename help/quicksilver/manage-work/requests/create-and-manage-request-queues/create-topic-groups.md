@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '483'
+source-wordcount: '514'
 ht-degree: 9%
 ---
 # Criar grupos de tópicos
@@ -98,7 +98,9 @@ Para criar um Grupo de Tópicos:
    Para obter mais informações sobre como publicar um projeto como uma Fila de solicitação de ajuda, consulte [Criar uma Fila de solicitação](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 
 1. Clique em **Grupos de Tópicos** no painel esquerdo.
-1. Clique em **Novo Grupo de Tópicos**.
+1. Clique em **Novo grupo de tópicos**.
+
+   A caixa **Novo Grupo de Tópicos** é aberta.
 
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
@@ -113,3 +115,8 @@ Para criar um Grupo de Tópicos:
    Para obter mais informações sobre o envio de solicitações, consulte [Criar e enviar solicitações do Adobe Workfront](../../../manage-work/requests/create-requests/create-submit-requests.md).
 
 1. Para editar um Grupo de Tópicos existente, marque a caixa de seleção ao lado de Grupo de Tópicos na lista Grupos de Tópicos, clique em **Editar** na barra de ações na parte inferior da tela e edite os detalhes na janela que é aberta. Clique em **Salvar** para salvar as alterações.
+
+1. (Opcional) Clique em **Exportar** no canto superior direito de uma lista de grupos de tópicos para exportar a lista para os seguintes tipos de arquivos:
+
+   * CSV
+   * XLSX

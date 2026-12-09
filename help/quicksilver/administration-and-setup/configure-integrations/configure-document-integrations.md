@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '1184'
 ht-degree: 6%
@@ -137,7 +137,7 @@ Além disso, você pode aprimorar sua experiência com documentos do [!DNL Workf
 
 1. (Opcional) Para armazenar documentos em um aplicativo de serviços de documentos e não em [!DNL Workfront], selecione **[!UICONTROL Impedir Usuários de Armazenar Documentos em [!DNL Workfront]].**
 
-1. Selecione as integrações que deseja ativar.
+1. Select as integrações que você deseja ativar.
 1. Clique em **[!UICONTROL Salvar]**.
 
 Se você estiver configurando integrações com [!DNL Workfront DAM], é possível habilitar [!DNL Workfront] para incluir metadados com documentos. Para obter informações sobre metadados de mapeamento, consulte [Configurar mapeamento de metadados](../../administration-and-setup/configure-integrations/set-up-metadata-mapping.md).
@@ -255,8 +255,8 @@ Para configurar [!DNL Workfront] para enviar metadados a [!DNL Workfront DAM]:
 
 1. Clique em **[!UICONTROL Documentos]** > **[!UICONTROL Mapeamento de Metadados]**.
 
-1. No campo **[!UICONTROL Selecionar campo do Source para mapeamento]**, comece digitando o nome do campo do Workfront para o qual deseja mapear [!DNL Workfront DAM] e selecione-o quando o vir na lista.
-1. Em **[!UICONTROL Selecionar campo de destino para mapeamento]**, selecione o campo [!DNL Workfront DAM] que deseja preencher com as informações no campo [!DNL Workfront] selecionado.
+1. No campo **[!UICONTROL Select Source Field for Mapping]**, comece digitando o nome do campo do Workfront que deseja mapear para [!DNL Workfront DAM] e, em seguida, selecione-o ao vê-lo na lista.
+1. No **[!UICONTROL Campo de Destino do Select para Mapeamento]**, selecione o campo [!DNL Workfront DAM] que deseja preencher com as informações no campo [!DNL Workfront] selecionado.
 
    >[!NOTE]
    >
