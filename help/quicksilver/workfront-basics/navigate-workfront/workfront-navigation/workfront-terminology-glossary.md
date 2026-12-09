@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '22039'
+source-wordcount: '22041'
 ht-degree: 97%
 ---
 # Glossário da terminologia do [!DNL Adobe Workfront]
@@ -985,7 +985,7 @@ A tabela a seguir é uma lista de termos usados com frequência no Adobe Workfro
    <p> É importante usar o campo tal como aparece no banco de dados ao escrever um relatório, visualização, filtro ou agrupamento no modo texto, ou ao criar um campo calculado.</p>
    <p>Para obter mais informações, consulte <a href="../../../wf-api/general/api-explorer.md">Explorador de API</a> e <a href="../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md">Visão geral do modo texto</a>.</p>  
    <p>Por padrão, o Workfront vem com um conjunto de campos que definem os objetos e suas informações. Você também pode criar campos personalizados para definir objetos, mas não pode criar objetos personalizados.</p> 
-   <p>No Planejamento do Workfront, você pode criar campos personalizados para todos os tipos de registro. Os tipos de registros do Workfront vêm com um número muito limitado de campos. Você deve criar todos os campos do zero e associá-los aos tipos de registro. Para obter informações, consulte <a href="/help/quicksilver/planning/fields/fields-overview.md">Visão geral do campo</a>. </p> <p>O Planejamento do Workfront exige uma licença adicional. </p>   
+   <p>No Planejamento do Workfront, você pode criar campos personalizados para todos os tipos de registro. Os tipos de registros do Workfront vêm com um número muito limitado de campos. Você deve criar todos os campos do zero e associá-los aos tipos de registro. Para obter informações, consulte <a href="/help/quicksilver/planning/fields/fields-overview.md">visão geral dos campos do Workfront Planning</a>. </p> <p>O Planejamento do Workfront exige uma licença adicional. </p>   
   </tr>
   <tr data-mc-conditions="SnippetConitions_MaturityModel.Ad hoc"> 
    <td>[!UICONTROL Filter]</td> 

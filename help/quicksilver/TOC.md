@@ -3,9 +3,9 @@ user-guide-title: Guia do Workfront
 user-guide-description: Use os documentos, tutoriais e recursos adicionais para saber como implementar e usar efetivamente o Adobe Workfront em sua organização.
 role: User
 feature-set: Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '14807'
+source-wordcount: '14809'
 ht-degree: 90%
 ---
 # Guia do Workfront {#using}
@@ -2270,7 +2270,7 @@ ht-degree: 90%
     * [Lista de modelos de espaço de trabalho](planning/architecture/workspace-templates.md)
   * Campos do Planejamento do Adobe Workfront {#adobe-workfront-planning-fields}
     * [Campos: índice do artigo](planning/fields/fields-information.md)
-    * [Visão geral dos campos](planning/fields/fields-overview.md)
+    * [Visão geral dos campos do Workfront Planning](planning/fields/fields-overview.md)
     * [Criar campos](planning/fields/create-fields.md)
     * [Editar configurações de campo](planning/fields/edit-fields.md)
     * [Excluir campos](planning/fields/delete-fields.md)

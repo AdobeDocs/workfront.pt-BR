@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '107'
-ht-degree: 37%
+source-wordcount: '109'
+ht-degree: 36%
 ---
 # Campos: índice do artigo
 
@@ -42,7 +42,7 @@ Como líder de operações de marketing, você pode usar o Planejamento do Adobe
 
 Os artigos nas seções a seguir descrevem como criar e configurar campos do Workfront Planning:
 
-* [Visão geral do campo](/help/quicksilver/planning/fields/fields-overview.md)
+* [Visão geral dos campos do Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md)
 * [Criar campos](/help/quicksilver/planning/fields/create-fields.md)
 * [Importar campos do Adobe Workfront](/help/quicksilver/planning/fields/import-fields-from-workfront.md)
 * [Editar configurações de campo](/help/quicksilver/planning/fields/edit-fields.md)
