@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 5%
-
+source-wordcount: '1175'
+ht-degree: 4%
 ---
-
 # Copiar problemas
 
 <!--Audited: 08/2025-->
@@ -141,9 +139,17 @@ Considere o seguinte ao copiar problemas que contêm documentos ou estão associ
 * **Quando um problema está associado a uma fila de solicitações:** Quando você copia um problema para outro objeto e o problema está associado a uma fila de solicitações, o problema copiado não está mais associado à fila original da qual o primeiro problema se originou.
 * **Quando um documento é anexado ao problema:** Quando você copia um problema para outro objeto e o problema tem um documento anexado a ele, o documento e suas versões também são movidos para o novo problema. As provas ou aprovações associadas ao documento não são movidas.
 * **Quando um problema está vinculado a um documento ou a uma pasta:** Quando você copia um problema que tem documentos ou pastas vinculados a um serviço de terceiros, como o Google Drive, os links para os documentos são transferidos para o problema copiado.
-* **Quando você copia problemas entre projetos com tipos de armazenamento diferentes**: não é possível copiar um problema de um projeto herdado do Workfront Storage para um projeto do Adobe Cloud Storage. O inverso também é verdadeiro. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
+* **Quando você copia problemas entre projetos com tipos de armazenamento diferentes**: é possível copiar um problema de um projeto herdado do Workfront Storage para um projeto do Adobe Cloud Storage. Não é possível copiar um problema de um projeto de armazenamento na nuvem do Adobe para um projeto de armazenamento Workfront herdado. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
 
-  Para obter informações, consulte [Visão geral do gerenciamento de documentos para projetos e objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obter mais informações, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem da Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **Ao copiar um problema de um projeto herdado do Workfront Storage para um projeto do Adobe Cloud Storage**:
+
+  * Campos personalizados e atribuições são copiados.
+  * Os comentários são copiados ao selecionar a opção Atualizações. Os anexos de documento nos comentários não são copiados.
+  * Documentos, pastas de arquivos, provas e aprovações de trabalho não são copiados.
+
+  O Workfront renomeia automaticamente o problema copiado se seu nome não seguir as regras de nomenclatura do Adobe Cloud Storage. Para obter mais informações, consulte [Regras de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) em [O que há de diferente no armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copiar problemas em uma lista
 
@@ -156,7 +162,7 @@ Você pode copiar um ou vários problemas de uma lista ou de um relatório de pr
    Ir para um relatório de problemas.
 
 1. Se você optou por ir para um projeto, clique em **Problemas** no painel esquerdo.
-1. Selecione o(s) problema(s) que deseja copiar e clique no **menu Mais** na parte superior da lista de problemas, depois clique em **Copiar para**.
+1. Select o(s) problema(s) que deseja copiar e clique no **menu Mais** na parte superior da lista de problemas, em seguida, clique em **Copiar para**.
 
    ![Copiar problema na lista](assets/copy-issue-in-list-nwe-350x169.png)
 
@@ -180,7 +186,7 @@ Você pode copiar um problema ao visualizá-lo.
 
    ![Copiar caixa de problemas](assets/copy-issue-box-nwe-350x285.png)
 
-1. Na seção **Selecionar projeto de destino**, especifique o nome do projeto para o qual deseja copiar os problemas. O nome do projeto atual é exibido por padrão.
+1. Na seção **Projeto de destino do Select**, especifique o nome do projeto para o qual deseja copiar os problemas. O nome do projeto atual é exibido por padrão.
 
    >[!TIP]
    >
@@ -215,7 +221,8 @@ Você pode copiar um problema ao visualizá-lo.
      </tr> 
      <tr> 
       <td role="rowheader">Documentos</td> 
-      <td><span style="line-height: 1.5;">Remove tudo na guia de documentos, incluindo versões de documentos, documentos vinculados e pastas.</span> <br>Por padrão, provas e aprovações de documentos não podem ser copiadas para outro problema.</td> 
+      <td><span style="line-height: 1.5;">Remove tudo na guia de documentos, incluindo versões de documentos, documentos vinculados e pastas.</span> <br>Por padrão, provas e aprovações de documentos não podem ser copiadas para outro problema.
+      <p>Ao copiar um problema de um projeto herdado do Workfront Storage para um projeto do Adobe Cloud Storage, essa opção é desmarcada e indisponível.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Permissões</td> 
@@ -232,7 +239,7 @@ Você pode copiar um problema ao visualizá-lo.
     </tbody> 
    </table>
 
-1. (Opcional) Na seção **Selecionar tarefa**, selecione a tarefa para onde deseja mover o problema.
+1. (Opcional) Na seção **Tarefa do Select**, selecione a tarefa para onde deseja mover o problema.
 1. Clique em **Copiar problema** ou **Copiar problemas** se você selecionou vários problemas em uma lista.
 
    Os problemas copiados são adicionados ao projeto especificado.

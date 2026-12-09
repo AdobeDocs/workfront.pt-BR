@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 2229
-ht-degree: 5%
-
+source-wordcount: '2554'
+ht-degree: 4%
 ---
-
 # Copiar e mover tarefas modelo
 
 <!--Audited: 05/2026-->
@@ -110,33 +108,48 @@ Considere o seguinte ao copiar tarefas de modelo:
 
 * As seguintes informações não são transferidas para a tarefa copiada:
 
-   * Etapas
+  * Etapas
 
 * Você tem a chance de optar por copiar alguns itens associados à tarefa de modelo para a tarefa copiada durante o processo de cópia. No entanto, por padrão, os seguintes objetos não são transferidos para a tarefa copiada:
 
-   * Comentários do usuário
+  * Comentários do usuário
 
 * Formulários personalizados são copiados com a tarefa de modelo quando você copia uma tarefa de modelo. As informações nos campos personalizados são transferidas para a nova tarefa de modelo somente quando você seleciona copiar Dados personalizados.
 
 * Os itens a seguir são transferidos para a tarefa de modelo copiada por padrão:
 
-   * Subtarefas
+  * Subtarefas
 
 Considere o seguinte ao mover tarefas de modelo:
 
 * As seguintes informações são transferidas para a tarefa movida, por padrão:
 
-   * Formulários personalizados e informações de campos personalizados
-   * Subtarefas
-   * Comentários do usuário
+  * Formulários personalizados e informações de campos personalizados
+  * Subtarefas
+  * Comentários do usuário
 
 * As seguintes informações não são transferidas para a tarefa movida:
 
-   * Etapas.
+  * Etapas.
 
-* Não é possível copiar ou mover uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe. O inverso também é verdadeiro. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
+* Você pode copiar ou mover uma tarefa de modelo entre modelos que usam o mesmo modelo de armazenamento. Você também pode copiar ou mover uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe. Não é possível copiar ou mover uma tarefa de modelo de um modelo de armazenamento na nuvem do Adobe para um modelo de armazenamento Workfront herdado. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
 
-  Para obter informações, consulte [Visão geral do gerenciamento de documentos para projetos e objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obter mais informações, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem da Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Ao copiar uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe:
+
+  * As subtarefas estão incluídas na cópia.
+  * Documentos, pastas de arquivos, provas e aprovações de trabalho não são copiados.
+  * Os anexos de documento nos comentários não são copiados.
+
+* Ao mover uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe:
+
+  * As subtarefas são movidas com a tarefa de modelo.
+  * Documentos, pastas de arquivos, provas e fluxos de trabalho de aprovação permanecem no modelo original.
+  * As aprovações de trabalho e a resolução de links de objetos são removidas.
+  * Os anexos de documento nos comentários são removidos.
+
+* Ao copiar ou mover uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento em nuvem do Adobe, o Workfront renomeia automaticamente a tarefa de modelo e suas subtarefas se seus nomes não seguirem as regras de nomenclatura do armazenamento em nuvem do Adobe. Para obter mais informações, consulte [Regras de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) em [O que há de diferente no armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copiar modelos de tarefa
 
@@ -146,7 +159,7 @@ Você pode copiar uma única tarefa de modelo ou pode copiar várias tarefas de 
 1. Clique em **Tarefas de modelo** no painel esquerdo.
 1. Siga um destes procedimentos:
    * Clique no nome de uma tarefa de modelo para abri-la.
-   * Selecione uma ou várias tarefas de modelo na lista.
+   * Select uma ou várias tarefas de modelo na lista.
 1. (Condicional) Clique no ícone ![Mais **do menu** Mais](assets/more-icon.png) na parte superior da lista de tarefas de modelo ou à direita do nome da tarefa de modelo, se você tiver aberto a tarefa. Em seguida, clique em **Copiar para** ou **Copiar**, dependendo de onde você está acessando a opção Copiar.
 A caixa Copiar Modelo de Tarefa é aberta.
    ![Caixa de cópia de tarefa de modelo](assets/copy-template-task-box-unshimmed.png)
@@ -156,7 +169,7 @@ A caixa Copiar Modelo de Tarefa é aberta.
    >
    >Este campo fica esmaecido e não pode ser editado ao selecionar para copiar várias tarefas de modelo em uma lista. Você pode passar o mouse sobre o campo Nome do Modelo de Tarefa e uma lista de todas as tarefas de modelo selecionadas é exibida.
 
-1. Comece digitando o nome do **Modelo de Destino** para o qual você deseja copiar a tarefa de modelo no campo **Selecionar Modelo de Destino** e selecione-o quando ele for exibido na lista.
+1. Comece digitando o nome do **Modelo de Destino** para o qual você deseja copiar a tarefa de modelo no campo **Modelo de Destino do Select** e selecione-o quando ele for exibido na lista.
 
    >[!TIP]
    >
@@ -166,9 +179,9 @@ A caixa Copiar Modelo de Tarefa é aberta.
 
    >[!TIP]
    >
-   >Você deve escolher um modelo com um tipo de armazenamento de documento semelhante. Não é possível copiar tarefas de modelo para um modelo com um tipo de armazenamento diferente do modelo original. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
+   >Você pode copiar tarefas de modelo para um modelo com o mesmo modelo de armazenamento, ou de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe. Não é possível copiar tarefas de modelo de um modelo de armazenamento na nuvem do Adobe para um modelo de armazenamento herdado do Workfront. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
    >
-   >Para obter informações, consulte [Visão geral do gerenciamento de documentos para projetos e objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Para obter mais informações, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem da Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 
 1. (Condicional) Clique em **solicitar acesso** para solicitar acesso ao modelo de destino, caso não tenha acesso ao modelo selecionado.
@@ -178,7 +191,7 @@ A caixa Copiar Modelo de Tarefa é aberta.
 
    >[!TIP]
    >
-   >Desmarcar **Selecionar tudo** desmarca todas as opções.
+   >Desmarcar **Select all** desmarca todas as opções.
 
    Desmarque as opções a seguir para não transferi-las para a tarefa de modelo copiada. A tabela a seguir descreve o que acontece quando as opções são desmarcadas:
 
@@ -212,7 +225,8 @@ A caixa Copiar Modelo de Tarefa é aberta.
      </tr> 
      <tr> 
       <td role="rowheader">Processo de aprovação</td> 
-      <td>Todos os processos de aprovação são removidos da tarefa de modelo.</td> 
+      <td><p>Todos os processos de aprovação são removidos da tarefa de modelo.</p>
+      <p>Ao copiar uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe, essa opção é desmarcada e indisponível.</p></td> 
      </tr>
 
    <tr> 
@@ -232,7 +246,8 @@ A caixa Copiar Modelo de Tarefa é aberta.
       <td role="rowheader">Documentos</td> 
       <td> <p>Os documentos anexados à tarefa de modelo não são transferidos para a tarefa de modelo copiada. Isso inclui versões, provas e documentos vinculados.</p> <p><b>Nota</b></p>
 
-   <p>Isso não inclui aprovações de documentos. Aprovações de documentos nunca podem ser copiadas quando uma tarefa de modelo é copiada.</p> </td> 
+   <p>Isso não inclui aprovações de documentos. Aprovações de documentos nunca podem ser copiadas quando uma tarefa de modelo é copiada.</p>
+      <p>Ao copiar uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe, essa opção é desmarcada e indisponível.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Notificações de Lembrete</td> 
@@ -246,20 +261,20 @@ A caixa Copiar Modelo de Tarefa é aberta.
    </table>
 
 
-1. (Opcional) Clique em **Selecionar pai** no painel esquerdo e selecione a tarefa de modelo no modelo de destino que você deseja que se torne a principal da tarefa de modelo copiada.
+1. (Opcional) Clique em **Select Pai** no painel esquerdo e selecione a tarefa de modelo no modelo de destino que você deseja que se torne a principal da tarefa de modelo copiada.
 
    >[!TIP]
    >
    >Ao selecionar para copiar várias tarefas de modelo em uma lista, todas as tarefas de modelo selecionadas se tornam as tarefas filho do pai selecionado e são adicionadas após as tarefas filho existentes.
 
-   Selecione um pai seguindo um destes procedimentos:
+   O Select é um pai executando um dos procedimentos a seguir:
 
    * Na lista de tarefas de modelo, selecione um dos pais no plano de modelo.
    * Clique no ícone de pesquisa ![Ícone de pesquisa](assets/search-icon.png) e procure uma tarefa de modelo pai por nome.
 
    A tarefa de modelo deve aparecer na lista.
 
-1. Selecione o botão de opção do pai depois de encontrá-lo.
+1. Clique no botão de opção para o pai depois de encontrá-lo.
 
    Se você não selecionar uma tarefa de modelo pai, as tarefas de modelo serão copiadas como tarefas de modelo principais em vez de subtarefas e serão colocadas no final da lista de tarefas de modelo no modelo de destino.
 
@@ -276,7 +291,7 @@ Você pode mover uma tarefa de modelo para outra tarefa de modelo no mesmo model
 1. Clique em **Tarefas de modelo** no painel esquerdo.
 1. Siga um destes procedimentos:
    * Clique no nome de uma tarefa de modelo para abri-la.
-   * Selecione uma ou várias tarefas de modelo na lista.
+   * Select uma ou várias tarefas de modelo na lista.
 1. (Condicional) Clique no menu **Mais** ![Ícone Mais](assets/more-icon.png) na parte superior da lista de tarefas de modelo ou à direita do nome da tarefa de modelo, se você tiver aberto a tarefa, e clique em **Mover para** ou **Mover**, dependendo de onde você está acessando a opção Mover.
 A caixa Mover Modelo de Tarefa é aberta.
    ![Mover caixa de tarefa de modelo](assets/move-template-task-box-unshimmed.png)
@@ -287,15 +302,15 @@ A caixa Mover Modelo de Tarefa é aberta.
    >
    >Este campo fica esmaecido e não pode ser editado ao selecionar para mover várias tarefas de modelo em uma lista. Você pode passar o mouse sobre o campo Nome da tarefa de modelo e uma lista de todas as tarefas de modelo selecionadas é exibida.
 
-1. Comece digitando o nome do **Modelo de Destino** para onde você deseja mover a tarefa de modelo no campo **Selecionar Modelo de Destino** e selecione-o quando ele for exibido na lista.
+1. Comece digitando o nome do **Modelo de Destino** para onde você deseja mover a tarefa de modelo no campo **Modelo de Destino do Select** e selecione-o quando ele for exibido na lista.
 
    >[!TIP]
    >
    >* Você também pode começar a digitar o Número de referência ou inserir a ID do modelo. Isso pode ajudá-lo a distinguir entre modelos com nomes idênticos.
    >
-   >* Você deve escolher um modelo com um tipo de armazenamento de documento semelhante. Não é possível copiar tarefas de modelo para um modelo com um tipo de armazenamento diferente do modelo original. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
+   >* Você pode mover tarefas de modelo para um modelo com o mesmo modelo de armazenamento, ou de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe. Não é possível mover tarefas de modelo de um modelo de armazenamento na nuvem do Adobe para um modelo de armazenamento Workfront herdado. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
    >
-   >Para obter informações, consulte [Visão geral do gerenciamento de documentos para projetos e objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Para obter mais informações, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem da Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 1. (Condicional) Clique em **solicitar acesso** para solicitar acesso ao modelo, caso não tenha acesso ao modelo de destino.
 1. (Condicional) Continue movendo a tarefa de modelo para o modelo de destino selecionado sem solicitar acesso se tiver acesso para adicionar tarefas de modelo a uma das tarefas de modelo no modelo de destino.
@@ -305,7 +320,7 @@ A caixa Mover Modelo de Tarefa é aberta.
    >[!TIP]
    >
    >* A seção Opções estará disponível somente após selecionar um modelo de destino.
-   >* Desmarcar **Selecionar tudo** desmarca todas as opções.
+   >* Desmarcar **Select all** desmarca todas as opções.
 
    Desmarque entre as opções a seguir para não transferir as informações para a tarefa de modelo movida. A tabela a seguir descreve o que acontece quando as opções são desmarcadas:
 
@@ -341,7 +356,8 @@ A caixa Mover Modelo de Tarefa é aberta.
      </tr> 
      <tr> 
       <td role="rowheader">Processo de aprovação</td> 
-      <td>Todos os processos de aprovação são removidos da tarefa de modelo.</td> 
+      <td><p>Todos os processos de aprovação são removidos da tarefa de modelo.</p>
+      <p>Quando você move uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe, essa opção é desmarcada e indisponível.</p></td> 
      </tr>
 
    <tr> 
@@ -368,6 +384,8 @@ A caixa Mover Modelo de Tarefa é aberta.
 
    Se a tarefa de modelo for excluída depois de movida, os documentos restaurados serão colocados na área Documentos da página do usuário do administrador que os restaura. </li> </ul>
 
+   <p>Quando você move uma tarefa de modelo de um modelo de armazenamento herdado do Workfront para um modelo de armazenamento na nuvem do Adobe, essa opção é desmarcada e indisponível. Os documentos permanecem no modelo original.</p>
+
    </td> 
      </tr> 
      <tr> 
@@ -381,20 +399,20 @@ A caixa Mover Modelo de Tarefa é aberta.
     </tbody> 
    </table>
 
-1. (Opcional) Clique em **Selecionar pai** no painel esquerdo e selecione a tarefa de modelo no modelo de destino que você deseja que se torne a principal da tarefa de modelo movida.
+1. (Opcional) Clique em **Select Pai** no painel esquerdo e selecione a tarefa de modelo no modelo de destino que você deseja que se torne a principal da tarefa de modelo movida.
 
    >[!TIP]
    >
    >Ao selecionar para mover várias tarefas de modelo em uma lista, todas as tarefas de modelo selecionadas se tornam as tarefas filhas da tarefa pai selecionada e são adicionadas após as tarefas filhas existentes.
 
-   Selecione um pai seguindo um destes procedimentos:
+   O Select é um pai executando um dos procedimentos a seguir:
 
    * Na lista de tarefas de modelo, selecione um dos pais no plano de modelo.
    * Clique no ícone de pesquisa ![Ícone de pesquisa](assets/search-icon.png) e procure uma tarefa de modelo pai por nome.
 
    A tarefa de modelo deve aparecer na lista.
 
-1. Selecione o botão de opção do pai depois de encontrá-lo.
+1. Clique no botão de opção para o pai depois de encontrá-lo.
 
    Se você não selecionar uma tarefa de modelo pai, as tarefas de modelo serão movidas como tarefas de modelo principais em vez de subtarefas e serão colocadas no final da lista de tarefas de modelo no modelo de destino.
 

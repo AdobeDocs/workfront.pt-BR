@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
-ht-degree: 3%
+source-wordcount: '1937'
+ht-degree: 2%
 ---
 # Copiar e duplicar tarefas
 
@@ -127,9 +127,19 @@ Considere o seguinte ao copiar uma tarefa:
 
 * É possível copiar uma tarefa de cada vez ou várias tarefas de cada vez ao editar tarefas em uma lista.
 
-* Quando sua organização usa o armazenamento em nuvem herdado do Workfront e do Adobe, não é possível copiar tarefas entre projetos que usam tipos de armazenamento diferentes.
+* Quando sua organização usa o armazenamento herdado do Workfront e o armazenamento em nuvem do Adobe, você pode copiar tarefas entre projetos que usam o mesmo modelo de armazenamento. Você também pode copiar tarefas de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe. Não é possível copiar tarefas de um projeto de armazenamento na nuvem do Adobe para um projeto de armazenamento Workfront herdado.
 
-  Para obter informações, consulte [Visão geral do gerenciamento de documentos para projetos e objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obter mais informações, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem da Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Ao copiar uma tarefa de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe:
+
+  * As subtarefas estão incluídas na cópia.
+  * Documentos, pastas de arquivos, provas e aprovações de trabalho não são copiados.
+  * Comentários e anexos de documentos em comentários não são copiados.
+
+  O Workfront renomeia automaticamente a tarefa copiada e suas subtarefas se os nomes não seguirem as regras de nomenclatura do Adobe Cloud Storage.
+
+  Para obter mais informações, consulte [Regras de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) em [O que há de diferente no armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copiar tarefas em uma lista {#copy-tasks-in-a-list}
 
@@ -223,7 +233,8 @@ Além de copiar tarefas em uma lista de tarefas, você também pode copiar uma t
      </tr> 
      <tr> 
       <td role="rowheader">Processo de aprovação</td> 
-      <td>Todos os processos de aprovação são removidos da tarefa.</td> 
+      <td><p>Todos os processos de aprovação são removidos da tarefa.</p>
+      <p>Quando você copia uma tarefa de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe, essa opção é desmarcada e indisponível.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Progresso</td> 
@@ -239,7 +250,8 @@ Além de copiar tarefas em uma lista de tarefas, você também pode copiar uma t
      </tr> 
      <tr> 
       <td role="rowheader">Documentos</td> 
-      <td> <p>Os documentos anexados à tarefa não são transferidos para a tarefa copiada. Isso inclui versões, provas e documentos vinculados.</p> <p>Isso não inclui aprovações de documentos. Aprovações de documentos nunca podem ser copiadas quando uma tarefa é copiada.</p> </td> 
+      <td> <p>Os documentos anexados à tarefa não são transferidos para a tarefa copiada. Isso inclui versões, provas e documentos vinculados.</p> <p>Isso não inclui aprovações de documentos. Aprovações de documentos nunca podem ser copiadas quando uma tarefa é copiada.</p>
+      <p>Quando você copia uma tarefa de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe, essa opção é desmarcada e indisponível.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Notificações de Lembrete</td> 
