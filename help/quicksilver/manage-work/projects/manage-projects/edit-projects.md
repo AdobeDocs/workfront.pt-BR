@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4b5e1563a302c9b7f75e5df085d5c6c4c947db8e
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '8244'
+source-wordcount: '8298'
 ht-degree: 2%
 ---
 # Editar projetos
@@ -188,9 +188,9 @@ Para obter informações sobre como criar um projeto a partir de um modelo, cons
       * [Gerenciar informações na área de finanças do projeto](../../../manage-work/projects/project-finances/manage-project-finance-area.md)
 
    1. (Opcional) Para anexar um formulário personalizado, comece digitando o nome de um formulário no campo **Adicionar formulário personalizado**, selecione-o quando ele for exibido na lista e clique em **Salvar alterações**.
-   1. (Opcional) Clique no ícone **Exportar** ![Ícone Exportar](assets/export.png) para exportar as informações de Visão geral e formulários personalizados para um arquivo do PDF e clique em **Exportar**. Selecione entre as seguintes opções:
+   1. (Opcional) Clique no ícone **Exportar** ![Ícone Exportar](assets/export.png) para exportar as informações de Visão geral e formulários personalizados para um arquivo do PDF e clique em **Exportar**. Select do seguinte:
 
-      * Selecionar tudo (é exibido somente quando há pelo menos um formulário personalizado anexado)
+      * Select all (exibido somente quando há pelo menos um formulário personalizado anexado)
       * Visão geral
       * O nome de um ou vários formulários personalizados
 
@@ -268,7 +268,7 @@ Para obter informações sobre como criar um projeto a partir de um modelo, cons
       </tr> 
       <tr> 
          <td role="rowheader"><strong>Status</strong> </td> 
-         <td> <p>Selecione o status do projeto. Não é possível marcar um projeto como Concluído antes que todas as tarefas e problemas sejam concluídos. Para obter informações sobre status de projeto, consulte <a href="../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/project-statuses.md" class="MCXref xref">Acessar a lista de status de projeto do sistema</a></p> </td> 
+         <td> <p>Select o status do projeto. Não é possível marcar um projeto como Concluído antes que todas as tarefas e problemas sejam concluídos. Para obter informações sobre status de projeto, consulte <a href="../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/project-statuses.md" class="MCXref xref">Acessar a lista de status de projeto do sistema</a></p> </td> 
       </tr> 
       <tr> 
          <td role="rowheader"><strong>Prioridade</strong> </td> 
@@ -280,7 +280,7 @@ Para obter informações sobre como criar um projeto a partir de um modelo, cons
       </tr> 
       <tr> 
          <td role="rowheader"><strong>Tipo de Condição</strong> </td> 
-         <td> <p>Selecione entre os seguintes Tipos de Condição: 
+         <td> <p>Select entre os seguintes tipos de condição: 
          <ul> 
          <li><strong>Manual:</strong> o proprietário do projeto define a condição no projeto manualmente.</li> 
          <li><strong>Status do Progresso:</strong> O Workfront define automaticamente a condição com base no Status do Progresso das tarefas no Caminho Crítico. Para obter mais informações sobre como entender o Status de Progresso, consulte <a href="../../../manage-work/tasks/task-information/task-progress-status.md" class="MCXref xref">Visão geral do Status de Progresso da Tarefa</a>.</li> 
@@ -288,7 +288,7 @@ Para obter informações sobre como criar um projeto a partir de um modelo, cons
       </tr> 
       <tr> 
          <td role="rowheader"><strong>Condição</strong> </td> 
-         <td> <p> <p>(Exibido somente depois que você selecionar <strong>Manual</strong> para o <strong>Tipo de Condição</strong>): selecione uma Condição para indicar como o projeto está indo. </p> <p>Para obter informações sobre como as Condições do projeto podem ser definidas automática ou manualmente, consulte <a href="../../../manage-work/projects/manage-projects/project-condition-and-condition-type.md" class="MCXref xref">Visão Geral da Condição do Projeto e do Tipo de Condição</a></p> </p> </td> 
+         <td> <p> <p>(É exibido somente depois que você seleciona <strong>Manual</strong> para o <strong>Tipo de Condição</strong>): Select uma Condição para indicar como o projeto está indo. </p> <p>Para obter informações sobre como as Condições do projeto podem ser definidas automática ou manualmente, consulte <a href="../../../manage-work/projects/manage-projects/project-condition-and-condition-type.md" class="MCXref xref">Visão Geral da Condição do Projeto e do Tipo de Condição</a></p> </p> </td> 
       </tr> 
       <tr> 
          <td role="rowheader"><strong>Modo de cronograma</strong> </td> 
@@ -312,7 +312,7 @@ Para obter informações sobre como criar um projeto a partir de um modelo, cons
       <p><b>NOTAS</b></p>
       <ul>
       <li>Você deve ter permissões de gerenciamento no portfólio para poder adicioná-lo ou removê-lo do projeto.</li>
-      <li>Quando sua organização usa o armazenamento em nuvem herdado do Workfront e do Adobe, não é possível copiar tarefas entre projetos que usam tipos de armazenamento diferentes. </li>
+      <li>Quando sua organização usa o armazenamento herdado do Workfront e o armazenamento em nuvem do Adobe, você pode mover ou copiar tarefas entre projetos que usam o mesmo modelo de armazenamento. Você também pode mover ou copiar tarefas de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe. Não é possível mover ou copiar tarefas de um projeto do Adobe Cloud Storage para um projeto do Workfront Storage herdado. Para obter mais informações, consulte <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability">Portabilidade de objetos</a> em <a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md">O que há de diferente no armazenamento na nuvem da Adobe</a>.</li>
       <li>Não é possível mover um projeto de armazenamento herdado para um portfólio ou programa de armazenamento em nuvem da Adobe, nem um projeto de armazenamento em nuvem da Adobe para um portfólio ou programa herdado.</li>
       </ul> <p>Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.</p>
       Para obter mais informações, consulte <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Visão geral do gerenciamento de documentos para projetos e objetos relacionados</a>. 
@@ -454,7 +454,7 @@ Para editar campos na área Finanças:
     <tbody> 
      <tr>
       <td><strong>Usar taxas de câmbio efetivas na data do sistema</strong></td>
-      <td><p>Selecione esta opção para sempre usar as taxas de câmbio efetivas no nível do sistema e impedir substituições de taxa de câmbio no projeto.</p><p>Para obter mais informações sobre taxas de câmbio, consulte <a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">Configurar taxas de câmbio</a>. </p></td> 
+      <td><p>Select esta opção para sempre usar as taxas de câmbio de efetivação de data no nível do sistema e evitar sobreposições de taxa de câmbio no projeto.</p><p>Para obter mais informações sobre taxas de câmbio, consulte <a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">Configurar taxas de câmbio</a>. </p></td> 
      </tr>
      <tr><td><strong>Data da taxa de câmbio</strong></td>
      <td><p>Quando você seleciona a opção para usar as taxas de câmbio de efetivação de data do sistema, também deve selecionar uma data. Essa data é usada para definir as taxas de câmbio para custo e receita planejados.</p><p>Por exemplo, se a Data da Taxa de Câmbio for 12 de fevereiro, o Workfront usará a taxa de câmbio no nível do sistema em 12 de fevereiro para conversões de moeda de custo e receita planejadas, mesmo quando o trabalho planejado ocorrer em outras datas.</p><p>Para custo e receita reais, é usada a taxa de câmbio para a data em que as horas são registradas em log.</p></td>
@@ -473,7 +473,7 @@ Para editar campos na área Finanças:
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Método de Índice de Desempenho</strong> </td> 
-      <td> <p>Selecione <b>Baseado em Hora</b> ou <b>Baseado em Custo</b> para indicar se as métricas de Valor Agregado do projeto (como Índice de Desempenho de Custo ou Custo Efetivo Estimado) são calculadas usando horas ou custos. </p> <p>Para obter mais informações sobre o Método de Índice de Desempenho, consulte <a href="../../../manage-work/projects/project-finances/set-pim.md" class="MCXref xref">Definir o PIM (Método de Índice de Desempenho)</a>. </p> <p>O administrador do Workfront <span> ou um administrador de grupo </span> seleciona a configuração padrão Método de Índice de Desempenho para o seu sistema ou grupo. Para obter informações sobre como definir padrões de projeto, consulte <a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">Configurar preferências de projeto do sistema</a>.</p> </td> 
+      <td> <p>Select <b>Baseado em Hora</b> ou <b>Baseado em Custo</b> para indicar se as métricas de Valor Agregado do projeto (como Índice de Desempenho de Custo ou Custo Efetivo Estimado) são calculadas usando horas ou custos. </p> <p>Para obter mais informações sobre o Método de Índice de Desempenho, consulte <a href="../../../manage-work/projects/project-finances/set-pim.md" class="MCXref xref">Definir o PIM (Método de Índice de Desempenho)</a>. </p> <p>O administrador do Workfront <span> ou um administrador de grupo </span> seleciona a configuração padrão Método de Índice de Desempenho para o seu sistema ou grupo. Para obter informações sobre como definir padrões de projeto, consulte <a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">Configurar preferências de projeto do sistema</a>.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Estimativa na Conclusão</strong> </td> 
@@ -523,7 +523,7 @@ Para editar campos na área Finanças:
       <tbody> 
       <tr> 
       <td role="rowheader"><strong>Caminho de Etapas</strong> </td> 
-       <td> <p>Selecione um Caminho de Etapas para o projeto. Somente os caminhos de etapas ativos são exibidos na lista.</p> <p>Para obter mais informações sobre Caminhos de Etapas, consulte <a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md" class="MCXref xref">Criar um caminho de etapas</a>.</p> </td> 
+       <td> <p>Select um Caminho de Etapas para o projeto. Somente os caminhos de etapas ativos são exibidos na lista.</p> <p>Para obter mais informações sobre Caminhos de Etapas, consulte <a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md" class="MCXref xref">Criar um caminho de etapas</a>.</p> </td> 
       </tr> 
       <tr> 
       <td role="rowheader"><strong>Modo de conclusão</strong> </td> 
@@ -552,11 +552,11 @@ Para editar campos na área Finanças:
        </tr> 
        <tr> 
        <td role="rowheader"><strong>Agendar</strong> </td> 
-       <td> <p>Selecione um cronograma para o seu projeto. Deve ser o mesmo agendamento atribuído à maioria das pessoas que estão trabalhando no projeto. Você deve criar um cronograma antes de atribuí-lo a um projeto ou usuário. Se você não tiver criado agendamentos personalizados em seu sistema, o Agendamento padrão será selecionado.</p> <p>Para obter mais informações sobre como criar agendas, consulte <a href="../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md" class="MCXref xref">Criar uma agenda</a>. </p> </td> 
+       <td> <p>Select um agendamento para o seu projeto. Deve ser o mesmo agendamento atribuído à maioria das pessoas que estão trabalhando no projeto. Você deve criar um cronograma antes de atribuí-lo a um projeto ou usuário. Se você não tiver criado agendamentos personalizados em seu sistema, o Agendamento padrão será selecionado.</p> <p>Para obter mais informações sobre como criar agendas, consulte <a href="../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md" class="MCXref xref">Criar uma agenda</a>. </p> </td> 
        </tr> 
        <tr> 
        <td role="rowheader"><strong>Tempo de folga do usuário</strong> </td> 
-       <td> <p>Determina se o tempo de folga do Destinatário principal de uma tarefa ajusta as datas planejadas da tarefa no projeto. </p><p>O administrador do Workfront<span> ou um administrador de grupo</span> seleciona o padrão para esta configuração para seu sistema <span>ou seu grupo</span>. Para obter informações sobre como definir padrões de projeto, consulte <a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">Configurar preferências de projeto do sistema</a>. </p><p>Selecione entre as seguintes opções:<br>- <strong>Considere o tempo de folga do usuário nas durações da tarefa</strong>: ao selecionar esta opção, as datas planejadas das tarefas se ajustam de acordo com o tempo de folga do Atribuidor principal da tarefa, se o tempo de folga ocorrer durante a duração da tarefa. </p><p>Por exemplo, se uma tarefa com uma restrição O Mais Breve Possível estiver programada para iniciar em 1º de junho e terminar em 3 de junho, e o Destinatário principal tiver 2 de junho marcado para Folga, quando essa seleção estiver ativada, as datas planejadas da tarefa serão de 1º de junho a 4 de junho. Dependendo da Restrição da Tarefa, existem os seguintes cenários: </p> 
+       <td> <p>Determina se o tempo de folga do Destinatário principal de uma tarefa ajusta as datas planejadas da tarefa no projeto. </p><p>O administrador do Workfront<span> ou um administrador de grupo</span> seleciona o padrão para esta configuração para seu sistema <span>ou seu grupo</span>. Para obter informações sobre como definir padrões de projeto, consulte <a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">Configurar preferências de projeto do sistema</a>. </p><p>Select das seguintes opções:<br>- <strong>Considere o tempo de folga do usuário nas durações da tarefa</strong>: ao selecionar essa opção, as datas planejadas das tarefas se ajustam de acordo com o tempo de folga do Atribuidor principal da tarefa, se o tempo de folga ocorrer durante a duração da tarefa. </p><p>Por exemplo, se uma tarefa com uma restrição O Mais Breve Possível estiver programada para iniciar em 1º de junho e terminar em 3 de junho, e o Destinatário principal tiver 2 de junho marcado para Folga, quando essa seleção estiver ativada, as datas planejadas da tarefa serão de 1º de junho a 4 de junho. Dependendo da Restrição da Tarefa, existem os seguintes cenários: </p> 
        <ul> 
        <li>Para restrições de tarefa relacionadas ao planejamento a partir de uma data inicial (Assim que Possível, Primeiro Horário Disponível, Não Iniciar Antes De, Não Iniciar Depois De, Deve Iniciar Em), a Data Inicial Planejada não é alterada, mas a Data de Conclusão Planejada é alterada.</li> 
        <li>Para restrições de tarefa relacionadas ao planejamento a partir de uma data de conclusão (O Mais Tarde Possível, Último Tempo Disponível, Não Terminar Antes De, Não Terminar Depois De, Deve Terminar Em), a Data de Conclusão Planejada não é alterada, mas a Data Inicial Planejada é alterada.</li> 
@@ -582,18 +582,18 @@ Para editar campos na área Finanças:
       </tr> 
       <tr> 
        <td role="rowheader"> <strong>Permitir que taxas de cobrança no nível da empresa substituam taxas de cobrança no nível do projeto</strong></td> 
-       <td>Selecione esta opção para permitir que taxas de cobrança no nível da empresa substituam taxas de função de trabalho históricas, a menos que essas taxas estejam marcadas como faturadas. Ativar essa opção substitui taxas de funções de trabalho históricas, a menos que estejam marcadas como faturadas. <br>Para obter mais informações, consulte <a href="../../../manage-work/projects/project-finances/override-project-level-with-company-level-billing-rates.md" class="MCXref xref">Substituir Taxas de Cobrança no Nível do Projeto por Taxas de Cobrança no Nível da Empresa</a>.</td> 
+       <td>Select permite que as taxas de cobrança no nível da empresa substituam as taxas de função de trabalho históricas, a menos que essas taxas estejam marcadas como faturadas. Ativar essa opção substitui taxas de funções de trabalho históricas, a menos que estejam marcadas como faturadas. <br>Para obter mais informações, consulte <a href="../../../manage-work/projects/project-finances/override-project-level-with-company-level-billing-rates.md" class="MCXref xref">Substituir Taxas de Cobrança no Nível do Projeto por Taxas de Cobrança no Nível da Empresa</a>.</td> 
       </tr> 
       <tr> 
        <td role="rowheader"><strong>Exigir que o tempo seja aprovado para este projeto</strong></td> 
-       <td> <p> Selecione esta opção para exigir que o Proprietário do projeto aprove as horas registradas no projeto. Se você estiver usando Registros de cobrança e selecionar essa opção, somente as horas aprovadas no projeto aparecerão como horas faturáveis disponíveis para os Registros de cobrança. A aprovação de horas no projeto é independente da aprovação de folhas de horas. </p> <p>Para obter mais informações sobre a exigência de tempo para aprovação em um projeto, consulte <a href="../../../manage-work/projects/manage-projects/require-time-approval-for-projects.md" class="MCXref xref">Exigir tempo para aprovação em um projeto</a>.</p> </td> 
+       <td> <p> Select usa esta opção para exigir que o Proprietário do projeto aprove as horas registradas no projeto. Se você estiver usando Registros de cobrança e selecionar essa opção, somente as horas aprovadas no projeto aparecerão como horas faturáveis disponíveis para os Registros de cobrança. A aprovação de horas no projeto é independente da aprovação de folhas de horas. </p> <p>Para obter mais informações sobre a exigência de tempo para aprovação em um projeto, consulte <a href="../../../manage-work/projects/manage-projects/require-time-approval-for-projects.md" class="MCXref xref">Exigir tempo para aprovação em um projeto</a>.</p> </td> 
       </tr> 
       <tr> 
        <td role="rowheader"><strong>Filtrar Tipos de Horas</strong> e</span> <strong>Tipos de Horas</strong></td> 
        <td> <p> <p>Selecione entre as seguintes opções:</p> 
        <ul> 
-       <li> <p>Selecione <strong>Não</strong> para disponibilizar todos os tipos de horas específicos do projeto. (Esta é a seleção padrão)</p> <p>Ou</p> </li> 
-       <li>Selecione <strong>Sim</strong> para disponibilizar no projeto apenas um subconjunto dos tipos de horas específicos do projeto e, em seguida, selecione os tipos de horas que deseja disponibilizar no campo <b>Tipos de Horas</b>.</li> 
+       <li> <p>Select <strong>Não</strong> para disponibilizar todos os tipos de horas específicos do projeto no projeto. (Esta é a seleção padrão)</p> <p>Ou</p> </li> 
+       <li>Select <strong>Sim</strong> para disponibilizar no projeto apenas um subconjunto dos tipos de horas específicos do projeto, em seguida, selecione os tipos de horas que deseja disponibilizar no campo <b>Tipos de Horas</b>.</li> 
        <p><b>DICA</b></p>
        <p>O campo <b>Tipos de Hora</b> não é editável ao selecionar <b>Não</b>.</p> 
        <p>Se você selecionar essa opção, somente os tipos de horas selecionados serão disponibilizados para seleção ao registrar horas no projeto (ou em tarefas e problemas no projeto). Você deve selecionar pelo menos um tipo de hora; se você selecionar essa opção e não selecionar nenhum tipo de hora, todos os tipos de hora serão disponibilizados no projeto.</p> </ul>
@@ -602,11 +602,11 @@ Para editar campos na área Finanças:
       </tr> 
       <tr data-mc-conditions=""> 
        <td role="rowheader"><strong>Notificação de Lembrete</strong> </td> 
-       <td> <p> <p>Selecione a Notificação de lembrete que deve ser associada ao projeto. Você deve configurar Notificações de lembrete para que os projetos sejam exibidos durante a edição de um projeto. Para obter mais informações sobre como configurar Notificações de Lembrete, consulte <a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md"><a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md" class="MCXref xref">Configurar notificações de lembrete</a> .</a></p> </p> </td> 
+       <td> <p> <p>Select a Notificação de lembrete que deve ser associada ao projeto. Você deve configurar Notificações de lembrete para que os projetos sejam exibidos durante a edição de um projeto. Para obter mais informações sobre como configurar Notificações de Lembrete, consulte <a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md"><a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md" class="MCXref xref">Configurar notificações de lembrete</a> .</a></p> </p> </td> 
       </tr> 
       <tr data-mc-conditions=""> 
        <td role="rowheader"><strong>Processo de aprovação</strong></td> 
-       <td> <p>Selecione o processo de aprovação que deseja associar ao projeto. O administrador do Workfront deve definir Processos de aprovação no nível do sistema antes que você possa associá-los a projetos. <span>Um usuário com acesso administrativo aos processos de Aprovação também pode criar processos de aprovação específicos do grupo.</span> Para obter mais informações sobre como criar processos de aprovação, consulte <a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md" class="MCXref xref">Criar um processo de aprovação para itens de trabalho</a>.</p> <p>Considere o seguinte ao adicionar processos de aprovação: </p> 
+       <td> <p>Select o processo de aprovação que deseja associar ao projeto. O administrador do Workfront deve definir Processos de aprovação no nível do sistema antes que você possa associá-los a projetos. <span>Um usuário com acesso administrativo aos processos de Aprovação também pode criar processos de aprovação específicos do grupo.</span> Para obter mais informações sobre como criar processos de aprovação, consulte <a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md" class="MCXref xref">Criar um processo de aprovação para itens de trabalho</a>.</p> <p>Considere o seguinte ao adicionar processos de aprovação: </p> 
        <ul> 
        <li>Somente os processos de aprovação ativos são exibidos na lista. </li> 
        <li> <p>Os processos de aprovação específicos do grupo e de todo o sistema são exibidos na lista. Um processo de aprovação associado a um grupo diferente daquele do projeto não é exibido na lista.</p> <p>Se o grupo associado ao projeto mudar, o processo de aprovação específico do grupo se tornará um processo de aprovação de uso único. Para obter mais informações sobre como as alterações no grupo do projeto ou no processo de aprovação afetam as configurações de aprovação, consulte <a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/how-changes-affect-group-approvals.md" class="MCXref xref">Como as alterações no grupo e no processo de aprovação afetam os processos de aprovação atribuídos</a>. </p> </li> <!--(NOTE: this bullet stays here although the sections it might appear in are QS only, so we can use the snippet for both Qs and classic)-->
@@ -649,7 +649,7 @@ Para obter informações sobre como essas configurações afetam a criação de 
    * Quando você seleciona vários projetos de grupos diferentes, somente os processos de aprovação de tarefa no nível do sistema são exibidos nesse campo.
 
 1. Na caixa **Forms Personalizado Padrão de Tarefa**, selecione o(s) formulário(s) personalizado(s) que deseja associar a todas as novas tarefas ao adicioná-las ao projeto. Você deve criar os formulários personalizados antes que eles estejam disponíveis para seleção neste campo. Somente formulários personalizados ativos são exibidos na lista. Para obter mais informações sobre a criação de formulários personalizados, consulte [Criar um formulário personalizado](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md). Você pode associar até dez formulários personalizados a uma tarefa.
-1. (Opcional) Selecione **Usar Esforço de trabalho para calcular automaticamente as Horas Planejadas da tarefa** se desejar habilitar o gerenciamento do esforço da tarefa usando o Esforço de trabalho em vez das Horas Planejadas.
+1. (Opcional) Select **Use o esforço do trabalho para calcular automaticamente as Horas Planejadas da tarefa** se você deseja habilitar o gerenciamento do esforço da tarefa usando o esforço do trabalho em vez das Horas Planejadas.
 
    ![Esforço de trabalho na caixa editar projeto](assets/nwe-work-effort-on-projects-350x182.png)
 
@@ -727,31 +727,31 @@ Você pode definir quais permissões os usuários recebem para o projeto, bem co
     <tbody> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>Quando alguém é designado a uma tarefa</strong></td> 
-      <td><p>Selecione o acesso de <strong>Exibir</strong>, <strong>Contribute</strong> ou <strong>Gerenciar</strong> a uma tarefa. O usuário atribuído a uma tarefa recebe automaticamente esse acesso à tarefa.</p></td> 
+      <td><p>Select do acesso de <strong>Visualização</strong>, <strong>Contribute,</strong> ou <strong>Gerenciar</strong> a uma tarefa. O usuário atribuído a uma tarefa recebe automaticamente esse acesso à tarefa.</p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>Conceder acesso ao projeto também</strong></td> 
-      <td><p>Selecione o acesso do <strong>View</strong>, <strong>Contribute</strong> ou <strong>Manage</strong> ao projeto. O usuário atribuído a uma tarefa também recebe automaticamente esse acesso ao projeto.<br></p></td> 
+      <td><p>Acesso ao Select a partir do <strong>Exibir</strong>, <strong>Contribute</strong> ou <strong>Gerenciar</strong>. O usuário atribuído a uma tarefa também recebe automaticamente esse acesso ao projeto.<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>Quando alguém é designado a um problema</strong></td> 
-      <td><p>Selecione o acesso de <strong>Visualização</strong>, <strong>Contribute,</strong> ou <strong>Gerenciar</strong> a um problema. O usuário atribuído a um problema recebe automaticamente esse acesso ao problema. Para obter mais informações, consulte <a href="../../../workfront-basics/grant-and-request-access-to-objects/share-an-issue.md" class="MCXref xref">Compartilhar um problema </a>.<br></p></td> 
+      <td><p>Select do acesso de <strong>Visualização</strong>, <strong>Contribute,</strong> ou <strong>Gerenciar</strong> a um problema. O usuário atribuído a um problema recebe automaticamente esse acesso ao problema. Para obter mais informações, consulte <a href="../../../workfront-basics/grant-and-request-access-to-objects/share-an-issue.md" class="MCXref xref">Compartilhar um problema </a>.<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>Conceder acesso ao projeto também</strong></td> 
-      <td><p>Selecione o acesso do <strong>View</strong>, <strong>Contribute</strong> ou <strong>Manage</strong> ao projeto. O usuário atribuído a um problema também recebe automaticamente esse acesso ao projeto.<br></p></td> 
+      <td><p>Acesso ao Select a partir do <strong>Exibir</strong>, <strong>Contribute</strong> ou <strong>Gerenciar</strong>. O usuário atribuído a um problema também recebe automaticamente esse acesso ao projeto.<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>Quando alguém enviar uma solicitação: conceda acesso a ela</strong></td> 
-      <td><p>Selecione o acesso de <strong>Visualização</strong>, <strong>Contribute</strong> ou <strong>Gerenciar</strong> à solicitação. Quando o projeto também está em uma fila de solicitações e um usuário envia uma solicitação para o projeto, ele recebe esse acesso à solicitação que enviou. Para obter informações sobre como configurar um projeto como uma fila de solicitações, consulte <a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Criar uma fila de solicitações</a>.<br></p></td> 
+      <td><p>Acesso do Select a partir do <strong>Exibir</strong>, <strong>Contribute</strong> ou <strong>Gerenciar</strong> para a solicitação. Quando o projeto também está em uma fila de solicitações e um usuário envia uma solicitação para o projeto, ele recebe esse acesso à solicitação que enviou. Para obter informações sobre como configurar um projeto como uma fila de solicitações, consulte <a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Criar uma fila de solicitações</a>.<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>As pessoas da mesma empresa herdarão as mesmas permissões para todas as solicitações.</strong></td> 
-      <td><p>Selecione este campo se desejar que as pessoas da mesma empresa tenham o mesmo acesso a todas as solicitações do projeto, sejam elas enviadas ou não.<br></p></td> 
+      <td><p>Select esse campo se você quiser que as pessoas da mesma empresa tenham o mesmo acesso a todas as solicitações no projeto, sejam elas enviadas ou não.<br></p></td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Quando é concedido acesso a alguém a este projeto: indique o acesso padrão para ...</strong></td> 
-      <td><p>Selecione as opções de acesso que você deseja que os usuários tenham no projeto, se o projeto for compartilhado com eles. Selecione as opções específicas para seu acesso se forem designadas como <strong>Visualizadores</strong>, <strong>Colaboradores</strong> ou <strong>Gerentes</strong> ao compartilhar o projeto com eles. </p><p>O acesso <strong>Excluir</strong> no nível de permissão <strong>Gerenciar</strong> determina se os usuários podem excluir o próprio projeto. Os usuários com acesso de <strong>Gerenciar</strong> ao projeto podem excluir tarefas e problemas dentro do projeto, independentemente dessa opção estar selecionada, se tiverem permissões de <strong>Gerenciar</strong> para as tarefas e problemas. </p></td> 
+      <td><p>Select as opções de acesso que você deseja que os usuários tenham no projeto, se o projeto for compartilhado com eles. Select as opções específicas para seu acesso se forem designadas como <strong>Visualizadores</strong>, <strong>Colaboradores</strong> ou <strong>Gerentes</strong> ao compartilhar o projeto com eles. </p><p>O acesso <strong>Excluir</strong> no nível de permissão <strong>Gerenciar</strong> determina se os usuários podem excluir o próprio projeto. Os usuários com acesso de <strong>Gerenciar</strong> ao projeto podem excluir tarefas e problemas dentro do projeto, independentemente dessa opção estar selecionada, se tiverem permissões de <strong>Gerenciar</strong> para as tarefas e problemas. </p></td> 
      </tr> 
     </tbody> 
    </table>
@@ -842,7 +842,7 @@ Para editar projetos em massa:
 
 {{step1-to-projects}}
 
-1. Selecione vários projetos na lista.
+1. Select vários projetos na lista.
 1. Clique no ícone **Editar** ![Editar ícone](assets/edit-icon.png) na parte superior da lista.
 A caixa de diálogo **Editar Projetos** é aberta.
 

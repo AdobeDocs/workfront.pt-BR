@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 4%
+source-wordcount: '1589'
+ht-degree: 3%
 ---
 # Mover tarefas
 
@@ -143,9 +143,20 @@ Considere o seguinte ao mover uma tarefa:
 
   * Etapas
 
-* Quando sua organização usa o armazenamento em nuvem herdado do Workfront e do Adobe, não é possível mover tarefas entre projetos que usam tipos de armazenamento diferentes.
+* Quando sua organização usa o armazenamento herdado do Workfront e o armazenamento em nuvem do Adobe, você pode mover tarefas entre projetos que usam o mesmo modelo de armazenamento. Você também pode mover tarefas de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe. Não é possível mover tarefas de um projeto de armazenamento na nuvem do Adobe para um projeto de armazenamento Workfront herdado.
 
-  Para obter informações, consulte [Visão geral do gerenciamento de documentos para projetos e objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obter mais informações, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem da Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Ao mover uma tarefa de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe:
+
+  * Subtarefas e problemas são movidos com a tarefa.
+  * Documentos, pastas de arquivos, provas e fluxos de trabalho de aprovação permanecem no projeto original.
+  * As aprovações de trabalho e a resolução de links de objetos são removidas.
+  * Os anexos de documento nos comentários são removidos.
+
+  O Workfront renomeia automaticamente a tarefa e suas subtarefas se seus nomes não seguirem as regras de nomenclatura do Adobe Cloud Storage.
+
+  Para obter mais informações, consulte [Regras de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) em [O que há de diferente no armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Mover tarefas em uma lista
 
@@ -246,7 +257,8 @@ Além de mover tarefas de uma lista de tarefas, você pode mover uma tarefa no n
      </tr> 
      <tr> 
       <td role="rowheader">Processo de aprovação</td> 
-      <td>Todos os processos de aprovação são removidos da tarefa.</td> 
+      <td><p>Todos os processos de aprovação são removidos da tarefa.</p>
+      <p>Quando você move uma tarefa de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe, essa opção é desmarcada e indisponível.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Progresso</td> 
@@ -266,6 +278,8 @@ Além de mover tarefas de uma lista de tarefas, você pode mover uma tarefa no n
       <p>Observação: se você optar por não mover os documentos com a tarefa, eles serão excluídos e colocados na Lixeira por 30 dias. Um administrador pode restaurá-los e eles serão restaurados na tarefa movida. </p>
 
    <p>Se a tarefa for excluída depois de movida, os documentos restaurados serão colocados na área Documentos da página do usuário do administrador que os restaura.</p>
+
+   <p>Quando você move uma tarefa de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe, essa opção é desmarcada e indisponível. Os documentos permanecem no projeto original.</p>
 
    </td> 
      </tr> 
@@ -299,7 +313,7 @@ Além de mover tarefas de uma lista de tarefas, você pode mover uma tarefa no n
 
    A tarefa é exibida na lista.
 
-   ![Tarefa pai do Select ao mover uma tarefa com funcionalidade de pesquisa &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Tarefa pai do Select ao mover uma tarefa com funcionalidade de pesquisa ](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
    >[!NOTE]
    >

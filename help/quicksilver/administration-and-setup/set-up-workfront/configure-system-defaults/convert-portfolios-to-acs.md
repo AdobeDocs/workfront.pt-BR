@@ -16,16 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '357'
 ht-degree: 9%
 ---
 # Converter portfólios herdados em armazenamento em nuvem do Adobe
 
 Como administrador do Workfront, você pode converter portfólios herdados do armazenamento Workfront em armazenamento em nuvem do Adobe na área Preferências de armazenamento, em Preferências do sistema. Depois que um portfólio é convertido, ele se comporta como qualquer outro portfólio de armazenamento em nuvem da Adobe.
 
-Para obter mais informações sobre como os portfólios convertidos se comportam e como seus objetos filho são afetados, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) em [Mover para o Workfront no Adobe Cloud Storage](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Para obter mais informações sobre como os portfólios convertidos se comportam e como seus objetos filho são afetados, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Requisitos de acesso
 
@@ -72,11 +72,11 @@ Para converter um ou mais portfólios de armazenamento herdados do Workfront em 
 
 {{step-1-to-setup}}
 
-1. Selecione **Sistema** na navegação à esquerda e **Preferências**.
+1. Select **System** na navegação à esquerda e selecione **Preferences**.
 
 1. Role para baixo até a seção **Preferências de Armazenamento**.
 
-1. No campo **Selecionar portfólios para conversão em armazenamento na nuvem do Adobe**, selecione um ou mais portfólios de armazenamento herdados do Workfront.
+1. No campo **Portfólios do Select a serem convertidos para o Adobe Cloud Storage**, selecione um ou mais portfólios herdados do Workfront Storage.
 
 1. Clique em **Salvar**.
 

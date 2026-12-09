@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
+source-wordcount: '1054'
 ht-degree: 4%
-
 ---
-
 # Mover problemas
 
 <!--Audited: 12/2024-->
@@ -134,9 +132,20 @@ Considere o seguinte ao mover problemas que contêm documentos ou estão associa
 * **Quando um problema está associado a uma fila de solicitações:** Quando você move um problema para outro objeto e o problema está associado a uma fila de solicitações, o problema movido não está mais associado à fila original da qual o primeiro problema se originou.
 * **Quando um documento é anexado ao problema:** Quando você move um problema para outro objeto e o problema tem um documento anexado a ele, o documento, suas versões e provas também são movidos para o novo problema. As aprovações associadas ao documento não são movidas.
 * **Quando um problema está vinculado a um documento ou a uma pasta:** Quando você move um problema que tem documentos ou pastas vinculados a um serviço de terceiros, como o Google Drive, os links para os documentos são movidos com o problema.
-* **Quando você move problemas entre projetos com diferentes tipos de armazenamento**: não é possível copiar um problema de um projeto herdado do Workfront Storage para um projeto do Adobe Cloud Storage. O inverso também é verdadeiro. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
+* **Quando você move problemas entre projetos com diferentes tipos de armazenamento**: é possível mover um problema de um projeto herdado do Workfront Storage para um projeto do Adobe Cloud Storage. Você não pode mover um problema de um projeto de armazenamento na nuvem do Adobe para um projeto de armazenamento Workfront herdado. Sua instância do Workfront pode não ter ambos os tipos de armazenamento de documento.
 
-  Para obter informações, consulte [Visão geral do gerenciamento de documentos para projetos e objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obter mais informações, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem da Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **Ao mover um problema de um projeto herdado do Workfront Storage para um projeto do Adobe Cloud Storage**:
+
+  * Comentários, campos personalizados e atribuições são movidos com o problema.
+  * Documentos, pastas de arquivos, provas e fluxos de trabalho de aprovação permanecem no projeto original.
+  * As aprovações de trabalho e a resolução de links de objetos são removidas.
+  * Os anexos de documento nos comentários são removidos.
+
+  O Workfront renomeia automaticamente o problema se seu nome não seguir as regras de nomenclatura do Adobe Cloud Storage.
+
+  Para obter mais informações, consulte [Regras de nomenclatura de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) em [O que há de diferente no armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Mover problemas em uma lista
 
@@ -149,7 +158,7 @@ Você pode mover um ou vários problemas de uma lista de problemas ou de um rela
    Ir para um relatório de problemas.
 
 1. Se você optou por ir para um projeto, clique em **Problemas** no painel esquerdo.
-1. Selecione o(s) problema(s) que deseja mover e clique no **menu Mais** na parte superior da lista de problemas, em seguida, clique em **Mover para**.
+1. Select o(s) problema(s) que deseja mover e clique no **menu Mais** na parte superior da lista de problemas, em seguida, clique em **Mover para**.
 
    ![Copiar e Mover para links](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
 
@@ -169,7 +178,7 @@ Você pode mover um problema ao visualizá-lo.
 
    ![Mover caixa de problemas](assets/move-issue-box-nwe-350x280.png)
 
-1. Na seção **Selecionar projeto de destino**, especifique o nome do projeto para o qual deseja mover os problemas. O nome do projeto atual é exibido por padrão.
+1. Na seção **Projeto de destino do Select**, especifique o nome do projeto para o qual deseja mover os problemas. O nome do projeto atual é exibido por padrão.
 
    >[!TIP]
    >
@@ -215,8 +224,9 @@ Você pode mover um problema ao visualizá-lo.
    Se você optar por não mover os documentos com o problema, eles serão excluídos e colocados na Lixeira por 30 dias. Um administrador pode restaurá-los e eles serão restaurados quando o problema for movido.
 
    Se o problema for excluído depois de movido, os documentos restaurados serão colocados na área Documentos da página do usuário do administrador que os restaura.
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>Quando você move um problema de um projeto herdado do Workfront Storage para um projeto do Adobe Cloud Storage, essa opção é desmarcada e indisponível. Os documentos permanecem no projeto original.</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">Permissões</td> 
       <td>Remove as entidades com as quais o problema é compartilhado. </td> 
@@ -229,7 +239,7 @@ Você pode mover um problema ao visualizá-lo.
    </table>
 
 
-1. (Opcional) Na seção **Selecionar tarefa**, selecione a tarefa para onde deseja mover o problema.
+1. (Opcional) Na seção **Tarefa do Select**, selecione a tarefa para onde deseja mover o problema.
 1. Clique em **Mover problema** ou **Mover problemas**, se tiver selecionado vários problemas em uma lista.
 
    Os problemas movidos são adicionados ao projeto especificado.

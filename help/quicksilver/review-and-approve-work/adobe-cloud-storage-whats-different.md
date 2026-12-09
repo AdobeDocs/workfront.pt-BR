@@ -6,10 +6,10 @@ description: Entenda as principais diferenças nos objetos de armazenamento na n
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # O que há de diferente no armazenamento em nuvem do Adobe
 
@@ -40,7 +40,7 @@ A maior alteração diária com o armazenamento em nuvem do Adobe é a nova áre
 | [Mapeamento de permissões de objeto](#object-permissions-mapping) | As permissões Gerenciar e Contribute mapeiam para Editar e Compartilhar no Frame.io. Visualizar mapas para Somente comentário. | Você gerencia permissões no Workfront. Os usuários do Manage e do Contribute obtêm o recurso de compartilhamento externo no Frame.io. |
 | [Visualizador de revisão e aprovação](#review-and-approval-viewer) | O visualizador Frame.io substitui o visualizador do Workfront Proofing. | Está incluído para todos os usuários do Workfront, incluindo usuários externos atribuídos a uma revisão ou aprovação. Ele é compatível com marcação, comentários com carimbo de data e hora, histórico de versões, dispositivos móveis, formatos com mais de 40 anos e arquivos de até 500 GB. |
 | [Regras de nomenclatura de objetos](#object-naming-rules) | Regras de nomenclatura rígidas se aplicam: nomes exclusivos em um portfólio ou projeto, sem caracteres especiais, sem ponto ou espaço à direita e um limite de 255 caracteres. | O Workfront renomeia automaticamente caracteres inválidos em nomes de portfólio e projeto. Ele exibe um erro para programas, tarefas, problemas e solicitações. Auditoria de modelos que geram novos nomes e estrutura de projeto. |
-| [Portabilidade de objeto](#object-portability) | Na maioria dos cenários, você pode mover, copiar e converter objetos somente entre modelos de armazenamento semelhantes. | Você pode converter um objeto herdado para o armazenamento em nuvem do Adobe em três casos específicos. Os documentos e as pastas de documentos não são movidos do armazenamento herdado durante a conversão. |
+| [Portabilidade de objeto](#object-portability) | Você pode mover ou copiar objetos entre projetos que usam o mesmo modelo de armazenamento. Você também pode mover ou copiar alguns objetos do armazenamento herdado do Workfront para o armazenamento na nuvem da Adobe. | Ao mover ou copiar um objeto do armazenamento herdado do Workfront para o Adobe Cloud Storage, os documentos, pastas de arquivos, provas e fluxos de trabalho de aprovação permanecem no projeto ou modelo original. Você pode converter um objeto herdado para o armazenamento em nuvem do Adobe em três casos específicos. |
 | [Recursos não disponíveis](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, o visualizador de documentos do Workfront, documentos favoritos e documentos de solicitação não fazem parte da experiência. | Os objetos herdados retêm esses recursos. O Workfront Proof não receberá novo investimento e será removido em uma versão futura. |
 | [Cota de armazenamento](#storage-quota) | O armazenamento é agrupado para projetos herdados do Workfront e projetos Adobe de armazenamento na nuvem, a 60 GB por usuário licenciado, sem limite rígido. | Os administradores do sistema podem visualizar o uso do armazenamento na página Informações do cliente em Configuração. |
 | [Limite anual de análise de vídeo](#annual-video-review-cap) | Há um limite em nível de organização para solicitações de prova de vídeo de 10% das licenças pagas de usuário do Workfront (Standard e Light). | Depois de atingir o limite, você não poderá criar novas análises de vídeo até o próximo período anual. Você recebe notificações no aplicativo em 80% e 100%. O limite não se aplica a clientes do Frame.io Enterprise. |
@@ -113,13 +113,45 @@ As seguintes regras se aplicam aos projetos de armazenamento em nuvem do Adobe:
 
 Se você inserir caracteres inválidos no nome de um portfólio ou projeto, o Workfront renomeará automaticamente o nome. Se você inserir caracteres inválidos no nome de um programa, tarefa, problema ou solicitação, o Workfront exibirá um erro.
 
+Quando você move ou copia uma tarefa, problema ou tarefa de modelo do armazenamento herdado do Workfront para o Adobe Cloud Storage, o Workfront renomeia automaticamente o objeto e suas subtarefas se os nomes não seguirem essas regras. Por exemplo, o Workfront substitui cada caractere proibido por um hífen (-).
+
 >[!TIP]
 >
 >Se você criar projetos do Adobe Cloud Storage a partir de modelos, revise seus modelos existentes para que os nomes e a estrutura dos projetos gerados se encaixem nas regras acima.
 
 ## Portabilidade do objeto
 
-Na maioria dos cenários, você pode mover, copiar e converter objetos Workfront somente entre modelos de armazenamento semelhantes. Por exemplo, você pode mover uma tarefa de um projeto de armazenamento em nuvem do Adobe para outro projeto de armazenamento em nuvem do Adobe. Em três casos específicos, você pode converter um objeto de armazenamento herdado do Workfront no armazenamento em nuvem do Adobe.
+A tabela a seguir mostra onde é possível mover ou copiar objetos Workfront com base em seu modelo de armazenamento:
+
+| De | Até | Tarefas, subtarefas, problemas e tarefas de modelo | Projetos e programas |
+|---|---|---|---|
+| Armazenamento legado do Workfront | Armazenamento legado do Workfront | Sim | Sim |
+| Armazenamento na nuvem da Adobe | Armazenamento na nuvem da Adobe | Sim | Sim |
+| Armazenamento legado do Workfront | Armazenamento na nuvem da Adobe | Sim | Não |
+| Armazenamento na nuvem da Adobe | Armazenamento legado do Workfront | Não | Não |
+
+### Mover e copiar objetos de armazenamento herdados do Workfront para o Adobe Cloud Storage
+
+Ao mover uma tarefa, problema ou tarefa de modelo do armazenamento herdado do Workfront para o armazenamento em nuvem do Adobe:
+
+* Subtarefas e outros objetos filho, como comentários, campos personalizados e atribuições, são movidos com o objeto.
+* Os documentos, pastas de arquivos, provas e fluxos de trabalho de aprovação permanecem no projeto ou modelo original.
+* Aprovações de trabalho, links de objetos de resolução e anexos de documentos em comentários são removidos.
+
+Ao copiar uma tarefa, problema ou tarefa de modelo do armazenamento herdado do Workfront para o Adobe Cloud Storage:
+
+* As subtarefas estão incluídas na cópia.
+* Documentos, pastas de arquivos, provas, aprovações de trabalho e anexos de documentos em comentários não são copiados.
+
+### Converter objetos de armazenamento herdados do Workfront para o Adobe Cloud Storage
+
+Em três casos específicos, você pode converter um objeto de armazenamento herdado do Workfront no armazenamento em nuvem do Adobe:
+
+* Converta uma tarefa herdada de armazenamento do Workfront em um projeto de armazenamento na nuvem do Adobe.
+* Converta um portfólio de armazenamento herdado do Workfront em um portfólio de armazenamento em nuvem da Adobe.
+* Crie um projeto de armazenamento em nuvem do Adobe a partir de um modelo herdado de armazenamento do Workfront.
+
+Para obter mais informações, consulte [Converter objetos herdados para o armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-Para obter mais informações, consulte [Converter objetos herdados para o armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 ## Recursos não disponíveis em objetos de armazenamento na nuvem do Adobe
 

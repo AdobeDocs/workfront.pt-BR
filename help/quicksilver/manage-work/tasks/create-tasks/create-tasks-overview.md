@@ -28,13 +28,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9053a824ecec4feb35a612b26aebb91904ef2546
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: 926
+source-wordcount: '952'
 ht-degree: 0%
-
 ---
-
 # Visão geral da criação de tarefas
 
 Você só pode criar tarefas em um projeto depois de criá-lo.
@@ -95,9 +93,9 @@ Ao definir as informações padrão a serem associadas com tarefas adicionadas a
 * É possível modificar essas configurações padrão ao adicionar tarefas usando a caixa Editar tarefa, mas não ao adicionar tarefas em edição em linha.
 * Você pode definir o processo de aprovação e os formulários personalizados para tarefas em um modelo.
 
-   * Quando um projeto é criado a partir desse modelo, o processo de aprovação e os formulários personalizados são aplicados automaticamente ao projeto.
-   * Quando um modelo é anexado a um projeto existente, o projeto preserva o processo de aprovação da tarefa original e as configurações de formulários personalizados, se estiverem definidas. Se não estiverem definidas, as configurações do modelo se tornarão as configurações do projeto.
-   * Quando um modelo é anexado a um projeto existente, as tarefas adicionadas ao projeto a partir do modelo preservam o processo de aprovação e as configurações personalizadas de formulários que tinham no modelo, independentemente das configurações da tarefa no projeto.
+  * Quando um projeto é criado a partir desse modelo, o processo de aprovação e os formulários personalizados são aplicados automaticamente ao projeto.
+  * Quando um modelo é anexado a um projeto existente, o projeto preserva o processo de aprovação da tarefa original e as configurações de formulários personalizados, se estiverem definidas. Se não estiverem definidas, as configurações do modelo se tornarão as configurações do projeto.
+  * Quando um modelo é anexado a um projeto existente, as tarefas adicionadas ao projeto a partir do modelo preservam o processo de aprovação e as configurações personalizadas de formulários que tinham no modelo, independentemente das configurações da tarefa no projeto.
 
   Para obter informações sobre como anexar um modelo a um projeto, consulte [Anexar um modelo a um projeto](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md).
 
@@ -114,6 +112,6 @@ Ao definir as informações padrão a serem associadas com tarefas adicionadas a
 
   Para obter informações sobre como mover tarefas, consulte [Mover tarefas](../../../manage-work/tasks/manage-tasks/move-tasks.md).
 
-* Quando sua organização usa o armazenamento em nuvem herdado do Workfront e do Adobe, não é possível mover ou copiar tarefas entre projetos que usam tipos de armazenamento diferentes.
+* Quando sua organização usa o armazenamento herdado do Workfront e o armazenamento em nuvem do Adobe, você pode mover ou copiar tarefas de um projeto de armazenamento herdado do Workfront para um projeto de armazenamento em nuvem do Adobe. Não é possível mover ou copiar tarefas de um projeto do Adobe Cloud Storage para um projeto do Workfront Storage herdado.
 
-  Para obter informações, consulte [Visão geral do gerenciamento de documentos para projetos e objetos relacionados](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Para obter mais informações, consulte [Portabilidade de objetos](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) em [O que há de diferente no armazenamento na nuvem da Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
