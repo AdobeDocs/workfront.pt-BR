@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1300'
-ht-degree: 64%
+source-wordcount: '1347'
+ht-degree: 62%
 ---
 # Introdução ao Planejamento do Adobe Workfront
 
@@ -195,7 +195,8 @@ Para localizar o Planejamento do Workfront:
 
 * [Comece a usar a integração entre o Planejamento do Adobe Workfront e o Adobe GenStudio for Performance Marketing](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md): você pode gerenciar registros do GenStudio for Performance Marketing no espaço de trabalho do GenStudio no Planejamento do Workfront. Você deve adquirir uma licença do GenStudio for Performance Marketing.
 
-* [Visão geral dos Painéis do Canvas](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md): você pode exibir informações do Workfront Planning em um relatório no Workfront usando o Painel do Workfront Canvas. Você deve adquirir uma licença do Workfront Workflow para ter acesso ao Canvas Dashboard.
+* [Visão geral dos Painéis do Canvas](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) (Beta): você pode exibir informações do Workfront Planning em um relatório no Workfront usando o Painel do Canvas do Workfront. Você deve adquirir uma licença do Workfront Workflow para ter acesso ao Canvas Dashboard.
+* [Espaço de ideação para o Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md) (Beta): o recurso de ideação estratégica alimentado por IA da Adobe, integrado diretamente ao Workfront Planning. Ele oferece às equipes de marketing um ponto de partida estruturado e informado por dados para a estratégia de campanha, substituindo a pesquisa e a adivinhação manuais por resumos gerados por IA com base no histórico de desempenho real de uma organização.
 
 
 <!--

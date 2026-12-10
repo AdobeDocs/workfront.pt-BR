@@ -23,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '958'
 ht-degree: 1%
@@ -83,9 +83,9 @@ Sua organização pode comprar o Workfront Planning de várias maneiras:
 A tabela abaixo descreve a relação entre o Workflow e os tipos de licença do Planning e os recursos dos usuários com base nessas licenças:
 
 | Pacote do Workfront | Tipos de Licença do Planning | Tipos de licença de fluxo de trabalho | Recursos de licenciamento |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Planejamento e Fluxo de Trabalho - Número igual de licenças | Padrão, Colaborador, Sem Acesso | Padrão, Claro, Colaborador | - Os tipos de licença do Planning e do Fluxo de Trabalho são configurações separadas nos níveis de acesso<br>- O tipo de licença do Planning permite as opções Padrão, Colaborador e em branco<br>- O tipo de licença do Planning pode ser deixado em branco em qualquer nível de acesso - os usuários com esse nível de acesso não têm acesso ao Planning<br>- O tipo de licença do fluxo de trabalho não pode ser deixado em branco<br>- O Planning Standard com a combinação de licenças do Colaborador do Fluxo de Trabalho não é permitido<br>- O Planning Standard pode ser selecionado somente com licenças do Workflow Light e Standard |
-| Planejamento e fluxo de trabalho - Número desigual de licenças | Padrão, Sem Acesso | Padrão, Claro, Colaborador | - Os tipos de licença do Planning e do Fluxo de Trabalho são configurações separadas nos níveis de acesso<br>- O tipo de licença do Planning permite somente as opções Padrão ou Sem Acesso<br> - O Planning Standard pode ser selecionado com qualquer tipo de licença do Fluxo de Trabalho<br> - O tipo de licença do Planning pode ser Nenhum - Os usuários com esse nível de acesso não terão acesso aos dados do Planning em absoluto<br>- O tipo de licença do fluxo de trabalho não pode ser deixado em branco em nenhum nível de acesso<br>- Os usuários com a licença do Planning Contributor podem exibir objetos do Fluxo de Trabalho conectados no Planning, mas não podem se conectar ou desconectar |
+| Planejamento e fluxo de trabalho - Número desigual de licenças | Padrão, Sem Acesso | Padrão, Claro, Colaborador | - Os tipos de licença do Planning e do Fluxo de Trabalho são configurações separadas nos níveis de acesso<br>- O tipo de licença do Planning permite somente as opções Padrão ou Sem Acesso<br> - O Planning Standard pode ser selecionado com qualquer tipo de licença do Fluxo de Trabalho<br> - O tipo de licença do Planning pode ser Nenhum - Os usuários com esse nível de acesso não terão acesso aos dados do Planning em absoluto<br>- O tipo de licença do fluxo de trabalho não pode ser deixado em branco em nenhum nível de acesso<br>- Os usuários com a licença do Planning Standard podem exibir objetos do Fluxo de Trabalho conectados no Planning, mas não podem se conectar ou desconectar |
 
 Para obter mais informações sobre licenciamento no Workfront Planning, consulte [Visão geral do acesso ao Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 

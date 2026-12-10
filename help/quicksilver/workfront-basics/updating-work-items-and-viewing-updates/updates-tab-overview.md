@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1464'
+source-wordcount: '1494'
 ht-degree: 3%
 ---
 # Visão geral da seção de atualizações
@@ -166,7 +166,9 @@ A seção Updates exibe informações nas seguintes guias:
 
   >[!NOTE]
   >
-  >Você deve assinar o contrato do Assistente de IA ou habilitar as Preferências de Colaborador e MCP na área Configuração para usar a guia **Resumir comentários**. Sua organização pode ter o Assistente de IA ou o CX Enterprise Coworker para o Workfront.
+  >Você deve ter um contrato de Assistente de IA assinado ou habilitar Colaborador e Preferências MCP na área Configuração para usar a guia **Resumir comentários**. Sua organização pode ter o Assistente de IA ou o CX Enterprise Coworker para o Workfront.
+  >
+  >A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho. O Assistente de IA não estará disponível após 15 de abril de 2027.
   >
   >Para obter informações, consulte [Assistente de IA no Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) e [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 

@@ -26,16 +26,26 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1758'
-ht-degree: 6%
+source-wordcount: '1875'
+ht-degree: 5%
 ---
 # Usar o Preenchimento de formulários com tecnologia de IA para preencher uma solicitação usando prompts ou documentos
 
->[!NOTE]
+>[!IMPORTANT]
 >
 >Para usar essa funcionalidade, sua organização deve atender aos requisitos para usar o Assistente de IA da Workfront. Para obter detalhes, consulte [Pré-requisitos do Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+>
+>A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho.
+>
+>Atualmente, o colaborador não está disponível para organizações de assistência médica, finanças ou alguns outros setores com dados confidenciais.
+>
+>O Assistente de IA está disponível para essas organizações, se elas aceitarem o contrato de IA antes do lançamento da CX Enterprise Coworker.
+>
+>O Assistente de IA não estará disponível após 15 de abril de 2027.
+>
+>Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 O Preenchimento de formulário de IA pode ajudar a preencher automaticamente os campos de solicitação com base em um prompt inserido. Ele também pode preencher campos com base nas seguintes informações adicionadas ao prompt:
 
@@ -85,12 +95,13 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 Para usar o Preenchimento de formulário fornecido pela IA para preencher uma solicitação usando um prompt ou documento, **todos** os seguintes itens devem ser aplicados:
 
 * Sua organização deve ter um pacote do Select, Prime ou Ultimate Workfront ou Workflow
-* A Adobe deve ter um contrato de IA generativa da Adobe assinado em arquivo
+* As configurações a seguir devem ter sido ativadas antes do lançamento do CX Coworker em setembro de 2026. As configurações abaixo não estão mais disponíveis. Se quiser ativá-los em sua organização, entre em contato com o representante de conta da Workfront:
+  * O administrador do Workfront deve ter assinado o contrato de IA de geração da Adobe para sua organização
 
-  Para obter mais informações sobre como assinar o contrato, consulte [Assinar o contrato da Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
-* O Assistente de IA deve estar ativado nas configurações do sistema de sua organização. Ele é gerenciado pelo administrador do Workfront.
+    Para obter mais informações sobre como assinar o contrato, consulte [Assinar o contrato da Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
+  * O administrador do Workfront deve ter ativado o Assistente de IA nas configurações do sistema da organização
 
-  Para obter mais informações sobre como habilitar o Assistente de IA nas configurações do sistema, consulte [Habilitar ou desabilitar o Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
+    Para obter mais informações sobre como habilitar o Assistente de IA nas configurações do sistema, consulte [Habilitar ou desabilitar o Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Considerações ao usar o Preenchimento de formulário fornecido pela IA
 

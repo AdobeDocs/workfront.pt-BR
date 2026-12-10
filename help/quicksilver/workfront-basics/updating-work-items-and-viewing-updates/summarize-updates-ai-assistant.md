@@ -23,10 +23,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 12%
+source-wordcount: '506'
+ht-degree: 9%
 ---
 # Resumir atualizações com o Assistente de IA
 
@@ -34,11 +34,18 @@ O Assistente de IA do Workfront pode resumir o conteúdo do fluxo de atualizaç�
 
 Você pode usar o botão Resumir conteúdo para gerar um resumo ou pode inserir um prompt no Assistente do AI.
 
->[!NOTE]
+
+>[!IMPORTANT]
 >
->A funcionalidade de resumo do Assistente de IA é diferente do painel Resumo.
+>A partir de setembro de 2026, o Assistente de IA está fazendo a transição para o CX Enterprise Coworker, uma interface conversacional para concluir o trabalho.
+>Atualmente, o colaborador não está disponível para organizações de assistência médica, finanças ou alguns outros setores com dados confidenciais.
 >
->Para obter informações sobre o painel Resumo no Workfront, consulte [Resumo geral](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
+>O Assistente de IA está disponível para essas organizações, se elas aceitarem o contrato de IA antes do lançamento da CX Enterprise Coworker.
+>
+>O Assistente de IA não estará disponível após 15 de abril de 2027.
+>
+>Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 ## Requisitos de acesso
 
@@ -96,6 +103,8 @@ Old:
 
 ## Pré-requisitos
 
+As configurações a seguir devem ter sido ativadas antes do lançamento do CX Coworker em setembro de 2026. As configurações abaixo não estão mais disponíveis. Se quiser ativá-los em sua organização, entre em contato com o representante de conta da Workfront:
+
 * O administrador do Workfront deve ativar o Assistente de IA para sua organização.
 
   Para obter mais informações, consulte [Pré-requisitos do Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) no artigo Visão geral do Assistente de IA.
@@ -104,6 +113,12 @@ Old:
   Para obter mais informações, consulte [Habilitar ou desabilitar o Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Resumir usando o botão Resumir comentários
+
+>[!NOTE]
+>
+>A funcionalidade de resumo do Assistente de IA é diferente do painel Resumo.
+>
+>Para obter informações sobre o painel Resumo no Workfront, consulte [Resumo geral](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
 
 1. Vá para o objeto cujas atualizações você deseja resumir.
 1. Clique em **Atualizações** no painel esquerdo.
