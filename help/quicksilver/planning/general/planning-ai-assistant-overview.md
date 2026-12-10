@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '928'
 ht-degree: 6%
@@ -115,11 +115,11 @@ Para obter mais informações sobre requisitos de acesso do Workfront, consulte 
 
 * O Assistente de IA deve estar ativado para sua organização antes de estar disponível para usuários em sua empresa.
 
-  Para obter informações, consulte [Visão geral do Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+  Para obter informações, consulte [Visão geral do Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 * Depois que a Workfront ativar o agente para sua organização, ele estará disponível para o administrador principal do Workfront. Para obter informações, consulte [Configurar preferências do sistema](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-* O administrador do Workfront deve ativar o Assistente de IA para todos os outros usuários. Para obter mais informações, consulte [Habilitar ou desabilitar o Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
+* O administrador do Workfront deve ativar o Assistente de IA para todos os outros usuários. Para obter mais informações, consulte [Habilitar ou desabilitar o Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 * O Assistente de IA funciona no contexto de cada página. As solicitações que você está enviando para o Assistente de IA devem fazer referência à funcionalidade que está disponível na página que você abriu.
 

@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '718'
+source-wordcount: '719'
 ht-degree: 7%
 ---
 # Conceder acesso às permissões da marca
@@ -64,7 +64,7 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 * Sua organização deve ter o GenStudio Foundation.
   * O Revisor de IA no Workfront fornece a funcionalidade disponível no GenStudio Foundation para revisão de ativos e fluxos de trabalho de aprovação. Não é necessário acessar o GenStudio Foundation diretamente para concluir o trabalho. Seu acesso à funcionalidade do GenStudio Foundation por meio do AI Reviewer se enquadra nos termos de seu contrato do Workfront.
 * A Adobe deve ter um contrato de API Gen da Adobe assinado no arquivo.
-Para obter mais informações sobre como assinar o contrato, consulte [Assinar o contrato da Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+Para obter mais informações sobre como assinar o contrato, consulte [Assinar o contrato da Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## &#x200B;1. Configurar permissões de marca no Admin Console
 
@@ -154,4 +154,4 @@ Para conceder acesso às marcas nos níveis de acesso do Workfront:
    ![permitir acesso à configuração de marcas](assets/access-for-brands.png)
 1. Clique em **Salvar**.
 
-Depois de configurar as Marcas, é possível criar um Revisor de IA para revisar os ativos em relação às diretrizes da marca no fluxo de trabalho de revisão e aprovação. Para obter mais informações, consulte [Configurar colaboradores de IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Depois de configurar as Marcas, é possível criar um Revisor de IA para revisar os ativos em relação às diretrizes da marca no fluxo de trabalho de revisão e aprovação. Para obter mais informações, consulte [Configurar colaboradores de IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).

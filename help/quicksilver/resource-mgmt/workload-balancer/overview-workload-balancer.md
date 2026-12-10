@@ -31,7 +31,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 02a97fd6bb32c285e1bef5d614ea4ca713c83a40
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1256'
 ht-degree: 92%
@@ -139,7 +139,7 @@ Para obter informações sobre como criar e usar filtros no Balanceador de carga
 
 * É possível atribuir trabalho a um Agente de trabalho da mesma maneira que você atribui trabalho a um usuário. O Agente de trabalho deve existir no Workfront antes de ser atribuído a tarefas.
 
-  Para obter informações sobre como criar Agentes de Trabalho, consulte [Configurar um Agente de Trabalho](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) no artigo [Configurar colaboradores de IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+  Para obter informações sobre como criar Agentes de Trabalho, consulte [Configurar um Agente de Trabalho](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) no artigo [Configurar colaboradores de IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ### Práticas recomendadas para configurar tarefas e problemas {#best-practices-for-setting-up-tasks-and-issues}
 

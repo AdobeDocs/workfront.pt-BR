@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 4%
@@ -91,7 +91,7 @@ Anteriormente, os recursos do Beta não podiam ser ativados por administradores 
 
 Para obter mais informações sobre como definir preferências do sistema, consulte [Configurar preferências do sistema](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-Para obter os pré-requisitos para habilitar os recursos de IA, consulte [Pré-requisitos para o Assistente de IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+Para obter os pré-requisitos para habilitar os recursos de IA, consulte [Pré-requisitos para o Assistente de IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
 
 
 

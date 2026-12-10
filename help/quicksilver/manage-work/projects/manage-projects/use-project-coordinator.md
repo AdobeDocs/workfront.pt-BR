@@ -4,7 +4,7 @@ content-type: reference
 description: Saiba como usar o Coordenador de projetos, um colaborador de IA pronto para uso que monitora o status do projeto e acompanha tarefas vencidas.
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 6%
@@ -16,9 +16,9 @@ O Coordenador de projetos é um colaborador de IA pronto para uso que monitora o
 
 O uso de um Coordenador de projetos não requer que você configure um agente fora do Workfront.
 
-Para obter instruções sobre como configurar um Coordenador de projetos, consulte [Configurar um Coordenador de projetos](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) no artigo Configurar colaboradores de IA.
+Para obter instruções sobre como configurar um Coordenador de projetos, consulte [Configurar um Coordenador de projetos](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) no artigo Configurar colaboradores de IA.
 
-Para obter informações sobre o AI Collaborators em geral, consulte [Configurar o AI Collaborators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Para obter informações sobre o AI Collaborators em geral, consulte [Configurar o AI Collaborators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Requisitos de acesso
 
@@ -76,7 +76,7 @@ Para atribuir um Coordenador de projetos a um projeto:
 
 1. Vá para o projeto ao qual deseja atribuir um Coordenador de projeto.
 1. No cabeçalho do projeto, clique no campo **Coordenador de projetos**.
-1. Selecione o Coordenador de projetos que deseja atribuir.
+1. Select é o coordenador de projetos que você deseja atribuir.
 
    A janela exibe uma descrição do Coordenador de projetos selecionado, bem como as ações que o Coordenador de projetos realiza.
 1. Clique em **Aplicar**.
@@ -100,4 +100,4 @@ Para mencionar o coordenador de projetos:
 
 ## Configurar o coordenador de projetos
 
-Para obter instruções sobre como configurar o Coordenador de projetos, consulte [Configurar o Coordenador de projetos](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) no artigo Configurar colaboradores de IA.
+Para obter instruções sobre como configurar o Coordenador de projetos, consulte [Configurar o Coordenador de projetos](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) no artigo Configurar colaboradores de IA.

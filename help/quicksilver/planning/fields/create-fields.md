@@ -6,7 +6,7 @@ role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
 exl-id: 7e2bb0ee-5f25-4307-9fec-876590c0ae1a
-last-update: 2026-04-01T18:23:03.000Z
+last-update: '2026-04-01T18:23:03.000Z'
 git-commit-file: c04fc32836179ccbd80a7de3978493caf8ba8670
 TQID: 'https://experienceleague.adobe.com/S5Cb-wdfeCKuogJgIlfVZ-J3rUn0ca0NG1-SSD2SPJA'
 product_v2:
@@ -17,13 +17,9 @@ feature_v2:
     internal-label: Administration
   - id: f48b5020-b9cd-4d99-bc6e-42c35e90c1f8
     internal-label: Integrations
-  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
-    internal-label: Work management
 subfeature_v2:
   - id: e147ce9d-7675-49bd-8a32-44f27d865560
     internal-label: Get started
-  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
-    internal-label: Workfront Planning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -32,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '6327'
+source-wordcount: '6329'
 ht-degree: 1%
 ---
 <!--
@@ -72,7 +68,7 @@ Você pode criar campos das seguintes maneiras no Workfront Planning:
 * [Importando tipos de registro usando um arquivo Excel ou CSV](#create-fields-when-importing-record-types-from-a-csv-or-excel-file)
 * [Importando cópias de campos existentes do Workfront](#create-fields-by-importing-them-from-workfront)
 
-Para obter mais informações sobre campos do Workfront Planning, consulte [Visão geral do campo](/help/quicksilver/planning/fields/fields-overview.md).
+Para obter mais informações sobre campos do Workfront Planning, consulte [Visão geral dos campos do Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Requisitos de acesso
 
@@ -536,7 +532,7 @@ Os tipos de campo de número capturam informações em um formato de número.
    * <span class="preview">**Tornar os valores deste campo exclusivos para todos os registros**: ative essa configuração se desejar que os valores de campo de todos os registros desse tipo sejam exclusivos. Por exemplo, se esse campo armazenar um identificador de número exclusivo como Número de série, o número deverá ser exclusivo para cada registro. Se o campo for importado em um espaço de registro secundário de um tipo de registro global, a restrição de campo também se aplica ao espaço de trabalho secundário. No entanto, os valores são restritos apenas para registros que pertencem ao mesmo espaço de trabalho. À medida que você cria ou edita registros, quaisquer valores duplicados são realçados com um aviso. O aviso se aplica a todos os registros, independentemente de como você os cria ou edita (manualmente, por meio de importação, uso do formulário de solicitação ou uso do servidor MCP do Workfront). </span>
 
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 casas decimais.
-   * **Permitir números negativos**: use esta opção para Select se desejar permitir números negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir números negativos**: selecione esta opção se desejar permitir números negativos neste campo. Essa opção não está selecionada por padrão.
    * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
    >[!NOTE]
@@ -567,7 +563,7 @@ Os tipos de campo Porcentagem capturam informações em um formato de número se
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro.
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 casas decimais.
-   * **Permitir números negativos**: Select esta opção se desejar permitir valores percentuais negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir números negativos**: selecione esta opção se desejar permitir valores percentuais negativos neste campo. Essa opção não está selecionada por padrão.
 
      >[!NOTE]
      >
@@ -853,7 +849,7 @@ Você pode usar o tipo de campo Data da última modificação para adicionar a d
 
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro. <!--this might change and they might prepopulate it with "Created date"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   * **Formato de Data**: Select dos seguintes formatos:
+   * **Formato de Data**: selecione um dos seguintes formatos:
 
      * **Localidade**: corresponde à localidade do seu navegador.
      * **Padrão**: 16/05/2023

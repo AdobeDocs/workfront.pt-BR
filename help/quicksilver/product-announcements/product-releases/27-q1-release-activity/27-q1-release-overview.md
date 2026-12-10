@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 8%
@@ -716,7 +716,7 @@ A partir de setembro de 2026, o Assistente de IA está fazendo a transição par
 
 Se você usa atualmente o AI Assistant para resumir o trabalho, encontrar informações ou obter ajuda, planeje usar o Co-worker antes dessa data.
 
-Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+Para obter informações sobre o Colaborador, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Espaço de ideação para o Workfront Planning agora disponível no Open Beta
 

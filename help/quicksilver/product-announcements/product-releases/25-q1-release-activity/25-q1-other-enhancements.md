@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 10%
@@ -64,6 +64,6 @@ Para obter informações sobre como adicionar uma seção a um formulário perso
 Para facilitar o gerenciamento de itens de trabalho no Workfront, atualizamos o Assistente de IA para trabalhar com projetos, tarefas e problemas. Agora, o AI Assistant pode localizar projetos, tarefas e problemas com base em critérios especificados, como &quot;Localizar minhas tarefas com vencimento esta semana&quot;.
 Anteriormente, o Assistente de IA não podia trabalhar diretamente com projetos, tarefas e problemas.
 
-O administrador do Workfront pode ativar ou desativar o Assistente de IA para sua organização. O Assistente de IA está disponível para instâncias com planos Select, Prime e Ultimate.
+O administrador do Workfront pode ativar ou desativar o Assistente de IA para sua organização. O Assistente de IA está disponível para instâncias com planos do Select, Prime e Ultimate.
 
-Para obter mais informações, consulte [Usar o Assistente de IA para trabalhar com projetos, tarefas e problemas](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+Para obter mais informações, consulte [Usar o Assistente de IA para trabalhar com projetos, tarefas e problemas](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).

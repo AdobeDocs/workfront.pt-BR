@@ -35,7 +35,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8789c5c75e104be60de42e76a8951e9380b112ef
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '796'
 ht-degree: 66%
@@ -120,7 +120,7 @@ As seções a seguir contêm artigos que descrevem detalhadamente os recursos at
 
 * [Visão geral do Assistente de IA do Planejamento do Adobe Workfront](/help/quicksilver/planning/general/planning-ai-assistant-overview.md): com o Assistente de IA do Planejamento do Workfront, você pode pesquisar registros ou criar, atualizar e excluir registros usando comandos, deixando que o assistente execute o trabalho para você.
 
-* [Usar o servidor MCP do Workfront para objetos do Planning](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md): o servidor MCP do Adobe Workfront permite localizar, criar, atualizar e gerenciar itens do Workfront solicitando uma plataforma de agente de IA em linguagem natural. A plataforma decide quais ações do Workfront chamar e lida com a conversa com o Workfront para você.
+* [Usar o servidor MCP do Workfront para objetos do Planning](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md): o servidor MCP do Adobe Workfront permite localizar, criar, atualizar e gerenciar itens do Workfront solicitando uma plataforma de agente de IA em linguagem natural. A plataforma decide quais ações do Workfront chamar e lida com a conversa com o Workfront para você.
 
 * [Configurar automações do Planejamento do Adobe Workfront](/help/quicksilver/planning/records/configure-automations-to-create-records.md): você pode configurar automações no Planejamento do Adobe Workfront que, quando ativadas, criam objetos no Workfront ou registros no Planejamento do Workfront quando acionadas a partir de um registro do Planejamento.
 

@@ -6,7 +6,16 @@ author: Alina
 feature: Product Announcements
 role: User, Admin
 recommendations: noDisplay, noCatalog
-source-git-commit: 8f8f4e7962bfde525470842caecd49f03b758b29
+feature_v2:
+  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
+    internal-label: Work management
+subfeature_v2:
+  - id: c10f2e93-7a58-4212-aa24-684c265ebe76
+    internal-label: Requests
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '2241'
 ht-degree: 1%
@@ -158,7 +167,7 @@ Configure o seguinte na instância solicitante (o cliente):
 1. Clique em **Criar conexão**.
 
    A nova conexão é exibida na lista de conexões com o status **Pendente**.
-1. Selecione a nova conexão para ver seus detalhes.
+1. Select a nova conexão para ver seus detalhes.
 
    >[!TIP]
    >
@@ -244,8 +253,8 @@ O **Tipo** da solicitação está marcado como **Externo: &lt; nome da instânci
 1. Revise as informações da solicitação e as respostas do formulário.
 1. Clique no menu **Mais** à direita do nome da solicitação e, em seguida, em **Criar objeto**.
 1. Na caixa de diálogo **Criar objeto**, atualize os seguintes campos:
-   * **Ação**: selecione uma ação no menu. Por exemplo, **Criar um único projeto**
-   * **Modelo de projeto**: selecione um modelo disponível.
+   * **Ação**: Select uma ação do menu. Por exemplo, **Criar um único projeto**
+   * **Modelo de projeto**: Select um modelo disponível.
    * **Proprietário do projeto**: adicione um proprietário de projeto.
    * **Módulo**: escolha um produto onde o objeto será exibido. Se você escolher **Fluxo de trabalho**, um projeto será criado na instância do provedor do Workfront.
    * **Formulários personalizados**: anexe formulários personalizados, se necessário.

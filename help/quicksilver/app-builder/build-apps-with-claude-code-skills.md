@@ -4,13 +4,11 @@ description: Use um conjunto de habilidades do Claude Code para criar aplicativo
 author: Becky
 feature: Digital Content and Documents
 hide: true
-source-git-commit: 366cc4ffea48295b00389b5ee36f2df42b2c8a07
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '566'
 ht-degree: 4%
-
 ---
-
 
 # Crie aplicativos App Builder com habilidades no Claude Code
 
@@ -62,4 +60,4 @@ Antes de começar, verifique se você tem:
 
   Para verificar se o servidor MCP do Workfront já está conectado, pergunte [!DNL Claude]: *&quot;Você pode ver os recursos do MCP do Workfront?&quot;*
 
-  Para obter mais informações e instruções, consulte [Conectar o Workfront ao Claude](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)no artigo Configurar o servidor MCP do Adobe Workfront.
+  Para obter mais informações e instruções, consulte [Conectar o Workfront ao Claude](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)no artigo Configurar o servidor MCP do Adobe Workfront.
