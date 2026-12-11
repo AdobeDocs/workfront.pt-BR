@@ -17,7 +17,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2674'
 ht-degree: 2%
@@ -55,7 +55,7 @@ As licenças usadas pelos Colaboradores de IA não são cobradas. Se sua organiz
 <!--
 becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
 1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
-2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+2. The card names: Review agent, Project coordinator, Request Reviewer, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
 5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
 3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
 4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
@@ -66,7 +66,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 No ambiente de Visualização, a página **Adicionar Colaborador** substitui a seleção de um tipo de colaborador (Revisor, Agentes de trabalho ou Coordenador de projeto) seguido de **Continuar**, usado no ambiente de Produção. A página organiza as opções nas seguintes áreas:
 
 * **Colaboradores personalizados**: conecte um agente de outra plataforma (**Conecte um agente de terceiros**) ou conecte um agente que você criou no Adobe Agent Builder (**Conecte um agente personalizado**).
-* **Colaboradores Nativos da Adobe**: a Select fornece um dos colaboradores: **Agente de revisão**, **Coordenador do projeto**, **Coordenador de entrada** ou **CX Coworker**. Cada cartão mostra o tipo de trabalho que o colaborador faz, como Revisões, Projetos ou Tarefas/problemas.
+* **Colaboradores Nativos da Adobe**: a Select fornece um dos colaboradores: **Agente de revisão**, **Coordenador do projeto**, **Revisor da Solicitação** ou **CX Coworker**. Cada cartão mostra o tipo de trabalho que o colaborador faz, como Revisões, Projetos ou Tarefas/problemas.
 * **Pronto para usar**: Ative um colaborador pré-criado, como Gerenciador de Metadados, Especialista em Produção, Comparer Versão ou Summarizer Contexto, com um botão de alternância.
 
 Para obter descrições dos colaboradores pré-criados, consulte [Configurar colaboradores de IA pré-criados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
@@ -185,7 +185,7 @@ Para obter uma lista de práticas recomendadas ao criar um agente para trabalhar
    >Se você for um administrador de grupo, este campo exibirá somente os grupos para os quais você é um administrador. Os administradores de grupo devem selecionar pelo menos um grupo.
 
 1. Na área **Escolher origem do agente**, selecione se deseja usar o Adobe Native, conectar um agente criado em uma plataforma comum, como o Copilot, ou usar um agente personalizado.
-1. (Condicional) Se você selecionar Adobe Nativo, selecione o Colaborador que deseja usar: o Colaborador do CX Enterprise Coworker ou um Colaborador de IA pré-criado, como o Coordenador de entrada. Para obter mais informações sobre colaboradores pré-criados, incluindo descrições, consulte [Configurar colaboradores de IA pré-criados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
+1. (Condicional) Se você selecionar Adobe Nativo, selecione o Colaborador que deseja usar: o Colaborador do CX Enterprise Coworker ou um Colaborador de IA pré-criado, como o Revisor da solicitação. Para obter mais informações sobre colaboradores pré-criados, incluindo descrições, consulte [Configurar colaboradores de IA pré-criados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
    >[!NOTE]
    >
@@ -224,7 +224,7 @@ Para obter uma lista de práticas recomendadas ao criar um agente para trabalhar
 
    * Para conectar um agente de uma plataforma como o Copilot Studio, Claude, OpenAI, IBM ou Writer, em **Colaboradores personalizados**, clique em **Conectar um agente de terceiros**.
    * Para conectar um agente que você criou no Adobe Agent Builder, em **Colaboradores personalizados**, clique em **Conectar um agente personalizado**.
-   * Para usar um colaborador fornecido pela Adobe, em **Adobe Native Collaborators**, clique em **CX Coworker** ou **Coordenador de entrada**.
+   * Para usar um colaborador fornecido pela Adobe, em **Adobe Native Collaborators**, clique em **CX Coworker** ou **Solicitar Revisor**.
 
 1. No campo Nome do Colaborador de IA, digite um nome para o colaborador. Esse é o nome que aparece na lista de responsáveis disponíveis em uma tarefa.
 1. No campo Descrição do Colaborador de IA, informe uma descrição da finalidade do colaborador ou das ações que ele executa.
