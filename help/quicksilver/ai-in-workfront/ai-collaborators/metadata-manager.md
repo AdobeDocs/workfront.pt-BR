@@ -6,9 +6,9 @@ description: Saiba como o Gerenciador de metadados, um Colaborador de IA pré-cr
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '428'
+source-wordcount: '447'
 ht-degree: 6%
 ---
 # Gerenciador de metadados
@@ -50,6 +50,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 * O Gerenciador de metadados deve ser ativado por um administrador do Workfront antes de ser usado.
 * Sua organização deve usar a nova experiência Documentos. Para obter mais informações, consulte [visão geral do armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* Sua organização deve ter o Adobe CX Coworker habilitado. Para obter mais informações, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Você deve ter créditos suficientes do CX Enterprise Coworker para executar as operações usadas pelo Gerenciador de metadados.
 
 ## Configurar o Gerenciador de metadados
