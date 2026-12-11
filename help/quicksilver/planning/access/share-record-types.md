@@ -191,7 +191,7 @@ Old:
 * Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
 -->
 
-* <!--In the Production environment,--> Não é possível remover o acesso a um tipo de registro para pessoas no espaço de trabalho. Todos os usuários sempre têm pelo menos a permissão Exibir para todos os tipos de registro se tiverem pelo menos as permissões Exibir para o espaço de trabalho.
+* &#x200B;<!--In the Production environment,--> Não é possível remover o acesso a um tipo de registro para pessoas no espaço de trabalho. Todos os usuários sempre têm pelo menos a permissão Exibir para todos os tipos de registro se tiverem pelo menos as permissões Exibir para o espaço de trabalho.
 
 <!--
 
