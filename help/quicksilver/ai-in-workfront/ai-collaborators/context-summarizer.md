@@ -6,9 +6,9 @@ description: Saiba como o Context Summarizer, um Colaborador de IA pré-criado, 
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 2f1e9a1823031be4ff7fb630c4855fe297a74214
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '369'
+source-wordcount: '388'
 ht-degree: 7%
 ---
 # Resumidor de contexto
@@ -52,6 +52,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
   Para obter instruções, consulte [Conectar registros](/help/quicksilver/planning/records/connect-records.md)
 * Um objeto do Workfront deve estar conectado a um registro do Workfront Planning para que o Context Summarizer possa atualizar esse objeto com alterações no registro.
+* Sua organização deve ter o Adobe CX Coworker habilitado. Para obter mais informações, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Você deve ter créditos de CX Enterprise Coworker suficientes para executar as operações usadas pelo Context Summarizer.
 
 ## Ativar o Context Summarizer

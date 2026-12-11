@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # Visão geral da hierarquia e da navegação estrutural
@@ -55,6 +55,7 @@ Estes são os benefícios de usar hierarquias em seus espaços de trabalho:
 
 * Você pode criar até 5 hierarquias para um espaço de trabalho.
 * É possível ter até quatro tipos de registro e objeto conectados em uma hierarquia.
+* As conexões entre tipos de registro são transferidas além das conexões entre os registros desses tipos. Você pode exibir conexões de registro em suas navegações estruturais <!--<span class="preview">or the hierarchy map tab</span>-->.
 * Você pode conectar apenas os seguintes tipos de objetos em uma hierarquia de espaço de trabalho:
   * Tipos de registro que pertencem ao espaço de trabalho no qual você está criando as hierarquias.
   * Projetos Workfront. Projetos Workfront não podem ser adicionados como pais de outros tipos de registro. Eles são sempre o último tipo de objeto em uma hierarquia.
@@ -106,6 +107,15 @@ Quando você cria hierarquias entre tipos de registro, elas geram navegações e
 Por exemplo, se você criar uma hierarquia e conectar Campanhas com Táticas e, em seguida, com Atividades, ao navegar para um registro de qualquer um dos tipos conectados na hierarquia, poderá visualizar onde o registro é colocado na hierarquia. Se o registro for exibido em vários espaços de trabalho, você poderá exibir os caminhos em cada espaço de trabalho começando pelo nome do espaço de trabalho na navegação estrutural.
 
 ![Navegação estrutural](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 Considere o seguinte:
 

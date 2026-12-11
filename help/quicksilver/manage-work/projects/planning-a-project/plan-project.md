@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1676
+source-wordcount: '1676'
 ht-degree: 0%
-
 ---
-
 # Visão geral sobre planejar um projeto
 
 <!--Audited: 12/2025-->
@@ -105,7 +103,7 @@ Um agendamento define o horário que os usuários têm disponível para trabalha
 Considere definir o seguinte em um Agendamento:
 
 * Feriados
-* Tempo livre
+* Folga
 * Número de horas disponíveis para trabalho durante um dia ou semana
 
 Saber quando os usuários estão disponíveis para trabalhar é importante para entender o progresso de suas tarefas no projeto.
@@ -175,11 +173,11 @@ Ao definir tarefas, considere o seguinte:
 * Atribua cada tarefa a um usuário ou equipe responsável por concluí-la.
 * Verifique a disponibilidade dos usuários que você está atribuindo às tarefas. Verifique se eles estão livres para trabalhar e se não estão superalocados para que possam concluir as tarefas atribuídas. Se os usuários estiverem superalocados ou tiverem folga em seus cronogramas, considere um dos seguintes:
 
-   * Reduza as horas planejadas de cada tarefa.
-   * Adicione mais usuários a uma tarefa para garantir que ela possa ser concluída durante o tempo alocado para ela.
-   * Reatribua as tarefas a usuários que estão disponíveis sem outras restrições.\
-     Para obter mais informações sobre o planejamento de recursos do projeto, consulte o artigo [Planejamento de recursos: índice do artigo](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
-     Para obter mais informações sobre como agendar seus recursos para realizar o trabalho em um projeto, consulte [Visão geral do Balanceador de carga de trabalho](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
+  * Reduza as horas planejadas de cada tarefa.
+  * Adicione mais usuários a uma tarefa para garantir que ela possa ser concluída durante o tempo alocado para ela.
+  * Reatribua as tarefas a usuários que estão disponíveis sem outras restrições.\
+    Para obter mais informações sobre o planejamento de recursos do projeto, consulte o artigo [Planejamento de recursos: índice do artigo](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
+    Para obter mais informações sobre como agendar seus recursos para realizar o trabalho em um projeto, consulte [Visão geral do Balanceador de carga de trabalho](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
 
 ## Gerenciar informações adicionais necessárias para o planejamento do projeto {#manage-additional-information-needed-for-planning-the-project}
 
@@ -206,6 +204,6 @@ Considere fazer as seguintes perguntas:
 
   Para obter mais informações sobre aprovações, consulte os seguintes artigos:
 
-   * [Criar um processo de aprovação para itens de trabalho](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
-   * [Revisar e aprovar trabalho](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
-   * [Funcionalidade disponível para aprovações de documentos](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)
+  * [Criar um processo de aprovação para itens de trabalho](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
+  * [Revisar e aprovar trabalho](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
+  * [Funcionalidade disponível para aprovações de documentos](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)

@@ -55,7 +55,7 @@ Se você for um administrador no servidor AD, poderá instalar e configurar o AD
 1. Comece clicando em Assistente de Configuração do Servidor de Federação do AD FS 2.0.
 Isso ajudará você a configurar o AD FS e conectá-lo à Internet via IIS e ao AD.
 1. Se você estiver configurando um novo servidor AD FS, selecione **[!UICONTROL Criar um novo Serviço de Federação]**.
-1. Selecione **[!UICONTROL Servidor de federação autônomo]** (para fins de teste e avaliação).
+1. Select **[!UICONTROL Servidor de federação autônomo]** (para fins de teste e avaliação).
 
 1. Para alta disponibilidade e balanceamento de carga, clique em Novo farm de servidores de federação.
 1. Especifique o nome do Serviço de Federação.
@@ -108,7 +108,7 @@ Quando a configuração for concluída, você precisará trabalhar na seção Co
 
 1. Navegue até a pasta **[!UICONTROL Relações de Confiança]** > **[!UICONTROL Relações de Confiança de Terceira Parte Confiável]** e clique em **[!UICONTROL Adicionar uma Confiança de Terceira Parte Confiável]** para iniciar o assistente de configuração.
 
-1. Selecione sua fonte de dados.
+1. Select sua fonte de dados.
 Todos os metadados da sua conta [!DNL ProofHQ] estão localizados em um link como este:
 https://`<yoursubdomain*>`.proofhq.com/saml/module.php/saml/sp/metadata.php/phq
 Isso configurará a maior parte da Terceira Parte Confiável.

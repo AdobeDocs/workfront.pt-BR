@@ -22,9 +22,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1530'
+source-wordcount: '1523'
 ht-degree: 2%
 ---
 
@@ -187,7 +187,20 @@ Old:
 
     Por exemplo, se alguém tiver permissão do Contribute para o espaço de trabalho, você poderá alterar a permissão para um tipo de registro específico para Exibir. No entanto, se eles tiverem a permissão Exibir para o espaço de trabalho, você não poderá conceder a eles a permissão Contribute para qualquer tipo de registro.
 
-* Não é possível remover o acesso a um tipo de registro para pessoas no espaço de trabalho. Todos os usuários sempre têm pelo menos a permissão Exibir para todos os tipos de registro se tiverem pelo menos as permissões Exibir para o espaço de trabalho.
+<!--
+* Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
+-->
+
+* &#x200B;<!--In the Production environment,--> Não é possível remover o acesso a um tipo de registro para pessoas no espaço de trabalho. Todos os usuários sempre têm pelo menos a permissão Exibir para todos os tipos de registro se tiverem pelo menos as permissões Exibir para o espaço de trabalho.
+
+<!--
+
+<div class="preview">
+
+* In the Preview environment, you can restrict access to a record type from people that have permissions to access the workspace. 
+
+</div>
+-->
 
 * Você pode compartilhar um tipo de registro internamente com as seguintes entidades:
 
@@ -217,7 +230,11 @@ Old:
 
    ![Permissões para tipos de registro com permissões herdadas em](assets/permissions-for-record-types-with-inherited-permissions-on.png)
 
-1. (Opcional) Na área **Quem tem acesso**, a opção **Todos os usuários do espaço de trabalho podem visualizar** é selecionada por padrão.  Todos os usuários com permissões de Exibição ou superiores para o espaço de trabalho podem exibir o tipo de registro.
+   <!--new screen shot above-->
+
+   A opção **Todos no espaço de trabalho podem exibir** está selecionada por padrão.  Todos os usuários com permissões de Exibição ou superiores para o espaço de trabalho podem exibir o tipo de registro.
+
+   <!--1. <span class="preview"> Expand the drop-down menu for granting access, and select Only invited people can access.</span>-->
 
 1. (Opcional) Clique no número de usuários na opção **Permissões herdadas** para exibir usuários, equipes, grupos, empresas ou funções de trabalho que herdam permissões do espaço de trabalho.
 
@@ -225,9 +242,9 @@ Old:
    >
    >Não é possível remover entidades individuais da lista de permissões herdadas.
 
-1. (Opcional e condicional) Se quiser compartilhar o tipo de registro com entidades específicas e conceder a elas um acesso diferente ao tipo de registro do que já têm para o espaço de trabalho, faça o seguinte:
+1. (Opcional e condicional) <!--reword this when "Only invited people..." is added--> Se quiser compartilhar o tipo de registro com entidades específicas e conceder a elas um acesso ao tipo de registro diferente daquele que elas já têm para o espaço de trabalho, faça o seguinte:
 
-   1. Selecione **Desabilitar** no menu suspenso **Permissões herdadas**.
+   1. Select **Desabilitar** do menu suspenso **Permissões herdadas**.
 
       >[!TIP]
       >
@@ -237,6 +254,8 @@ Old:
    1. (Opcional) Ao compartilhar com um grupo, equipe, função ou empresa, passe o mouse sobre o nome da entidade e clique na seta que aponta para a direita para expandir uma lista de usuários que estão recebendo as permissões.
 
       ![Compartilhar tipo de registro com o grupo](assets/share-record-type-with-group-expanding-arrow-highlighted.png)
+
+      <!--new screen shot above-->
 
    1. Escolha um nível de permissão.
 

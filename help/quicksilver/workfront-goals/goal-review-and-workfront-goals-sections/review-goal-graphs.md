@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 913
+source-wordcount: '913'
 ht-degree: 8%
-
 ---
-
 # Revisar gráficos para entender as tendências de progresso das metas no Adobe Workfront Goals
 
 <!--Audited for P&P only: 4/2025-->
@@ -195,7 +193,7 @@ Isso abre a área Metas do Workfront.
    * Os filtros aplicados à área Gráficos.
    * Metas com status Ativo e Rascunho.
 
-1. (Opcional) Selecione o tipo de informação que deseja exibir, atualizando os filtros no canto superior direito da seção Gráficos.
+1. (Opcional) O Select exibe o tipo de informação que você deseja exibir, atualizando os filtros no canto superior direito da seção Gráficos.
 
    Para obter mais informações sobre como filtrar metas, consulte [Filtrar informações em Metas da Adobe Workfront](../../workfront-goals/goal-management/filter-information-wf-goals.md).
 

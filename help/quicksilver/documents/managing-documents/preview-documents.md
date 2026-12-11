@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 11%
+source-wordcount: '453'
+ht-degree: 9%
 ---
 # Visualizar documentos
 
@@ -81,6 +81,8 @@ Para visualizar um documento:
    * Se você não tiver preparado o documento para revisão, ele será exibido em uma nova guia do navegador.
    * Se você tiver preparado o documento para revisão, o visualizador de provas será aberto para exibi-lo.
 
+   Você pode visualizar arquivos .pdf que não foram preparados para revisão em uma nova guia do navegador. As configurações do PDF do seu navegador podem baixar o arquivo.
+
    Os formatos de arquivo a seguir não podem ser exibidos na janela de pré-visualização:
 
    * .mp4
@@ -89,13 +91,15 @@ Para visualizar um documento:
    * .png
    * .tiff
    * .simples
-   * .pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## Visualizar um documento na nova área Documentos
 
 Se sua organização usar o armazenamento em nuvem do Adobe, você verá a nova área Documentos ao acessar documentos no Workfront. Para obter mais informações sobre o Adobe Cloud Storage, consulte [Visão geral do Adobe Cloud Storage](/help/quicksilver/review-and-approve-work/esm-overview.md).
 
-Alguns formatos de arquivo não podem ser visualizados.
+&lt;!—!—Alguns formatos de arquivo não podem ser visualizados. — esta solicitação de Hub solicitou que isto fosse removido: 29778450 — solicitou que isto fosse substituído pela instrução abaixo—>
+
+Alguns formatos de arquivo não podem ser exibidos na janela de visualização na nova área Documentos. Essas limitações são separadas da abertura de um documento em uma guia do navegador usando a opção Visualizar.
 
 +++Expanda para exibir formatos de arquivo não compatíveis com a visualização de documentos.
 

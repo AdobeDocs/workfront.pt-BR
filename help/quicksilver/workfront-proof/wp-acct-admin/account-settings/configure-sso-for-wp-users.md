@@ -3,7 +3,7 @@ product-previous: workfront-proof
 product-area: documents;system-administration;user-
 navigation-topic: account-settings-workfront-proof
 title: Configurar Logon Único para [!DNL Workfront Proof] usuários
-description: Se você tiver o plano Select ou Premium, poderá fornecer o recurso de Logon Único (SSO) que permite usar o nome de usuário e a senha da sua organização existente para acessar sua conta do [!DNL Workfront Proof].
+description: Se você tiver o plano Select ou Premium, poderá fornecer o recurso Logon Único (SSO) que permite usar o nome de usuário e a senha da organização existente para acessar a conta [!DNL Workfront Proof].
 author: Courtney
 feature: Workfront Proof, Digital Content and Documents
 exl-id: 52ac1919-1821-424f-89f8-72865b236e4e
@@ -40,7 +40,7 @@ ht-degree: 0%
 >
 >Este artigo se refere à funcionalidade no produto independente [!DNL Workfront Proof]. Para obter informações sobre provas dentro de [!DNL Adobe Workfront], consulte [Prova](../../../review-and-approve-work/proofing/proofing.md).
 
-Se você tiver o plano Select ou Premium, poderá fornecer o recurso de Logon Único (SSO) que permite usar o nome de usuário e a senha da sua organização existente para acessar sua conta do [!DNL Workfront Proof].
+Se você tiver o plano Select ou Premium, poderá fornecer o recurso Logon Único (SSO) que permite usar o nome de usuário e a senha da organização existente para acessar a conta [!DNL Workfront Proof].
 
 Isso significa que você autenticará em seu próprio sistema de logon, não na página de logon do [!DNL Workfront Proof].
 
@@ -103,7 +103,7 @@ Quando esta opção estiver habilitada, as contas de usuário serão criadas aut
 
 Quando você tem contas satélite conectadas à sua conta hub, é possível administrá-las a partir do nível da conta hub.
 
-Single Sign-On é um recurso Select e Premium, portanto, o Single Sign-On só pode ser ativado em satélites que estejam nos planos Select e Premium.
+O Logon único é um recurso do Select e do Premium, portanto, o Logon único só pode ser ativado em satélites que estejam nos planos do Select e do Premium.
 
 1. Clique em **[!UICONTROL Configurações]** > **[!UICONTROL Configurações de conta]** (1).
 

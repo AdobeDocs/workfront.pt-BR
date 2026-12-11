@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1755
+source-wordcount: '1755'
 ht-degree: 1%
-
 ---
-
 # Determinar a estrutura do detalhamento do trabalho em um projeto
 
 Definir uma Estrutura de divisão de trabalho (WBS) para um projeto é um conjunto de atividades que descreve o plano do projeto. A WBS divide o resultado do projeto em elementos de trabalho gerenciáveis, que podem ser usados para definir marcos e organizar atribuições de trabalho.
@@ -167,8 +165,8 @@ Depois de concluir a WBS, você poderá exibi-la em uma lista de tarefas no nív
 Você pode exibir a lista de tarefas no nível do projeto.
 
 1. Vá para o projeto para o qual você deseja ver a Estrutura analítica de projeto.
-1. Selecione a guia **Tarefas**.
-1. (Opcional) Selecione **Nada** no menu suspenso **Agrupamento**.
+1. Select na guia **Tarefas**.
+1. (Opcional) Select **Nothing** no menu suspenso **Grouping**.
 
    A Estrutura do detalhamento do trabalho não exibe o recuo das tarefas na WBS.
 
