@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '3769'
+source-wordcount: '3784'
 ht-degree: 1%
 ---
 # Criar registros
@@ -605,7 +605,7 @@ Você pode usar o CX Enterprise Coworker para criar registros solicitando que a 
 
 Você também pode usar o recurso **Anexar arquivo** do Workfront CX Enterprise Coworker para carregar um grande número de registros de cada vez. Você pode importar 10.000 ou mais registros usando esse método.
 
-No momento, o CX Enterprise Coworker não está disponível para organizações nos setores de assistência médica, financeiro ou de alguns outros setores com dados confidenciais. O Assistente de IA está disponível para essas organizações.
+No momento, o CX Enterprise Coworker não está disponível para organizações nos setores de assistência médica, financeiro ou de alguns outros setores com dados confidenciais. O Assistente de IA está disponível para essas organizações, se elas ativarem seus recursos antes do lançamento do CX Coworker, em setembro de 2026.
 
 Para obter informações, consulte [Usar o CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 

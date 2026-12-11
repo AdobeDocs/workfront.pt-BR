@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 82ebe4df89bd9db39629b36c31c0ae2a4e133838
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '2348'
+source-wordcount: '2354'
 ht-degree: 3%
 ---
 # Começar a avaliação gratuita do Planejamento do Adobe Workfront
@@ -289,7 +289,7 @@ Você pode revisar espaços de trabalho de amostra do Planning e seus objetos, b
    >
    >Usuários de licença padrão podem criar espaços de trabalho que serão exibidos na área **Espaços de trabalho**.
 
-1. Clique em **Criar com IA** para permitir que o Assistente de IA crie um espaço de trabalho para você, com base nas suas especificações. <!--(**********have they changed the button to Generate or is it Create???*********)-->
+1. Clique em **Criar com IA** para permitir que o Planning Designer crie um espaço de trabalho para você, com base em suas especificações. Essa funcionalidade está atualmente no Beta.
 
    Para obter informações, consulte [Introdução ao Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
 
