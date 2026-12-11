@@ -73,7 +73,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 ## Solução
 
-1. Ao editar as **[!UICONTROL INFORMAÇÕES DO ADFS]**, em **[!UICONTROL Confiança da Terceira Parte Confiável]** > Selecionar objeto >**[!UICONTROL Editar Regras de Declaração]**.
+1. Ao editar as **[!UICONTROL INFORMAÇÕES DO ADFS]**, no **[!UICONTROL Objeto de Confiança de Terceira Parte Confiável]** > objeto Select >**[!UICONTROL Editar Regras de Declaração]**.
 
 1. O **[!UICONTROL Atributo LDAP]** (coluna à esquerda) deve ter **[!UICONTROL Endereços de Email]** (ou qualquer identificador exclusivo).
 

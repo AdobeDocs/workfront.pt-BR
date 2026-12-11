@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 1e6380b0422efdd98449ab1e74cadb4f330917f1
 workflow-type: tm+mt
-source-wordcount: 3361
+source-wordcount: '3507'
 ht-degree: 1%
-
 ---
-
 # Criar atribuições avançadas
 
 <!-- Audited: 11/2025-->
@@ -160,7 +158,7 @@ Este layout de Atribuições Avançadas se aplica somente a tarefas. Para proble
    >
    >Se uma coluna de dados que você deseja exibir não for exibida, você poderá adicioná-la. Consulte [Adicionar e remover colunas na lista de atribuições avançadas](#add-and-remove-columns-on-the-advanced-assignments-list) abaixo.
 
-1. (Opcional) Selecione **Horas**, **FTE** ou **Percentual** para exibir as alocações.
+1. (Opcional) Select **Hours**, **FTE** ou **Percentage** para exibir as alocações.
 
    Você pode ver quanto um usuário é atribuído em horas planejadas, como uma porcentagem de sua capacidade, ou em FTE (equivalente em tempo integral, escala 0-1). A configuração padrão é Horas.
 
@@ -247,7 +245,7 @@ Este layout de Atribuições Avançadas se aplica somente a tarefas. Para proble
 
    * (Opcional) **Taxa de cobrança**: a taxa de cobrança pode vir de outras áreas do sistema, como cartões de taxa. Para obter mais informações, consulte [Visão geral da hierarquia de receita e custo](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). Você pode sobrepor manualmente a taxa de faturamento para essa atribuição específica nesse campo e ela sobreporá todas as outras taxas para o usuário nos cálculos de receita.
    * (Opcional) **Taxa de custo**: a taxa de custo pode vir de outras áreas do sistema. Para obter mais informações, consulte [Visão geral da hierarquia de receita e custo](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). Você pode sobrepor manualmente a taxa de custo para essa atribuição específica nesse campo e ela sobreporá todas as outras taxas para o usuário nos cálculos de custo.
-   * **É Faturável**: selecione essa opção para incluir a atribuição em cálculos financeiros. Desmarque esta opção para excluir a atribuição dos cálculos financeiros.
+   * **É Faturável**: o Select inclui essa opção para incluir a atribuição em cálculos financeiros. Desmarque esta opção para excluir a atribuição dos cálculos financeiros.
 
      Este campo fica ativado por padrão para todas as atribuições quando a tarefa tem um tipo de receita.
 
@@ -263,7 +261,7 @@ Os campos devem existir para que você possa adicioná-los à lista.
 
    ![Gerenciador de Coluna de Atribuições Avançadas](assets/aa-column-manager.png)
 
-1. Selecione a guia **Propriedades** ou a guia **KPIs** para escolher o tipo de campo que deseja adicionar.
+1. Use a guia **Propriedades** ou a guia **KPIs** para escolher o tipo de campo que deseja adicionar.
 
    Propriedades como localização ou centro de custo fornecem informações contextuais. KPIs divididos em fase no tempo, como valores de receita ou divisão de custo em períodos.
 
@@ -294,15 +292,15 @@ A pesquisa avançada ajuda a localizar o usuário ou função de trabalho corret
 1. Para abrir a janela de pesquisa avançada, siga um destes procedimentos:
 
    * Clique em **Pesquisa avançada** na parte superior direita da janela Atribuições avançadas.
-   * Selecione uma linha de atribuição e clique em **Pesquisa avançada** na barra de ações na parte inferior da janela Atribuições avançadas. Isso abre a pesquisa avançada com filtros aplicados automaticamente para essa atribuição específica.
+   * Select uma linha de atribuição e clique em **Pesquisa avançada** na barra de ações na parte inferior da janela Atribuições avançadas. Isso abre a pesquisa avançada com filtros aplicados automaticamente para essa atribuição específica.
 
-1. Selecione a guia Usuários ou Funções na janela de pesquisa avançada.
+1. O Select exibe a guia Usuários ou Funções de trabalho na janela de pesquisa avançada.
 1. Aplique filtros conforme necessário:
 
    1. Clique em **Filtro** acima da lista.
    1. Na caixa Filtro, clique em **Adicionar condição**.
-   1. Selecione um campo para filtrar.
-   1. Selecione um modificador de filtro, como &quot;Tem qualquer um de&quot;, &quot;Não tem nenhum de&quot;, &quot;É antes&quot; ou &quot;É depois de&quot;. As opções do modificador são diferentes dependendo do tipo de campo pelo qual você está filtrando.
+   1. Select um campo para filtrar.
+   1. O Select é um modificador de filtro, como &quot;Tem qualquer um de&quot;, &quot;Não tem nenhum&quot;, &quot;É antes&quot; ou &quot;É depois&quot;. As opções do modificador são diferentes dependendo do tipo de campo pelo qual você está filtrando.
    1. Selecione o valor ou os valores do campo. Dependendo do tipo de campo pelo qual você está filtrando, talvez seja solicitado que você selecione o item em uma lista, pesquise por ele ou use um calendário para selecionar um intervalo de datas.
 
    O filtro é aplicado automaticamente à lista. Para obter mais informações sobre filtros, consulte [Usar listas aprimoradas](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
@@ -312,7 +310,7 @@ A pesquisa avançada ajuda a localizar o usuário ou função de trabalho corret
    Ao procurar um usuário que corresponde a uma atribuição de função de trabalho, somente correspondências completas (função de trabalho e todos os atributos) são exibidas.
 
 1. Clique em **+** para adicionar colunas à tabela. Para obter mais informações, consulte [Adicionar e remover colunas na lista de atribuições avançadas](#add-and-remove-columns-on-the-advanced-assignments-list).
-1. Selecione um ou mais usuários ou funções de trabalho e clique em **Adicionar usuários** ou **Adicionar funções** na barra de ações na parte inferior da janela.
+1. Select um ou mais usuários ou funções de trabalho e clique em **Adicionar usuários** ou **Adicionar funções** na barra de ações na parte inferior da janela.
 
    As atribuições são adicionadas na janela Atribuições Avançadas.
 
@@ -334,7 +332,7 @@ Observe que essa não é uma lista abrangente e o campo que foi alterado não é
 
 Você só pode exibir dados de atribuição por datas para um único usuário ou função.
 
-1. Selecione a linha de tabela de um usuário ou função e clique em **Exibir por datas** na barra de ações, na parte inferior da janela Atribuições avançadas.
+1. Select a linha da tabela de um usuário ou função e clique em **Exibir por datas** na barra de ações na parte inferior da janela Atribuições avançadas.
 
    A janela **Exibir por datas** é exibida. Os dados são somente leitura.
 
@@ -405,7 +403,7 @@ Esse layout de Atribuições avançadas se aplica a tarefas e problemas.
      >   * Não é possível modificar manualmente as alocações de atribuição em ocorrências.
      >   * Não é possível modificar manualmente as alocações de equipes atribuídas a tarefas.
 
-   * **Função do destinatário:** selecione a função que o usuário deve usar ao realizar esta atribuição.  A Função principal do usuário é exibida por padrão. Clique na caixa **Função do destinatário** para selecionar outra função. Ao atribuir a tarefa ou o problema a uma função primeiro e, em seguida, adicionar um usuário que pode desempenhar essa função como uma segunda atribuição, a lista de usuários sugeridos é filtrada para os usuários que podem desempenhar as funções já atribuídas à tarefa e ao problema.
+   * **Função do destinatário:** Select a função que o usuário deve usar ao realizar esta atribuição.  A Função principal do usuário é exibida por padrão. Clique na caixa **Função do destinatário** para selecionar outra função. Ao atribuir a tarefa ou o problema a uma função primeiro e, em seguida, adicionar um usuário que pode desempenhar essa função como uma segunda atribuição, a lista de usuários sugeridos é filtrada para os usuários que podem desempenhar as funções já atribuídas à tarefa e ao problema.
 
      ![Função do destinatário](assets/advanced-assignments-select-role.png)
 

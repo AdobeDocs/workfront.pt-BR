@@ -3,7 +3,7 @@ product-previous: workfront-proof
 product-area: documents;system-administration;user-
 navigation-topic: account-settings-workfront-proof
 title: Configurar Logon Único para [!DNL Workfront Proof] usuários
-description: Se você tiver o plano Select ou Premium, poderá fornecer o recurso de Logon Único (SSO) que permite usar o nome de usuário e a senha da sua organização existente para acessar sua conta do [!DNL Workfront Proof].
+description: Se você tiver o plano Select ou Premium, poderá fornecer o recurso Logon Único (SSO) que permite usar o nome de usuário e a senha da organização existente para acessar a conta [!DNL Workfront Proof].
 author: Courtney
 feature: Workfront Proof, Digital Content and Documents
 exl-id: 52ac1919-1821-424f-89f8-72865b236e4e
@@ -40,7 +40,7 @@ ht-degree: 0%
 >
 >Este artigo se refere à funcionalidade no produto independente [!DNL Workfront Proof]. Para obter informações sobre provas dentro de [!DNL Adobe Workfront], consulte [Prova](../../../review-and-approve-work/proofing/proofing.md).
 
-Se você tiver o plano Select ou Premium, poderá fornecer o recurso de Logon Único (SSO) que permite usar o nome de usuário e a senha da sua organização existente para acessar sua conta do [!DNL Workfront Proof].
+Se você tiver o plano Select ou Premium, poderá fornecer o recurso Logon Único (SSO) que permite usar o nome de usuário e a senha da organização existente para acessar a conta [!DNL Workfront Proof].
 
 Isso significa que você autenticará em seu próprio sistema de logon, não na página de logon do [!DNL Workfront Proof].
 
@@ -103,7 +103,7 @@ Quando esta opção estiver habilitada, as contas de usuário serão criadas aut
 
 Quando você tem contas satélite conectadas à sua conta hub, é possível administrá-las a partir do nível da conta hub.
 
-Single Sign-On é um recurso Select e Premium, portanto, o Single Sign-On só pode ser ativado em satélites que estejam nos planos Select e Premium.
+O Logon único é um recurso do Select e do Premium, portanto, o Logon único só pode ser ativado em satélites que estejam nos planos do Select e do Premium.
 
 1. Clique em **[!UICONTROL Configurações]** > **[!UICONTROL Configurações de conta]** (1).
 
@@ -114,7 +114,7 @@ Single Sign-On é um recurso Select e Premium, portanto, o Single Sign-On só po
 Aqui você terá dois métodos (5) de configuração:
 
 1. **Herdado:** SSO com a configuração retirada da sua conta de hub.
-Se um usuário acessar [!DNL Workfront Proof] por meio da **página de logon padrão** ([https://business.adobe.com/br/products/workfront/proofing-approvals.html](https://business.adobe.com/br/products/workfront/proofing-approvals.html)), haverá **dois níveis de autorização**: primeiro, um usuário é solicitado a fazer logon usando os dados de acesso do [!DNL Workfront Proof] (email e senha); em seguida, o usuário é transferido por meio de uma janela SSO para a página de logon SSO.
+Se um usuário acessar [!DNL Workfront Proof] por meio da **página de logon padrão** ([https://business.adobe.com/products/workfront/proofing-approvals.html](https://business.adobe.com/products/workfront/proofing-approvals.html)), haverá **dois níveis de autorização**: primeiro, um usuário é solicitado a fazer logon usando os dados de acesso do [!DNL Workfront Proof] (email e senha); em seguida, o usuário é transferido por meio de uma janela SSO para a página de logon SSO.
 Portanto, com o serviço SSO habilitado, recomendamos fazer logon por meio de seu próprio subdomínio/domínio [!DNL Workfront Proof].
 
    >[!NOTE]
@@ -163,7 +163,7 @@ Se a configuração de SSO Manual tiver sido escolhida para uma conta satélite 
 Com o Logon único habilitado, o URL de logon de subdomínio (por exemplo, yourcompany.proofhq.com/login) exibe uma tela de transferência (2) que o direciona diretamente para a página de logon com SSO.
    ![SSO_login_page.png](assets/sso-login-page-350x164.png)
 
-1. Se um usuário acessar [!DNL Workfront Proof] por meio da **página de logon padrão** ([https://business.adobe.com/br/products/workfront/proofing-approvals.html](https://business.adobe.com/br/products/workfront/proofing-approvals.html)), haverá **dois níveis de autorização**. Primeiro, um usuário é solicitado a fazer logon usando os dados de acesso do [!DNL Workfront Proof] (email e senha). Em seguida, o usuário é transferido por meio de uma janela SSO (2) para a página de logon SSO.\
+1. Se um usuário acessar [!DNL Workfront Proof] por meio da **página de logon padrão** ([https://business.adobe.com/products/workfront/proofing-approvals.html](https://business.adobe.com/products/workfront/proofing-approvals.html)), haverá **dois níveis de autorização**. Primeiro, um usuário é solicitado a fazer logon usando os dados de acesso do [!DNL Workfront Proof] (email e senha). Em seguida, o usuário é transferido por meio de uma janela SSO (2) para a página de logon SSO.\
    Portanto, com o serviço SSO habilitado, recomendamos fazer logon por meio de seu próprio subdomínio/domínio [!DNL Workfront Proof].
 
 1. Neste momento, quando o Logon único está ativado na sua conta da Workfront Proof, você não poderá fazer logon no aplicativo da iPhone com essas credenciais.

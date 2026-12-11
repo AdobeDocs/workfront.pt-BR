@@ -95,7 +95,7 @@ Você pode reordenar matérias na lista de backlog usando o método arrastar e s
    >
    >Se uma tarefa ou problema tiver uma equipe Agile atribuída e o projeto não estiver em um status que corresponda a Atual, eles não serão exibidos no backlog. No entanto, elas ainda afetam a contagem de backlog na coluna Ordem.
 
-1. Selecione uma ou mais matérias e arraste-as para a ordem em que deseja que elas apareçam no backlog.
+1. Select uma ou mais histórias e arraste-as para a ordem em que deseja que elas apareçam no backlog.
    ![Arrastar e soltar itens do backlog](assets/agile-backlog-drag-and-drop.png)
 
 ### Analisar histórias {#break-down-stories}
@@ -113,7 +113,7 @@ Como as histórias em um backlog variam de tamanho, os usuários podem dividi-la
 Para detalhar uma história:
 
 1. Vá para o backlog que contém a história que você deseja detalhar.
-1. Selecione a história que deseja detalhar e clique em **[!UICONTROL Analisar história]**.
+1. Select a história que você deseja detalhar e clique em **[!UICONTROL Analisar história]**.
 A caixa de diálogo [!UICONTROL Analisar história] é exibida.
    ![Caixa de diálogo Analisar História](assets/backlog-breakdown-dialog.png)
 
@@ -142,7 +142,7 @@ Para criar uma história no backlog:
 
 1. (Opcional) Clique no ícone **[!UICONTROL Equipe do Switch]** ![Ícone Equipe do Switch](assets/switch-team-icon.png), em seguida, selecione uma nova equipe do Scrum no menu suspenso ou procure uma equipe na barra de pesquisa e selecione-a quando ela aparecer.
 
-1. Selecione **[!UICONTROL Lista de pendências]** no painel esquerdo.
+1. **[!UICONTROL Lista de pendências]** do Select a partir do painel esquerdo.
 1. Desempenhe uma das ações a seguir, dependendo se você deseja criar uma tarefa ou um problema:
 
    * **Para criar uma tarefa:** Clique em **[!UICONTROL Histórias]**.
@@ -167,7 +167,7 @@ Para criar uma história no backlog:
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Ready]</strong></td>
-      <td> Selecione se a matéria está pronta para ser adicionada a uma iteração. Esta configuração é apenas informativa. As histórias podem ser adicionadas a uma iteração independentemente do status dessa configuração.</td>
+      <td> Select se a matéria está pronta para ser adicionada a uma iteração. Esta configuração é apenas informativa. As histórias podem ser adicionadas a uma iteração independentemente do status dessa configuração.</td>
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Estimativa]</strong></td>
@@ -183,7 +183,7 @@ Para criar uma história no backlog:
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Custom Forms]</strong></td>
-      <td> (Opcional) Selecione os formulários personalizados que deseja adicionar a esta matéria.</td>
+      <td> (Opcional) Select quaisquer formulários personalizados que você deseja adicionar a esta matéria.</td>
      </tr>
     </tbody>
    </table>
@@ -197,7 +197,7 @@ Você pode atribuir uma tarefa ou um problema a uma Equipe Agile. Depois de atri
 Para atribuir uma tarefa ou um problema a uma Equipe Agile:
 
 1. Vá para o projeto que contém a tarefa que você deseja atribuir.
-1. Selecione a tarefa ou problema na lista.
+1. Select a tarefa ou problema na lista.
 1. Clique em **[!UICONTROL Edit]**.
 1. Clique em **[!UICONTROL Atribuições]**.
 1. (Opcional) Exclua todos os atribuídos existentes.
@@ -215,16 +215,16 @@ A tarefa ou problema agora está disponível no backlog da equipe.
 ### Mover histórias do backlog para uma iteração ou quadro
 
 1. Acesse o backlog da equipe Agile.
-1. Selecione as histórias que deseja mover para uma iteração ou quadro Kanban e clique em **[!UICONTROL Mais]** > **[!UICONTROL Mover para]**.
+1. Select as histórias que você deseja mover para uma iteração ou quadro Kanban e clique em **[!UICONTROL Mais]** > **[!UICONTROL Mover para]**.
 Se você mover a história para um quadro [!UICONTROL Kanban], o quadro [!UICONTROL Mover história para o Kanban] será exibido.
 Se você mover a matéria para uma iteração, a caixa de diálogo [!UICONTROL Mover a História para uma Iteração] será exibida.
    ![Caixa de diálogo Mover História](assets/agile-backlog-addtoiteration.png)
 
 1. Siga um destes procedimentos:
 
-   * **Para equipes de Scrum:** no campo **[!UICONTROL Selecionar iteração]**, selecione a iteração para onde deseja mover as histórias.
+   * **Para equipes de Scrum:** no campo **[!UICONTROL Iteração do Select]**, selecione a iteração para onde deseja mover as histórias.
 
-   * **Para equipes Kanban:** no campo **[!UICONTROL Selecionar Quadro Kanban]**, selecione o quadro da equipe [!UICONTROL Kanban]. (As equipes Kanban podem ter apenas um quadro [!UICONTROL Kanban].)
+   * **Para equipes Kanban:** no campo **[!UICONTROL Select Kanban Board]**, selecione o quadro da equipe [!UICONTROL Kanban]. (As equipes Kanban podem ter apenas um quadro [!UICONTROL Kanban].)
 
 1. Clique em **[!UICONTROL Mover história]**.
 

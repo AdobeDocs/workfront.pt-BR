@@ -82,7 +82,7 @@ No servidor ADFS, verifique se há uma reclamação de ID de nome:
 1. No Windows, clique em **[!UICONTROL Iniciar]** > **[!UICONTROL Administração]** > **[!UICONTROL Gerenciamento do ADFS 2.0]**.\
    A caixa de diálogo Gerenciamento do ADFS 2.0 é exibida.
 
-1. Selecione **[!UICONTROL Relação de Confiança]** > **[!UICONTROL Relações de Confiança de Terceira Parte Confiável]** no painel esquerdo.
+1. Select **[!UICONTROL Relação de Confiança]** > **[!UICONTROL Confiança da Terceira Parte Confiável]** no painel esquerdo.
 
 1. Clique com o botão direito do mouse na confiança da terceira parte confiável relacionada ao Adobe Workfront e selecione **[!UICONTROL Editar Regras de Declaração]**.
 1. Verifique se a declaração tem um **[!UICONTROL Tipo de Declaração de Saída]** de **[!UICONTROL ID de Nome]**.
