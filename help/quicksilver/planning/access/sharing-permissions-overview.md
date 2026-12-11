@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1479'
+source-wordcount: '1587'
 ht-degree: 5%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
@@ -78,28 +78,15 @@ Você pode compartilhar manualmente os seguintes objetos no Workfront Planning:
 
   Para obter mais informações, consulte [Compartilhar registros](/help/quicksilver/planning/access/share-records.md).
 
-<!--
-* Fields
+* Campos
 
-    * In the Production environment, field permissions are inherited from record types. 
+  * Você pode compartilhar campos dentro da organização com usuários, grupos, equipes, empresas e funções de trabalho.
+  * O acesso a um campo vem da combinação das seguintes configurações:
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+    * **Permissões herdadas**: por padrão, um campo herda o mesmo acesso que alguém tem no tipo de registro. Você pode desativar as Permissões herdadas e conceder aos usuários um acesso ao campo menor do que eles têm para o tipo de registro.
+    * O **Todos com acesso ao tipo de registro podem exibir** ou **Somente pessoas convidadas podem acessar a seleção**. Você pode permitir que qualquer pessoa com permissões para o espaço de trabalho exiba o campo ou conceder permissões somente a entidades individuais.
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
-    For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
+  Para obter mais informações, consulte [Compartilhar campos](/help/quicksilver/planning/access/share-fields.md).
 
 * Exibições
 
@@ -204,9 +191,10 @@ No entanto, você não pode fazer o seguinte:
 
 * Conceda permissões mais altas para o tipo de registro do que os usuários têm no espaço de trabalho.
 * Conceda aos gerentes de espaço de trabalho permissões mais baixas em um tipo de registro.
-* Remova as permissões de Exibição ao tipo de registro ou ao espaço de trabalho removendo usuários das permissões de tipo de registro.
+* Remova as permissões de Exibição ao tipo de registro ou ao espaço de trabalho removendo usuários das permissões de tipo de registro.\
+  <!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-Existem os seguintes cenários:
+Existem os seguintes cenários: <!--will this table change with manual permissions to "only invited users"??-->
 
 | Permissões do Workspace | Permissões herdadas automáticas para um Tipo de Registro | Possíveis permissões de Tipo de registro quando Permissões herdadas estão desativadas (concedidas manualmente) |
 |--------|--------|-------------|
@@ -216,7 +204,7 @@ Existem os seguintes cenários:
 
 >[!NOTE]
 >
->Ao remover permissões de um tipo de registro, os usuários ainda retêm permissões de Exibição para o espaço de trabalho e todos os tipos de registro, a menos que você remova as permissões deles do espaço de trabalho.
+>*Quando você remove permissões de um tipo de registro, os usuários ainda retêm permissões de Exibição para o espaço de trabalho e todos os tipos de registro, a menos que você remova as permissões deles do espaço de trabalho.
 
 ### Permissões para registros
 

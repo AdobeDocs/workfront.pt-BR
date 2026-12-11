@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
 source-wordcount: '973'
 ht-degree: 2%
@@ -51,9 +51,17 @@ As hierarquias organizam tipos de registro e objeto em relacionamentos pai-filho
 
 Se uma conexão entre dois tipos de registro ainda não existir, ela poderá ser criada conforme você configura a hierarquia. Uma vez definida, a hierarquia estabelece um caminho estruturado entre tipos de registro relacionados no espaço de trabalho.
 
-As hierarquias geram navegações estruturais para seus respectivos registros que são exibidos em seus cabeçalhos. Dessa forma, os usuários sabem onde estão na hierarquia em qualquer estágio do fluxo de trabalho.
+As hierarquias geram navegações estruturais <!--<span class="preview"> and hierarchy maps </span>--> para seus respectivos registros exibidos em seus cabeçalhos. Dessa forma, os usuários sabem onde estão na hierarquia em qualquer estágio do fluxo de trabalho.
 
 Para obter informações gerais sobre hierarquias e navegações estruturais, consulte [Visão geral sobre hierarquia e navegação estrutural](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md).
+
+<!--
+<div class="preview">
+
+For information about record hierarchies, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+-->
 
 ## Requisitos de acesso
 
@@ -122,7 +130,7 @@ Cada tipo de objeto adicional se torna filho dos tipos de objeto anteriores.
 
    ![Nova caixa de hierarquia sem campo selecionado](assets/new-hierarchy-modal-without-connecte-fielf-selected.png)
 
-1. Clique em **Selecionar campo conectado** para indicar qual campo conecta os dois objetos.
+1. Clique em **Campo conectado do Select** para indicar qual campo conecta os dois objetos.
 1. (Condicional) Se houver vários campos de conexão, selecione um na lista,
 
    Ou
@@ -138,14 +146,14 @@ Cada tipo de objeto adicional se torna filho dos tipos de objeto anteriores.
 1. (Condicional) Se você estiver adicionando uma nova conexão, faça o seguinte:
 
    1. Adicione um nome para o campo conectado na caixa **Nome**.
-   1. Selecione um dos seguintes tipos de conexão:
+   1. Select dos seguintes tipos de conexão:
 
       * **De muitos para muitos**
       * **De um para muitos**
       * **De muitos para um**
       * **Um para um**
 
-   1. Selecione um dos seguintes tipos de aparências de registro:
+   1. O Select tem um dos seguintes tipos de aparências de registros:
 
       * **Nome e imagem**
       * **Nome**
@@ -175,6 +183,14 @@ Cada tipo de objeto adicional se torna filho dos tipos de objeto anteriores.
 
    * A hierarquia é adicionada à seção **Hierarquias** do espaço de trabalho.
    * Os registros que preenchem os campos de conexão exibem todas as conexões em suas navegações estruturais, quando você acessa a página de um registro.
+
+   <!--
+   <div class="preview">
+
+   * The hierarchy map is created for the record's Connections page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
+   
+   </div>
+   -->
 
    >[!NOTE]
    >

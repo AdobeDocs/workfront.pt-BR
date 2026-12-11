@@ -28,13 +28,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
+source-wordcount: '6351'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=pt-BR ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -185,6 +185,7 @@ Old:
 * No ambiente de Produção, os campos recém-adicionados são adicionados e ficam visíveis em todas as exibições de tabela.
 
   <span class="preview">No ambiente de Visualização, os campos recém-adicionados são adicionados como campos ocultos em todas as exibições de tabela que os contêm. Os novos campos estão visíveis na visualização usada para adicioná-los. </span>
+* Para obter uma lista completa de considerações sobre campos de registro, consulte [visão geral dos campos do Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Criar campos conectando tipos de registro
 
@@ -310,6 +311,10 @@ Para obter informações, consulte [Importar campos do Workfront](/help/quicksil
     -->
 
    >[!IMPORTANT]
+   >
+   >* Os nomes de campos devem ser exclusivos por tipo de registro.
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* Não é possível alterar o tipo Field do campo depois de salvá-lo.
    >
@@ -532,7 +537,7 @@ Os tipos de campo de número capturam informações em um formato de número.
    * <span class="preview">**Tornar os valores deste campo exclusivos para todos os registros**: ative essa configuração se desejar que os valores de campo de todos os registros desse tipo sejam exclusivos. Por exemplo, se esse campo armazenar um identificador de número exclusivo como Número de série, o número deverá ser exclusivo para cada registro. Se o campo for importado em um espaço de registro secundário de um tipo de registro global, a restrição de campo também se aplica ao espaço de trabalho secundário. No entanto, os valores são restritos apenas para registros que pertencem ao mesmo espaço de trabalho. À medida que você cria ou edita registros, quaisquer valores duplicados são realçados com um aviso. O aviso se aplica a todos os registros, independentemente de como você os cria ou edita (manualmente, por meio de importação, uso do formulário de solicitação ou uso do servidor MCP do Workfront). </span>
 
    * **Precisão**: o número de casas decimais que você deseja gravar para o campo. É possível exibir até 6 casas decimais.
-   * **Permitir números negativos**: selecione esta opção se desejar permitir números negativos neste campo. Essa opção não está selecionada por padrão.
+   * **Permitir números negativos**: use esta opção para Select se desejar permitir números negativos neste campo. Essa opção não está selecionada por padrão.
    * **Acesso ao campo**: indique as permissões que você deseja que outros usuários tenham para este campo.
 
    >[!NOTE]
@@ -688,7 +693,7 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
    >
    >* Você pode fazer referência a um campo que esteja a até 4 campos (e objetos) de distância do tipo de registro atual. Por exemplo, se você estiver criando um campo de fórmula para um tipo de registro Atividade (1) e a Atividade estiver conectada ao tipo de registro Campanha (2) que está conectado a um Projeto Workfront (3), poderá fazer referência ao campo Orçamento do projeto (4) na fórmula que está sendo criada para o tipo de registro Atividade.
    >
-   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Exemplo de fórmula do orçamento do projeto com quatro campos removidos ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Opcional) Clique em **Maximizar** para abrir a caixa Fórmula em uma área maior.
@@ -718,7 +723,7 @@ Para obter mais informações, consulte [Visão geral dos campos da fórmula](/h
      >
      >Se o resultado da fórmula não corresponder ao formato selecionado, o campo mostrará uma mensagem de erro onde ele é exibido.
 
-1. &#x200B;
+1. 
    * Atualize o campo **Acesso ao campo** para indicar as permissões que você deseja que outros usuários tenham para esse campo.
 
 1. Clique em **Criar**.
@@ -849,7 +854,7 @@ Você pode usar o tipo de campo Data da última modificação para adicionar a d
 
    * **Nome**: o nome do campo, como ele aparecerá em uma tabela ou página de registro. <!--this might change and they might prepopulate it with "Created date"-->
    * **Descrição**: informações adicionais sobre o campo. A descrição de um campo é exibida ao passar o mouse sobre a coluna do campo em uma tabela ou ao clicar no ícone de informações ao lado do nome do campo na página de detalhes do registro.
-   * **Formato de Data**: selecione um dos seguintes formatos:
+   * **Formato de Data**: Select dos seguintes formatos:
 
      * **Localidade**: corresponde à localidade do seu navegador.
      * **Padrão**: 16/05/2023
