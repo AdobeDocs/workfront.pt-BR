@@ -6,9 +6,9 @@ description: Como administrador do Adobe Workfront, você pode configurar Colabo
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '716'
+source-wordcount: '746'
 ht-degree: 4%
 ---
 # Configurar colaboradores de IA pré-criados
@@ -90,6 +90,8 @@ Para obter mais informações, consulte [Visão geral do CX Enterprise Coworker 
 
 O Revisor da solicitação verifica os detalhes, formulários personalizados e anexos de solicitações quanto a informações ausentes, confusas ou inconsistentes. Ele publica feedback ou faz alterações com a aprovação do usuário.
 
+Para obter mais informações, consulte [Solicitar Revisor](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
+
 >[!NOTE]
 >
 >Você poderá atribuir o Revisor da Solicitação a uma regra de roteiro quando a regra for criada, mas não poderá atribuí-la posteriormente.
@@ -115,11 +117,15 @@ O Context Summarizer resume uma campanha e publica o resumo como uma atualizaç�
 
 Requisitos: Um projeto do Workfront e um projeto do Workfront Planning devem estar conectados a um registro do Planning. O Context Summarizer deve ser acionado para execução.
 
+Para obter mais informações, consulte [Context Summarizer](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md).
+
 ### Especialista em produção {#production-specialist}
 
 O Especialista em produção produz imagens em todos os tamanhos necessários, portanto, os designers não precisam redimensioná-las manualmente. Ele cria versões redimensionadas nos tamanhos das listas de tarefas.
 
 Requisito: Os usuários devem atribuir o Especialista de produção a uma tarefa ou problema.
+
+Para obter mais informações, consulte [Especialista em produção](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md).
 
 ### Comparador de versão {#version-comparer}
 
@@ -127,11 +133,15 @@ O Comparador de versões compara duas versões de um documento para que as equip
 
 Requisito: O documento deve ter mais de uma versão.
 
+Para obter mais informações, consulte [Comparador de Versões](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md).
+
 ### Gerenciador de metadados {#metadata-manager}
 
 O Gerenciador de metadados ajuda as equipes de marketing a localizar, marcar e rotular documentos enquanto o trabalho está em andamento, em vez de posteriormente. Ele sugere metadados de imagem pesquisáveis e pergunta antes de aplicá-los.
 
 Requisito: o Gerenciador de metadados está disponível ao fazer upload de um documento. Os usuários devem acioná-lo na barra de ferramentas.
+
+Para obter mais informações, consulte [Gerenciador de Metadados](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md).
 
 </div>
 
