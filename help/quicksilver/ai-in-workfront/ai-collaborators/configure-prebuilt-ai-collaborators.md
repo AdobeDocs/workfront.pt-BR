@@ -2,20 +2,16 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Configurar colaboradores de IA pré-criados
-description: Como administrador do Adobe Workfront, você pode configurar Colaboradores de IA pré-criados da Adobe, como o Coordenador de entrada, como Agentes de trabalho que os usuários podem atribuir a tarefas e problemas.
+description: Como administrador do Adobe Workfront, você pode configurar Colaboradores de IA pré-criados da Adobe, como o Revisor da solicitação, como Agentes de trabalho que os usuários podem atribuir a tarefas e problemas.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '721'
+source-wordcount: '746'
 ht-degree: 4%
 ---
 # Configurar colaboradores de IA pré-criados
-
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
 
 <div class="preview">As informações destacadas nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
 
@@ -74,7 +70,7 @@ Para obter as etapas completas, consulte [Configurar um Agente de Trabalho no am
 
 <div class="preview">
 
-Você ativa um Colaborador de IA pré-criado na página **Adicionar Colaborador**. Em **Colaboradores Nativos da Adobe**, clique no colaborador que você deseja configurar, como o **Coordenador de entrada** ou o **CX Coworker**. Alguns colaboradores pré-criados estão listados em **Pronto para uso**, onde você os ativa com um botão de alternância.
+Você ativa um Colaborador de IA pré-criado na página **Adicionar Colaborador**. Em **Colaboradores Nativos da Adobe**, clique no colaborador que você deseja configurar, como **Solicitar Revisor** ou **CX Coworker**. Alguns colaboradores pré-criados estão listados em **Pronto para uso**, onde você os ativa com um botão de alternância.
 
 Para obter as etapas das áreas Detalhes e Acionadores, consulte [Configurar um colaborador no ambiente de Visualização](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -90,13 +86,15 @@ Um agente do CX Enterprise Coworker habilitado pela Adobe Agent Orchestrator.
 
 Para obter mais informações, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
-### Coordenador de entrada {#intake-coordinator}
+### Revisor da solicitação {#request-reviewer}
 
-O Coordenador de entrada verifica os detalhes, formulários personalizados e anexos de solicitações quanto a informações ausentes, confusas ou inconsistentes. Ele publica feedback ou faz alterações com a aprovação do usuário.
+O Revisor da solicitação verifica os detalhes, formulários personalizados e anexos de solicitações quanto a informações ausentes, confusas ou inconsistentes. Ele publica feedback ou faz alterações com a aprovação do usuário.
+
+Para obter mais informações, consulte [Solicitar Revisor](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
 
 >[!NOTE]
 >
->Você pode atribuir o Coordenador de entrada a uma regra de roteamento quando a regra for criada, mas não pode atribuí-la posteriormente.
+>Você poderá atribuir o Revisor da Solicitação a uma regra de roteiro quando a regra for criada, mas não poderá atribuí-la posteriormente.
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
@@ -119,11 +117,15 @@ O Context Summarizer resume uma campanha e publica o resumo como uma atualizaç�
 
 Requisitos: Um projeto do Workfront e um projeto do Workfront Planning devem estar conectados a um registro do Planning. O Context Summarizer deve ser acionado para execução.
 
+Para obter mais informações, consulte [Context Summarizer](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md).
+
 ### Especialista em produção {#production-specialist}
 
-O Especialista em produção produz imagens em todos os tamanhos necessários, portanto, os designers não precisam redimensioná-las manualmente. Ele cria versões redimensionadas nos tamanhos das listas de tarefas e pergunta antes de fazer upload delas.
+O Especialista em produção produz imagens em todos os tamanhos necessários, portanto, os designers não precisam redimensioná-las manualmente. Ele cria versões redimensionadas nos tamanhos das listas de tarefas.
 
 Requisito: Os usuários devem atribuir o Especialista de produção a uma tarefa ou problema.
+
+Para obter mais informações, consulte [Especialista em produção](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md).
 
 ### Comparador de versão {#version-comparer}
 
@@ -131,11 +133,15 @@ O Comparador de versões compara duas versões de um documento para que as equip
 
 Requisito: O documento deve ter mais de uma versão.
 
+Para obter mais informações, consulte [Comparador de Versões](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md).
+
 ### Gerenciador de metadados {#metadata-manager}
 
 O Gerenciador de metadados ajuda as equipes de marketing a localizar, marcar e rotular documentos enquanto o trabalho está em andamento, em vez de posteriormente. Ele sugere metadados de imagem pesquisáveis e pergunta antes de aplicá-los.
 
 Requisito: o Gerenciador de metadados está disponível ao fazer upload de um documento. Os usuários devem acioná-lo na barra de ferramentas.
+
+Para obter mais informações, consulte [Gerenciador de Metadados](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md).
 
 </div>
 
