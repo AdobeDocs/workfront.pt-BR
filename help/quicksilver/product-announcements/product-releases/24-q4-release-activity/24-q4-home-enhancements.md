@@ -70,7 +70,7 @@ O Prioridades substitui a Página inicial herdada e a nova funcionalidade será 
 
 Para obter mais informações, consulte [Introdução às Prioridades](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)
 
-[Exibir uma demonstração em vídeo desse recurso](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[Exibir uma demonstração em vídeo desse recurso](https://video.tv.adobe.com/v/3510319?captions=por_br){target=_blank}
 
 ## Substituição da experiência inicial herdada com o 24.10
 
