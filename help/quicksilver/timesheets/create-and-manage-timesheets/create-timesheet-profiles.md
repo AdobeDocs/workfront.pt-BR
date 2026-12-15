@@ -26,13 +26,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 77620c1b76d92d401efcf3d8c0ed311b0d6b1e04
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 1597
+source-wordcount: '1593'
 ht-degree: 4%
-
 ---
-
 # Criar, editar e atribuir perfis de folha de horas
 
 <!--Audited: 06/2025-->
@@ -114,7 +112,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
      >
      >Quando usuários fora do grupo estão anexando perfis de folha de horas a outros usuários, eles não poderão ver ou anexar esse perfil de folha de horas.
 
-   * **Criar folhas de horas**: especifique quando o perfil da folha de horas deve gerar as folhas de horas. Uma folha de horas pode ser definida para ser gerada automaticamente em uma base semanal, bissemanal, semestral ou mensal. Selecione o dia da semana em que você deseja que a folha de horas seja produzida.
+   * **Criar folhas de horas**: especifique quando o perfil da folha de horas deve gerar as folhas de horas. Uma folha de horas pode ser definida para ser gerada automaticamente em uma base semanal, bissemanal, semestral ou mensal. Select é o dia da semana em que você deseja que a folha de horas seja produzida.
 
      Uma planilha de horas semanal começa na data em que é gerada. Por exemplo, se você criar folhas de horas semanais todas as quintas-feiras, o primeiro dia da semana na folha de horas será quinta-feira.
 
@@ -132,7 +130,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
      * **Gerente**: este é o aprovador padrão, definido pelo sistema. Nesse caso, o usuário designado como gerente aprova a folha de horas quando ela é enviada para aprovação.
      * **Pessoas Específicas**: você pode designar usuários específicos, por nome, como aprovadores de planilhas de horas. Você pode ter múltiplos aprovadores em uma planilha de horas. Nesse caso, depois que um dos aprovadores aprovar a folha de horas, ela será marcada como **Fechada** e desaparecerá da lista de aprovações da folha de horas de todos os aprovadores restantes.
 
-   * **Pode editar as horas**: selecione esta opção para permitir que os aprovadores editem as horas na folha de horas.
+   * **Pode editar as horas**: Select esta opção para permitir que os aprovadores editem as horas na planilha de horas.
 
      Esta opção funciona junto com a configuração **Restringir edição da folha de horas a proprietários e administradores** na área Configuração > Folhas de horas e horas > Preferências. Para obter mais informações, consulte [Configurar preferências de horas e folha de horas](/help/quicksilver/administration-and-setup/set-up-workfront/configure-timesheets-schedules/timesheet-and-hour-preferences.md).
 
@@ -153,7 +151,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
      >
      >Depois que você enviar uma folha de horas para aprovação, não poderá mais editar as horas. Para retornar uma folha de horas enviada a um estado editável, cancele a folha de horas ou peça ao aprovador para rejeitar a folha de horas. Para obter mais informações, consulte [Enviar uma folha de horas para aprovação](/help/quicksilver/timesheets/create-and-manage-timesheets/submit-timesheet-for-approval.md) e [Aprovar uma folha de horas](/help/quicksilver/timesheets/create-and-manage-timesheets/timesheet-approvals.md).
 
-   * **Horas Extras**: você pode optar por ocultar a caixa Horas Extras na planilha de horas. Essa opção está desabilitada por padrão.
+   * **Ocultar horas extras**: você pode optar por ocultar a caixa Horas extras na planilha de horas. Essa opção está desabilitada por padrão.
    * **Tipos de Hora Disponíveis**: esta configuração se refere apenas aos Tipos de Hora Gerais, e não aos tipos de hora específicos do projeto.
 
      Por padrão, os usuários veem todas as horas gerais em uma folha de horas. No entanto, se sua organização quiser que apenas as horas gerais específicas sejam mostradas para um conjunto específico de usuários, você pode selecionar as horas gerais que eles precisam ver em suas folhas de horas, selecionando-os no perfil de folha de horas neste campo. Se quiser desativar todas as horas gerais, desmarque todos os tipos de horas para gerar a folha de horas sem uma seção para as horas gerais.
@@ -176,7 +174,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 1. Clique em **Salvar**.
 
-1. Na parte superior da lista de perfis de folha de horas, clique no ícone **Mais** ícone ![Mais](assets/more-icon.png) e clique em **Gerar folhas de horas**.
+1. Select um ou mais perfis de planilha de horas na lista, em seguida, clique em **Gerar planilhas de horas**.
 
    Uma confirmação é exibida na parte inferior da tela de que as folhas de horas foram geradas com sucesso. Novas planilhas de horas são geradas com base nos novos perfis que você criou.
 
