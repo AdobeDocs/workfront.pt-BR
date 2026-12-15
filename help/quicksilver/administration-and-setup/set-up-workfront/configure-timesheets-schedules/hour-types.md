@@ -29,9 +29,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '1150'
+source-wordcount: '1134'
 ht-degree: 4%
 ---
 # Gerenciar tipos de horas
@@ -145,11 +145,11 @@ Para criar tipos de horas:
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Escopo]</td> 
-      <td> <p>Selecione se o tipo de hora é geral ou específico do projeto no menu suspenso <strong>Escopo</strong>.</p> <p>Os tipos de horas gerais são visíveis apenas em folhas de horas e não podem ser associados a projetos, tarefas ou problemas.</p> <p><b>IMPORTANTE</b></p><p> Se você tiver um Tipo de Hora personalizado que seja [!UICONTROL Específico do Projeto] e alterá-lo para [!UICONTROL Geral], todas as horas de Tarefa, Problemas e Projeto existentes serão definidas para seus tipos padrão do sistema.</p> </td> 
+      <td> <p>Select se o tipo de hora é geral ou específico do projeto no menu suspenso <strong>Escopo</strong>.</p> <p>Os tipos de horas gerais são visíveis apenas em folhas de horas e não podem ser associados a projetos, tarefas ou problemas.</p> <p><b>IMPORTANTE</b></p><p> Se você tiver um Tipo de Hora personalizado que seja [!UICONTROL Específico do Projeto] e alterá-lo para [!UICONTROL Geral], todas as horas de Tarefa, Problemas e Projeto existentes serão definidas para seus tipos padrão do sistema.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Contar como Receita]</td> 
-      <td><p>Selecione esta opção se quiser que a entrada de horas associada a este tipo de hora afete seus cálculos de receita.</p>
+      <td><p>Select esta opção se quiser que a entrada de horas associada a este tipo de hora afete seus cálculos de receita.</p>
       <p>O Período de Doença e o Período de Férias não podem ser contados como receita.</p>
       <p><b>Nota</b></p>
       <p>Quando os tipos de hora gerais são contados como receita, a Taxa de custo associada ao perfil do usuário que registra o tempo é associada ao custo por hora.  
@@ -175,7 +175,7 @@ Como administrador do [!DNL Workfront], você pode editar os tipos de horas da s
 
 1. No painel esquerdo, clique em **Folhas de horas e Horas** e em **Tipos de horas**.
 
-1. Clique no nome de um tipo de hora ou selecione o tipo de hora e clique no **ícone Editar** ![ícone Editar](assets/edit-icon.png) na parte superior da lista.
+1. Clique em um nome de tipo de hora ou selecione o tipo de hora e clique em **Editar**.
 1. Na caixa de diálogo **Editar Tipos de Hora**, especifique as seguintes informações:
 
    <table style="table-layout:auto"> 
@@ -192,11 +192,11 @@ Como administrador do [!DNL Workfront], você pode editar os tipos de horas da s
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Escopo]</td> 
-      <td> <p>Selecione se o tipo de hora é geral ou específico do projeto no menu suspenso <strong>Escopo</strong>.</p> <p>Os tipos de horas gerais são visíveis apenas em folhas de horas e não podem ser associados a projetos, tarefas ou problemas.</p> <p><b>IMPORTANTE</b></p> <p>Se você tiver um Tipo de Hora personalizado que seja [!UICONTROL Específico do Projeto] e alterá-lo para [!UICONTROL Geral], todas as horas de Tarefa, Problemas e Projeto existentes serão definidas para seus tipos padrão do sistema.</p> </td> 
+      <td> <p>Select se o tipo de hora é geral ou específico do projeto no menu suspenso <strong>Escopo</strong>.</p> <p>Os tipos de horas gerais são visíveis apenas em folhas de horas e não podem ser associados a projetos, tarefas ou problemas.</p> <p><b>IMPORTANTE</b></p> <p>Se você tiver um Tipo de Hora personalizado que seja [!UICONTROL Específico do Projeto] e alterá-lo para [!UICONTROL Geral], todas as horas de Tarefa, Problemas e Projeto existentes serão definidas para seus tipos padrão do sistema.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Contar como Receita]</td> 
-      <td><p>Selecione esta opção se quiser que a entrada de horas associada a este tipo de hora afete seus cálculos de receita.</p>
+      <td><p>Select esta opção se quiser que a entrada de horas associada a este tipo de hora afete seus cálculos de receita.</p>
       <p>O Período de Doença e o Período de Férias não podem ser contados como receita.</p>
       <p><b>Nota</b></p>
       <p>Quando os tipos de hora gerais são contados como receita, a Taxa de custo associada ao perfil do usuário que registra o tempo é associada ao custo por hora.  
@@ -229,13 +229,13 @@ Para desativar um tipo de hora:
 
 1. No painel esquerdo, clique em **[!UICONTROL Folhas de horas e Horas]** e em **[!UICONTROL Tipos de horas]**.
 
-1. Selecione o tipo de hora que deseja desativar. Você pode selecionar vários tipos de horas.
+1. O Select exibe o tipo de hora que você deseja desativar. Você pode selecionar vários tipos de horas.
 
-1. Clique em **Mais** e depois em **Desativar**.
+1. Clique em **Desativar**.
 
-   ![Ativar e desativar links de tipo de hora](assets/activate-and-deactivate-hour-type-links.png)
+   ![Desativar tipo de hora](assets/activate-and-deactivate-hour-type-links.png)
 
    O tipo de hora é desativado e os usuários não podem mais encontrá-lo ao registrar horas.
 
-1. (Opcional) Para reativar um tipo de hora, selecione-o na lista **Tipos de Hora** e clique em **Mais** > **Ativar**.
+1. (Opcional) Para reativar um tipo de hora, selecione-o na lista **Tipos de Hora** e clique em **Ativar**.
 

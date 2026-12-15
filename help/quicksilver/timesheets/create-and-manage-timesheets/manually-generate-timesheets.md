@@ -22,13 +22,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dbb2e1aee18e6435a79ee2071f0bd5ba84ce2af3
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 405
-ht-degree: 9%
-
+source-wordcount: '370'
+ht-degree: 10%
 ---
-
 # Gerar folhas de horas manualmente
 
 Para permitir que as alterações feitas nos perfis de folha de horas sejam refletidas nas folhas de horas atuais, primeiro exclua as folhas de horas existentes e gere manualmente as novas. Você pode gerar folhas de horas manualmente na área Folhas de horas ou na área Diagnóstico na Configuração, conforme explicado neste artigo.
@@ -83,10 +81,7 @@ Você pode gerar manualmente folhas de horas no nível do sistema ou do grupo na
 
    Se você estiver gerando planilhas de horas usadas por um grupo específico, clique em **Grupos** e, em seguida, clique no nome do grupo.
 
-1. Clique em **Perfis de Planilha de Horas**.
-1. Clique no ícone **Mais** ![Mais ícone](assets/more-icon.png) e **Gerar Planilhas de Horas**.
-
-1. Na parte superior da lista de perfis de folha de horas, clique no ícone **Mais** ícone ![Mais](assets/more-icon.png) para perfis de folha de horas no nível do sistema, ou **Mais** para perfis de folha de horas de grupo, e clique em **Gerar folhas de horas**.
+1. Clique em **Perfis de Planilha de Horas** e depois em **Gerar Planilhas de Horas**.
 
    Novas folhas de horas são criadas para até dois períodos de tempo para usuários associados a perfis de folha de horas.
 

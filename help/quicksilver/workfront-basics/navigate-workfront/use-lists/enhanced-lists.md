@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '4276'
+source-wordcount: '4295'
 ht-degree: 1%
 ---
 # Usar listas aprimoradas
@@ -99,6 +99,7 @@ Abaixo estão alguns tipos de listas de objetos do Workfront que usam o formato 
 | Exibição do administrador dos painéis | Quadros > Exibição do administrador |
 | Documentos no armazenamento em nuvem do Adobe | Projeto, tarefa, problema, portfólio, programa, modelo, tarefa de modelo > Documentos |
 | Listas de planos de cenário <!--and initiatives--> | Menu Principal > Cenários |
+| Listas de perfis de planilha de horas e tipos de horas | <ul><li>Configuração > Horas e planilhas de horas > Perfis de planilhas de horas</li><li>Configuração > Horas e planilhas de horas > Tipos de horas</li></ul> |
 
 <!--
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
@@ -250,7 +251,7 @@ Algumas colunas permitem salvar um nome personalizado para o título da coluna.
 
 1. Passe o mouse sobre a coluna, clique na seta para baixo e selecione **Renomear**.
 
-   ![Selecionar Renomear na coluna](assets/glist-rename-or-sort-column.png)
+   ![Renomear Select na coluna](assets/glist-rename-or-sort-column.png)
 
 1. Na caixa de diálogo **Renomear**, digite o nome da coluna no campo **Rótulo personalizado** e clique em **Salvar**.
 
@@ -550,8 +551,8 @@ Os filtros ajudam a reduzir a quantidade de informações exibidas na lista.
 
 1. Clique em **Filtro** acima da lista.
 1. Na caixa Filtro, clique em **Adicionar condição**.
-1. Selecione um campo para filtrar.
-1. Selecione um modificador de filtro, como &quot;É qualquer um de&quot;, &quot;É nenhum de&quot;, &quot;É antes&quot; ou &quot;É após&quot;. As opções do modificador são diferentes dependendo do tipo de campo pelo qual você está filtrando.
+1. Select um campo para filtrar.
+1. O Select é um modificador de filtro, como &quot;É qualquer um de&quot;, &quot;Não é nenhum&quot;, &quot;É antes&quot; ou &quot;É depois&quot;. As opções do modificador são diferentes dependendo do tipo de campo pelo qual você está filtrando.
 
    <!--
 
@@ -572,7 +573,7 @@ Os filtros ajudam a reduzir a quantidade de informações exibidas na lista.
 
    -->
 
-1. Selecione o valor ou os valores do campo. Dependendo do tipo de campo pelo qual você está filtrando, talvez seja solicitado que você selecione o item em uma lista, pesquise por ele ou use um calendário para selecionar um intervalo de datas.
+1. Select o valor ou os valores do campo. Dependendo do tipo de campo pelo qual você está filtrando, talvez seja solicitado que você selecione o item em uma lista, pesquise por ele ou use um calendário para selecionar um intervalo de datas.
 
    ![Filtrar em listas aprimoradas](assets/glist-filter-with-options.png)
 
@@ -613,9 +614,9 @@ Agrupamentos separam os objetos na lista em áreas com base em critérios espec�
 O Workfront fornece um número limitado de agrupamentos predefinidos e você não pode modificá-los.
 
 1. Clique em **Agrupamento** acima da lista.
-1. Selecione um agrupamento para organizar sua lista.
+1. Select um agrupamento para organizar sua lista.
 
-   ![Selecionar um agrupamento](assets/glist-grouping-choose-a-group-by.png)
+   ![Select a grouping](assets/glist-grouping-choose-a-group-by.png)
 
 1. Clique em **Recolher tudo** para exibir a lista com todos os agrupamentos recolhidos. A opção padrão é exibir a lista com todos os agrupamentos expandidos.<!--Delete this line at January release-->
 1. Quando o agrupamento é aplicado, você pode abrir as opções de Agrupamento novamente para recolher ou expandir todos os agrupamentos de uma vez, alterar o agrupamento para agrupar por um campo diferente ou limpar todos os agrupamentos.

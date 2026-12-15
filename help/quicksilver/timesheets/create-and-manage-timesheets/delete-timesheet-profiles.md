@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '259'
+source-wordcount: '244'
 ht-degree: 18%
 ---
 # Excluir perfis de folha de horas
@@ -72,14 +72,10 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
    Se você estiver excluindo um perfil de planilha de horas de um grupo, clique em **Grupos** > clique no nome do grupo e, em seguida, clique em **Perfis de Planilha de Horas**.
 
-1. Para o nível do sistema, selecione pelo menos um perfil de planilha de horas que você deseja excluir e clique no ícone **Mais** ![Mais ícone](assets/more-icon.png) > **Excluir**.
-
-   Ou
-
-   Clique em **Mais** > **Excluir** para o perfil da folha de horas de nível de grupo.
+1. Para o nível do sistema, selecione pelo menos um perfil de planilha de horas que você deseja excluir e clique em **Excluir**.
 
 1. (Condicional) Se o perfil da folha de horas já estiver atribuído aos usuários, a caixa **Perfil de Folha de Horas de Substituição** será exibida. Faça o seguinte:
-   1. Selecione outro perfil de planilha de horas na lista suspensa. O perfil de planilha de horas que você está excluindo será substituído pelo perfil de planilha de horas com o qual você o substitui para todos os usuários atribuídos. As folhas de horas serão geradas de acordo com o perfil atribuído recentemente no ciclo de geração de folha de horas a seguir.
+   1. Select e outro perfil de planilha de horas na lista suspensa. O perfil de planilha de horas que você está excluindo será substituído pelo perfil de planilha de horas com o qual você o substitui para todos os usuários atribuídos. As folhas de horas serão geradas de acordo com o perfil atribuído recentemente no ciclo de geração de folha de horas a seguir.
    1. Clique em **Excluir** para confirmar a exclusão.
 
 1. (Condicional) Se o perfil de folha de horas não for atribuído a usuários, a caixa **Excluir folha de horas** será exibida.
