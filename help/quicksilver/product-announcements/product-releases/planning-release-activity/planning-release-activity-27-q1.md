@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '4014'
+source-wordcount: '4108'
 ht-degree: 1%
 ---
 # Atividade da versão do primeiro trimestre de 2027 para o Adobe Workfront Planning
@@ -28,6 +28,18 @@ ht-degree: 1%
 Este artigo descreve os recursos que estão sendo lançados para o Workfront Planning durante a versão do Primeiro Trimestre de 2027.
 
 Para obter uma lista de todos os recursos lançados para o Adobe Workfront Planning, consulte [atividade de versão do Adobe Workfront Planning: índice do artigo](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Fixar e resolver threads de comentário de registro
+
+>[!NOTE]
+>
+>Visualização: 16 de dezembro de 2026
+>Lançamento rápido de produção: 20 de janeiro de 2027
+>Produção para todos: 21 de janeiro de 2027
+
+Agora é possível fixar e resolver threads de comentários no Planning. Fixe um thread para mantê-lo na parte superior da área Atualizações ou resolva-o no menu Mais da mensagem superior para ocultá-lo da sequência de comentários para todos os visualizadores. Os threads resolvidos são somente leitura até que você os desresolva e é possível usar um filtro na guia Atualizações para mostrá-los.
+
+Para obter informações, consulte [Gerenciar comentários de registro](/help/quicksilver/planning/records/manage-record-comments.md).
 
 ## Editar título do formulário de solicitação e direito de descrição no construtor de formulários
 
