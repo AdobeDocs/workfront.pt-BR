@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '2796'
+source-wordcount: '2793'
 ht-degree: 8%
 ---
 
@@ -240,7 +240,7 @@ As melhorias nesta página estão disponíveis no ambiente de pré-visualizaçã
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurar o Colaborador de IA pré-criado do Revisor da solicitação</a></p>
                 <p>[!BADGE versão simultânea]{type=Neutral}</p>
-                <p>Os administradores agora podem configurar o Revisor da solicitação, um Colaborador de IA pré-criado, como um Agente de trabalho que verifica problemas de informações ausentes, não claras ou inconsistentes.</p>
+                <p>Os administradores agora podem configurar o Revisor da solicitação, um Colaborador de IA pré-criado, como um Agente de trabalho que verifica problemas de informações ausentes ou inconsistentes.</p>
             </td>
             <td><p>12 de novembro de 2026</p></td>
             <td><p>12 de novembro de 2026</p></td>
@@ -260,7 +260,7 @@ As melhorias nesta página estão disponíveis no ambiente de pré-visualizaçã
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Agentes de trabalho: suporte nativo ao Adobe</a></p>
                 <p>[!BADGE versão simultânea]{type=Neutral}</p>
-                <p>Agora você pode criar um Agente de trabalho que usa o colaborador da CX Enterprise Coworker, um agente da CX Enterprise Coworker alimentado pelo Adobe Agent Orchestrator, sem configurar uma plataforma externa ou inserir credenciais externas.</p>
+                <p>Agora você pode criar um Agente de trabalho que usa o colaborador do CX Enterprise Coworker, que atende a solicitações de trabalho usando o Adobe CX Enterprise Coworker, sem configurar uma plataforma externa ou inserir credenciais externas.</p>
             </td>
             <td><p>12 de novembro de 2026</p></td>
             <td><p>12 de novembro de 2026</p></td>

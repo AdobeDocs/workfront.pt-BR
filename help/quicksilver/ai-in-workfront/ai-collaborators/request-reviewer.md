@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Revisor da solicitação
-description: Saiba como o Revisor da solicitação, um Colaborador de IA pré-criado, verifica solicitações em busca de informações ausentes, não claras ou inconsistentes.
+description: Saiba como o Revisor da solicitação, um Colaborador de IA pré-criado, verifica solicitações de informações ausentes ou inconsistentes.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '529'
+source-wordcount: '527'
 ht-degree: 5%
 ---
 # Revisor da solicitação
 
 <div class="preview">As informações nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
 
-O Revisor da solicitação é um AI Collaborator pré-criado que verifica os detalhes, formulários personalizados e anexos de solicitações quanto a informações ausentes, confusas ou inconsistentes. Ele publica feedback ou faz alterações com a aprovação do usuário.
+O Revisor da solicitação é um AI Collaborator pré-criado que verifica os detalhes, formulários personalizados e anexos de solicitações quanto a informações ausentes ou inconsistentes. Ele publica feedback ou faz alterações com a aprovação do usuário.
 
 Para obter mais informações sobre Colaboradores de IA pré-criados, consulte [Configurar Colaboradores de IA pré-criados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
@@ -57,7 +57,7 @@ Para obter informações, consulte [Requisitos de acesso na documentação do Wo
 
 1. Na navegação à esquerda, clique em **Colaboradores de IA**.
 1. Clique em **Novo Colaborador** no canto superior direito da tela.
-1. Na página **Adicionar Colaborador**, em **Colaboradores Nativos da Adobe**, clique em **Solicitar Revisor**.
+1. Na página **Adicionar Colaborador**, em **Colaboradores Nativos da Adobe**, clique em **Solicitar revisor**.
 1. No campo **Nome do Colaborador da IA**, digite um nome para o colaborador. Esse é o nome que aparece na lista de responsáveis disponíveis em uma tarefa.
 1. No campo **Descrição do AI Collaborator**, insira uma descrição da finalidade do colaborador ou das ações que ele executa.
 1. No campo **Nível de Acesso**, selecione um nível de acesso para este colaborador. Esse nível de acesso controla o que o colaborador pode fazer, da mesma forma que um nível de acesso controla o que um usuário pode fazer.

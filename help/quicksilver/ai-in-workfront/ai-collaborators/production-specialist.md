@@ -2,11 +2,11 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Especialista em produção
-description: Saiba como o Especialista em produção, um Colaborador de IA pré-criado, cria versões redimensionadas de imagens nos tamanhos listados em uma lista de tarefas.
+description: Saiba como o Especialista em produção, um Colaborador de IA pré-criado, redimensiona imagens carregadas de acordo com as especificações na descrição da tarefa.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
 source-wordcount: '461'
 ht-degree: 7%
@@ -15,7 +15,7 @@ ht-degree: 7%
 
 <div class="preview">As informações nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
 
-O Especialista em produção é um Colaborador de IA pré-criado que produz imagens em todos os tamanhos necessários, de modo que os designers não precisam redimensioná-las manualmente. Ele cria versões redimensionadas nos tamanhos das listas de tarefas.
+O Especialista em produção é um Colaborador de IA pré-criado que produz imagens em todos os tamanhos necessários, de modo que os designers não precisam redimensioná-las manualmente. Ele redimensiona as imagens carregadas de acordo com as especificações na descrição da tarefa.
 
 Para obter mais informações sobre Colaboradores de IA pré-criados, consulte [Configurar Colaboradores de IA pré-criados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

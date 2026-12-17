@@ -6,9 +6,9 @@ description: Como administrador do Adobe Workfront, você pode configurar Colabo
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 4%
 ---
 # Configurar colaboradores de IA pré-criados
@@ -70,7 +70,7 @@ Para obter as etapas completas, consulte [Configurar um Agente de Trabalho no am
 
 <div class="preview">
 
-Você ativa um Colaborador de IA pré-criado na página **Adicionar Colaborador**. Em **Colaboradores Nativos da Adobe**, clique no colaborador que você deseja configurar, como **Solicitar Revisor** ou **CX Coworker**. Alguns colaboradores pré-criados estão listados em **Pronto para uso**, onde você os ativa com um botão de alternância.
+Você ativa um Colaborador de IA pré-criado na página **Adicionar Colaborador**. Em **Colaboradores Nativos da Adobe**, clique no colaborador que você deseja configurar, como **Solicitar revisor** ou **CX Enterprise Coworker**. Alguns colaboradores pré-criados estão listados em **Pronto para uso**, onde você os ativa com um botão de alternância.
 
 Para obter as etapas das áreas Detalhes e Acionadores, consulte [Configurar um colaborador no ambiente de Visualização](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -82,13 +82,13 @@ Depois que o Collaborator é configurado, os usuários podem atribuí-lo a taref
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-Um agente do CX Enterprise Coworker habilitado pela Adobe Agent Orchestrator.
+Usa o Adobe CX Enterprise Coworker para atender a solicitações de trabalho.
 
 Para obter mais informações, consulte [Visão geral do CX Enterprise Coworker no Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Revisor da solicitação {#request-reviewer}
 
-O Revisor da solicitação verifica os detalhes, formulários personalizados e anexos de solicitações quanto a informações ausentes, confusas ou inconsistentes. Ele publica feedback ou faz alterações com a aprovação do usuário.
+O Revisor da solicitação verifica os detalhes, formulários personalizados e anexos de solicitações quanto a informações ausentes ou inconsistentes. Ele publica feedback ou faz alterações com a aprovação do usuário.
 
 Para obter mais informações, consulte [Solicitar Revisor](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
 
@@ -113,7 +113,7 @@ Os seguintes colaboradores de IA estão prontos para uso. Na página **Adicionar
 
 ### Resumidor de contexto {#context-summarizer}
 
-O Context Summarizer resume uma campanha e publica o resumo como uma atualização em seus projetos conectados. Ele mantém informações breves fluindo downstream para que o contexto não seja espalhado. Isso ajuda os gerentes de campanha e os gerentes de projeto a manterem a equipe de projeto atualizada sem escrever relatórios.
+O Summarizer de Contexto resume as alterações em um registro do Workfront Planning e publica o sumário nos projetos conectados desse registro. Ele mantém informações breves fluindo downstream para que o contexto não seja espalhado. Isso ajuda os gerentes de registro e os gerentes de projeto a manterem a equipe de projeto atualizada sem escrever relatórios.
 
 Requisitos: Um projeto do Workfront e um projeto do Workfront Planning devem estar conectados a um registro do Planning. O Context Summarizer deve ser acionado para execução.
 
@@ -121,7 +121,7 @@ Para obter mais informações, consulte [Context Summarizer](/help/quicksilver/a
 
 ### Especialista em produção {#production-specialist}
 
-O Especialista em produção produz imagens em todos os tamanhos necessários, portanto, os designers não precisam redimensioná-las manualmente. Ele cria versões redimensionadas nos tamanhos das listas de tarefas.
+O Especialista em produção produz imagens em todos os tamanhos necessários, portanto, os designers não precisam redimensioná-las manualmente. Ele redimensiona as imagens carregadas de acordo com as especificações na descrição da tarefa.
 
 Requisito: Os usuários devem atribuir o Especialista de produção a uma tarefa ou problema.
 
@@ -129,7 +129,7 @@ Para obter mais informações, consulte [Especialista em produção](/help/quick
 
 ### Comparador de versão {#version-comparer}
 
-O Comparador de versões compara duas versões de um documento para que as equipes de projeto possam mover o conteúdo mais rapidamente, em vez de detectar diferenças manualmente. Ele comenta com um breve resumo do que mudou.
+O Comparador de versões compara duas versões de um documento para que as equipes de projeto possam mover o conteúdo mais rapidamente, em vez de detectar diferenças manualmente. Ele compara a versão mais recente do documento com a versão anterior e comenta com um resumo das alterações.
 
 Requisito: O documento deve ter mais de uma versão.
 
@@ -137,7 +137,7 @@ Para obter mais informações, consulte [Comparador de Versões](/help/quicksilv
 
 ### Gerenciador de metadados {#metadata-manager}
 
-O Gerenciador de metadados ajuda as equipes de marketing a localizar, marcar e rotular documentos enquanto o trabalho está em andamento, em vez de posteriormente. Ele sugere metadados de imagem pesquisáveis e pergunta antes de aplicá-los.
+O Gerenciador de metadados ajuda as equipes de marketing a localizar, marcar e rotular documentos enquanto o trabalho está em andamento, em vez de posteriormente. Ele sugere metadados de imagem pesquisáveis e os aplica após a aprovação do usuário.
 
 Requisito: o Gerenciador de metadados está disponível ao fazer upload de um documento. Os usuários devem acioná-lo na barra de ferramentas.
 

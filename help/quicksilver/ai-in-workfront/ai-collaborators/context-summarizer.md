@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Resumidor de contexto
-description: Saiba como o Context Summarizer, um Colaborador de IA pré-criado, resume um registro do Workfront Planning e publica o resumo como uma atualização em seus objetos conectados do Workfront.
+description: Saiba como o Context Summarizer, um Colaborador de IA pré-criado, resume as alterações em um registro do Workfront Planning e publica o resumo nos projetos conectados desse registro.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 7%
 ---
 # Resumidor de contexto
 
 <div class="preview">As informações nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
 
-O Summarizer de Contexto é um Colaborador de IA pré-criado que resume um registro do Workfront Planning e publica o resumo como uma atualização em seus objetos conectados do Workfront. Cada vez que você resume o registro do Planning, o objeto conectado recebe uma atualização sobre as alterações. Isso mantém informações breves fluindo para baixo para que o contexto não seja perdido entre o Workfront Planning e o Workfront.
+O Summarizer de Contexto é um Colaborador de IA pré-criado que resume as alterações em um registro do Workfront Planning e publica o resumo nos projetos conectados desse registro. Cada vez que você resume o registro do Planning, o objeto conectado recebe uma atualização sobre as alterações. Isso mantém informações breves fluindo para baixo para que o contexto não seja perdido entre o Workfront Planning e o Workfront.
 
 Para obter mais informações sobre Colaboradores de IA pré-criados, consulte [Configurar Colaboradores de IA pré-criados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
