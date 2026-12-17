@@ -18,9 +18,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '2386'
+source-wordcount: '2414'
 ht-degree: 1%
 ---
 
@@ -159,7 +159,7 @@ Or
     <td role="rowheader"><p>Adobe GenStudio for Performance Marketing user roles</p></td> 
     <td><p><ul><li>Any GenStudio user role to access Campaigns, Products, and Personas</li>
     <li>GenStudio System Manager to access Activations and Events</li></ul>
-    For information, see <a href="https://experienceleague.adobe.com/pt-br/docs/genstudio-for-performance-marketing/user-guide/intro/user-roles">User roles and permissions</a>. 
+    For information, see <a href="https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/intro/user-roles">User roles and permissions</a>. 
     </p>
     </td> 
     </tr> 
@@ -179,7 +179,7 @@ Você pode criar resumos para criar ou editar registros do Planning ou criar arq
 
    * Vá para o **Menu principal** ![Menu principal](assets/main-menu-lines.png) > clique em **Espaço de ideação**
 
-     A área **Início do espaço de ideação** é aberta.
+     A área principal **Espaço de ideação** é aberta.
 
      ![Espaço de ideação no menu principal](assets/ideation-space-area-icon-in-main-menu.png)
 
@@ -208,10 +208,10 @@ Você pode criar resumos para criar ou editar registros do Planning ou criar arq
      >* Ao iniciá-lo a partir do Menu principal do Workfront, o resumo contém campos e informações dos arquivos carregados na tela.
 
 1. Leia o contrato beta e clique em **Concordo**. Você deve assinar o contrato para usar o espaço de ideação.
-1. (Condicional) Se você acessou o Espaço de ideação no **Menu principal** e abriu a área **Início do espaço de ideação**, siga um destes procedimentos para abrir uma tela de ideação:
+1. (Condicional) Se você acessou o Espaço de ideação a partir do **Menu principal**, siga um destes procedimentos para abrir uma tela de ideação:
 
-   * Clique em uma tela aberta recentemente na parte superior da página para abri-la
-   * Clique em **Iniciar uma nova tela** para abrir uma nova tela e começar a criar um resumo da ideação
+   * Clique em uma tela aberta recentemente.
+   * Clique em **Criar nova tela** para abrir uma nova tela e começar a criar um resumo da ideação.
 
      A tela Espaço de ideação é aberta e a nova ideação é automaticamente intitulada após o seguinte formato:
 
@@ -228,10 +228,14 @@ Você pode criar resumos para criar ou editar registros do Planning ou criar arq
 
 1. (Opcional) Na área **Todas as telas**, siga um destes procedimentos:
 
+   * Clique no ícone **Filtro** ![Ícone Filtro](assets/filter-icon.png) para aplicar um filtro à lista de telas. Você pode filtrar pelos seguintes critérios:
+
+     * Tipos de registro conectados a uma tela de espaço de ideação
+     * Data da última modificação ou criação para quando a tela foi modificada ou criada pela última vez.
    * Clique em **Atualizar** ![Ícone Atualizar](assets/refresh-icon.png) para renovar a lista de todas as telas disponíveis.
    * Clique no **ícone de cartão** ![ícone de cartão](assets/card-icon.png) para exibir as telas disponíveis como cartões.
    * Clique no **ícone de lista** ![ícone de Lista](assets/list-icon.png) para exibir as telas disponíveis em uma exibição de lista.
-1. (Opcional) Em uma tela aberta, clique no ícone **Página inicial** ![Ícone da Página inicial do espaço de ideação](assets/ideation-space-home-icon.png) na área superior esquerda da tela para retornar à área **Página inicial do espaço de ideação**.
+1. (Opcional) Em uma tela aberta, clique no ícone **Página inicial** ![Ícone da Página inicial do espaço de ideação](assets/ideation-space-home-icon.png) na área superior esquerda da tela para retornar à área principal **Espaço de ideação**.
 
    >[!TIP]
    >
@@ -248,9 +252,9 @@ Você pode criar resumos para criar ou editar registros do Planning ou criar arq
 
    * **Comandos**: use um comando da lista para solicitar conteúdo ao Co-worker.
    * **Anexar arquivo**: anexe um arquivo à caixa de prompt para adicioná-lo ou suas informações à tela de ideação. Você deve pedir ao Coworker para criar cartões com base no arquivo para depois enviar os cartões ao resumo.
-   * **Referenciar um objeto**: selecione um objeto da lista para referenciá-lo na sua ideação. O objeto deve existir no Workfront.
+   * **Referenciar um objeto**: Select um objeto da lista para referenciá-lo em sua ideação. O objeto deve existir no Workfront.
 
-1. Clique em Enter.
+1. Pressione Enter.
 
 1. Responda as perguntas do Colaborador para continuar a ideação e clique em **Enviar**
 
@@ -268,7 +272,7 @@ Você pode criar resumos para criar ou editar registros do Planning ou criar arq
 
 1. (Opcional) Clique no ícone **Bate-papos** ![Ícone de Bate-papos](assets/chats-icon-coworker.png) no canto superior direito do painel Colaborador e clique em **Novo bate-papo** para abrir um novo prompt ou clique em um dos bate-papos anteriores na lista para retornar a um mais antigo.
 
-   Para obter detalhes sobre Bate-papos, consulte [Gerenciar seus bate-papos](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) na documentação do Adobe CX Enterprise Coworker.
+   Para obter detalhes sobre Bate-papos, consulte [Gerenciar seus bate-papos](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) na documentação do Adobe CX Enterprise Coworker.
 
 1. Clique no ícone **Pesquisar** ![Ícone Pesquisar](assets/search-icon.png) para procurar itens na tela de ideação e clique quando ele for exibido na lista para navegar até ele.
 
