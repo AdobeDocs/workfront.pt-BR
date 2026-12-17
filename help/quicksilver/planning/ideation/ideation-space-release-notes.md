@@ -12,9 +12,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '377'
 ht-degree: 0%
 ---
 
@@ -27,6 +27,23 @@ ht-degree: 0%
 Este artigo descreve os recursos que estão sendo lançados para o Espaço de ideação para o Planejamento do Workfront durante o período de **Espaço de ideação do Beta**. O espaço Open Beta for Ideation está programado para ser executado entre 12 de novembro de 2026 e 1º de fevereiro de 2027.
 
 Para versões do Adobe Workfront Planning, consulte [atividade de versão do Adobe Workfront Planning: índice do artigo](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Página inicial do Espaço de ideação reprojetado
+
+>[!NOTE]
+>
+>Disponível para ambientes de Pré-visualização e Produção para clientes do Ideation space beta: 16 de dezembro de 2026
+
+A página inicial do espaço de ideação tem um novo layout. As seguintes atualizações estão incluídas:
+
+* Um vídeo com uma breve demonstração de como usar o Espaço de ideação é reproduzido ao criar uma tela.
+* Um bloco &quot;Criar nova tela&quot; agora é exibido à esquerda de Telas recentes, substituindo o botão centralizado &quot;Iniciar uma nova tela&quot;.
+* O título e a descrição da página agora estão alinhados à esquerda.
+* A lista Todas as telas também mostra uma contagem de itens e adiciona uma opção de filtro. Ela tem novas colunas Conectado e Compartilhado com, para que você possa ver quais telas estão vinculadas aos registros e com quem elas são compartilhadas.
+* A coluna Tamanho foi removida da lista Todas as telas.
+
+Para obter informações, consulte [Criar resumos no espaço de ideação](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).
+
 
 ## Nova área inicial para o espaço de ideação no Adobe Workfront Planning
 

@@ -9,9 +9,9 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '1037'
+source-wordcount: '1049'
 ht-degree: 2%
 ---
 <!--
@@ -35,6 +35,13 @@ recommendations: noDisplay, noCatalog
 >
 >Para obter informações sobre o Adobe Workfront Planning quando adquirido junto com um pacote de Fluxo de Trabalho do Workfront, consulte [Introdução ao Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
+<!--
+<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
+
+
 Este artigo descreve as licenças, os níveis de acesso e os recursos do usuário para o Adobe Workfront Planning como um produto independente.
 
 ## Pacotes do Workfront Planning
@@ -48,7 +55,7 @@ Sua organização pode comprar um dos seguintes pacotes independentes do Workfro
 A tabela a seguir descreve o que está incluído em cada pacote:
 
 | Recurso de planejamento | Selecionar | Prime | Ultimate |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Planejamento, orquestração e gerenciamento de campanhas | ✓ | ✓ | ✓ |
 | Espaços de trabalho limitados | ✓ | ✓ | ✓ |
 | Registros por espaço de trabalho | 25,000 | 500,000 | 1,000,000 |
@@ -99,22 +106,22 @@ Cada licença independente do Planning mapeia uma função no sistema e controla
 A tabela a seguir ilustra cada tipo de licença do Planning e seus recursos no Workfront Planning, quando adquirida como um produto independente:
 
 | Tipo de recurso/licença | Administrador de planejamento | Planejamento padrão |
-|---|---|---|
+| --- | --- | --- |
 | Descrição do nível de acesso | Acesso total ao sistema | Pode gerenciar espaços de trabalho e conteúdo |
 | Área de planejamento no menu principal | ✔ | ✔ |
 | Área Usuários no menu principal | ✔ | Somente visualização |
 | Área Solicitações no menu principal | ✔ | ✔ |
-| Área de configuração no menu principal | ✔ |   |
+| Área de configuração no menu principal | ✔ | |
 | Gerenciar espaços de trabalho e seu conteúdo | ✔ | ✔ |
 | Compartilhar dados do Planning com equipes | ✔ | ✔ |
 | Enviam solicitações | ✔ | ✔ |
-| Criar ou editar usuários | ✔ |   |
+| Criar ou editar usuários | ✔ | |
 | Exibir lista de usuários | ✔ | Somente visualização |
-| Configuração > Equipes | ✔ |   |
-| Configuração > Fazer logon como | ✔ |   |
-| Configuração > Trimestres personalizados | ✔ |   |
-| Configuração > Sistema > Informações do cliente | ✔ |   |
-| Configuração > Sistema > Preferências | ✔ |   |
+| Configuração > Equipes | ✔ | |
+| Configuração > Fazer logon como | ✔ | |
+| Configuração > Trimestres personalizados | ✔ | |
+| Configuração > Sistema > Informações do cliente | ✔ | |
+| Configuração > Sistema > Preferências | ✔ | |
 
 Para obter informações sobre como atribuir níveis de acesso de usuários, consulte [Gerenciar Usuários no Adobe Workfront Planning como um produto independente](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md).
 
@@ -182,7 +189,11 @@ Um usuário com um nível de acesso do Planning Standard tem os seguintes recurs
 
 ## Configurar Níveis de Acesso para o Planning como um produto independente
 
-Os níveis de acesso são incorporados quando você compra o Planning como um produto independente e não pode configurá-los para os usuários do Planning.
+<!--In the Production environment,--> Os níveis de acesso são incorporados quando você compra o Planning como um produto independente e não pode configurá-los para os usuários do Planning.
+
+<!--
+<span class="preview">In the Preview environment, you can configure custom access levels for users which you can assign.</span>
+-->
 
 Para atribuir níveis de acesso aos usuários, como Administrador do Planning:
 
@@ -191,9 +202,9 @@ Para atribuir níveis de acesso aos usuários, como Administrador do Planning:
   Existem os seguintes cenários:
 
   * Os usuários adicionados à Console do Adobe, à medida que os Administradores recebem um nível de acesso de Administrador do Planning no Workfront Planning.
-  * Os usuários adicionados ao Console do Adobe podem receber um nível de acesso do Planning Standard no Workfront Planning. Esse é o único acesso disponível para atribuir a novos usuários no Workfront Planning como um produto independente.
+  * Os usuários adicionados ao Console do Adobe podem ter uma licença do Planning Standard atribuída ao seu nível de acesso no Workfront Planning. Essa é a única licença disponível para atribuir a novos usuários no Workfront Planning como um produto independente.
 
-Para obter mais informações, consulte [Gerenciar usuários](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md).
+Para obter mais informações, consulte [Gerenciar usuários no Adobe Workfront Planning como um produto independente](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md).
 
 ## Conceder permissões no Workfront Planning como um produto independente
 
