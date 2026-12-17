@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '4450'
+source-wordcount: '4451'
 ht-degree: 2%
 ---
 # Gerenciar a exibição de tabela
@@ -362,7 +362,7 @@ Adicionar colunas a uma exibição é idêntico a adicionar campos a um tipo de 
      * Última modificação por
      * ID do registro
    * Os campos de fórmula e de pesquisa têm os agregadores que correspondem ao formato do campo.
-   * <span class="preview"> Depois de aplicar um agregador na parte inferior de uma coluna, ele se aplica a todos os valores de coluna (na parte inferior da tabela) e na parte inferior de cada agrupamento, se um agrupamento for aplicado. </span>
+   * <span class="preview"> Depois de aplicar um agregador na parte inferior de uma coluna, ele se aplica a todos os valores de coluna (na parte inferior da tabela) e na mesma linha do agrupamento, se um agrupamento for aplicado. </span>
    * Os agregadores de nível de coluna <span class="preview">ou nível de grupo</span> mostram os resultados ao calcular todos os registros carregados na tela, e não todos os registros disponíveis.
 
 
@@ -415,7 +415,7 @@ As linhas de uma exibição de tabela exibem registros individuais do tipo de re
    >![Novo ícone de comentário na exibição de tabela](assets/new-comment-icon-in-table-view-highlighted.png)
 
 
-1. (Opcional) Select um ou vários registros ou linhas, em seguida, arraste e solte o **ícone de alça** ![ícone de alça](assets/handle-icon.png) à esquerda do registro para reorganizar as linhas.
+1. (Opcional) Selecione um ou vários registros ou linhas, em seguida, arraste e solte o **ícone Identificador** ![ícone Identificador](assets/handle-icon.png) à esquerda do registro para reordenar as linhas.
 
    >[!NOTE]
    >
@@ -649,7 +649,7 @@ Considere o seguinte:
 
 * Você pode aplicar agrupamentos nas visualizações de tabela e linha do tempo. Os agrupamentos da exibição de tabela são independentes daqueles na exibição de linha do tempo do mesmo tipo de registro.
 * Você pode aplicar três níveis de agrupamento em uma visualização. Os registros são agrupados na ordem de agrupamentos selecionada.
-&lt;!—!—**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;*** É possível aplicar até 4 níveis de agrupamento ao usar a API. —verificando este por enquanto &#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;***—>
+&lt;!—!—******************* É possível aplicar até 4 níveis de agrupamento ao usar a API. —verificando este por enquanto *******************—>
 * Os agrupamentos são exclusivos para a exibição selecionada. Duas exibições de tabela do mesmo tipo de registro podem ter agrupamentos diferentes aplicados a elas. Dois usuários observando a mesma visualização de tabela veem o mesmo agrupamento aplicado no momento.
 * Não é possível nomear os agrupamentos criados para uma exibição de tabela.
 * A remoção de agrupamentos os remove de qualquer pessoa que acesse o mesmo tipo de registro que você e que exiba a mesma visualização que você.
