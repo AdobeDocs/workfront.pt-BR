@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4ba3c56fa21597952e3b9a13afa373e51b659772
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '506'
 ht-degree: 10%
 ---
 # Gerenciar modelos de aprovação
@@ -70,7 +70,7 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 Para editar um modelo:
 
 1. No painel esquerdo, clique em **Revisar e aprovar** > **Modelos de Aprovação**.
-1. Marque a caixa de seleção ao lado do modelo que deseja editar. Uma barra é exibida na parte inferior da página.
+1. Marque a caixa de seleção ao lado do modelo que você deseja editar. Uma barra é exibida na parte inferior da página.
 1. Na barra, clique em **Editar**.
 1. Atualize o modelo conforme necessário.
 1. Clique em **Salvar**.
@@ -79,12 +79,12 @@ Para editar um modelo:
 
 ## Compartilhar um modelo
 
-Por padrão, um modelo fica visível somente para você, o criador. Você pode compartilhá-lo com usuários específicos ou com todos em sua organização para que eles possam exibi-lo e usá-lo ao solicitar uma aprovação.
+Por padrão, um modelo fica visível somente para você, o criador. Você pode compartilhá-lo com usuários específicos ou com todos em sua organização para que eles possam exibi-lo, editá-lo e usá-lo ao solicitar uma aprovação.
 
 Para compartilhar um modelo:
 
 1. No painel esquerdo, clique em **Revisar e aprovar** > **Modelos de Aprovação**.
-1. Marque a caixa de seleção ao lado do template que você deseja compartilhar. Uma barra é exibida na parte inferior da página.
+1. Marque a caixa de seleção ao lado do modelo que você deseja compartilhar. Uma barra é exibida na parte inferior da página.
 1. Na barra, clique em **Compartilhar**. A caixa de diálogo **Compartilhar modelo de aprovação** é aberta.
 1. Clique na lista suspensa compartilhamento e selecione uma das seguintes opções:
 
@@ -95,7 +95,7 @@ Para compartilhar um modelo:
    </tr>
    <tr>
    <td><strong>Somente pessoas convidadas podem acessar</strong></td>
-   <td>Somente você e os usuários adicionados podem exibir e usar o modelo. Este é o padrão para novos modelos.</td>
+   <td>Somente você e os usuários adicionados podem exibir, editar e usar o modelo. Este é o padrão para novos modelos.</td>
    </tr>
    </table>
 
