@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Gerenciador de metadados
-description: Saiba como o Gerenciador de metadados, um Colaborador de IA pré-criado, sugere metadados pesquisáveis para imagens e perguntas antes de aplicá-los.
+description: Saiba como o Gerenciador de metadados, um Colaborador de IA pré-criado, sugere metadados de imagem pesquisáveis e os aplica após a aprovação do usuário.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '447'
+source-wordcount: '448'
 ht-degree: 6%
 ---
 # Gerenciador de metadados
 
 <div class="preview">As informações nesta página se referem a funcionalidades ainda não disponíveis no geral. Ela está disponível somente no ambiente de Pré-visualização para todos os clientes.</div>
 
-O Gerenciador de metadados é um Colaborador de IA pré-criado que ajuda as equipes de marketing a encontrar, marcar e rotular documentos enquanto o trabalho está em andamento, em vez de posteriormente, no processo. Ele sugere metadados de imagem pesquisáveis e pergunta antes de aplicá-los.
+O Gerenciador de metadados é um Colaborador de IA pré-criado que ajuda as equipes de marketing a encontrar, marcar e rotular documentos enquanto o trabalho está em andamento, em vez de posteriormente, no processo. Ele sugere metadados de imagem pesquisáveis e os aplica após a aprovação do usuário.
 
 Para obter mais informações sobre Colaboradores de IA pré-criados, consulte [Configurar Colaboradores de IA pré-criados](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
