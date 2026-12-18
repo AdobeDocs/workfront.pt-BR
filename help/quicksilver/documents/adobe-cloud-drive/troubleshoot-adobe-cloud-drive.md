@@ -22,9 +22,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 96f041052606397bfb36b715ee358a66671d74b8
 workflow-type: tm+mt
-source-wordcount: '1073'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Solução de problemas do Adobe Cloud Drive
@@ -85,6 +85,22 @@ Para obter informações sobre como trabalhar com o Adobe Cloud Drive, consulte 
 
 * **Mac:** Segure Cmd e arraste os ícones existentes da barra de menus para reorganizá-los ou removê-los, criando espaço para o ícone do Adobe Cloud Drive.
 * **Windows:** clique na seta para cima (**Mostrar ícones ocultos**) na barra de tarefas para localizar o ícone da Adobe Cloud Drive e arraste-o para a área visível.
+
+### O Adobe Cloud Drive não está visível em Locais no Finder (somente Mac)
+
+**Causas possíveis:**
+
+* **Remover da Barra Lateral** selecionado para o Adobe Cloud Drive.
+* O **Armazenamento na Nuvem** está desmarcado nas configurações da barra lateral do Localizador.
+
+**Soluções:**
+
+1. Abra uma janela do **Localizador** e selecione **Localizador > Configurações...** (ou **Preferências...** em versões mais antigas do macOS) na barra de menus.
+1. Select na guia **Barra Lateral**.
+1. Em **Locais**, marque a caixa ao lado de **Armazenamento na Nuvem**.
+1. Se o **Armazenamento na Nuvem** já estiver marcado, desmarque-o, aguarde alguns segundos e, em seguida, marque-o novamente para atualizar a barra lateral.
+1. Abra uma nova janela do Localizador e verifique se a **Adobe Cloud Drive** aparece em **Locais**.
+
 
 ### Os projetos não estão sendo exibidos ou alguns projetos estão ausentes
 
@@ -205,7 +221,7 @@ Para obter informações sobre como trabalhar com o Adobe Cloud Drive, consulte 
 
 Para perguntas sobre licença, problemas de acesso ao projeto ou configuração específica da organização, entre em contato com o administrador do Workfront.
 
-Para compartilhar logs com o suporte da Adobe, siga as etapas em [Executar a ferramenta coletor de logs do Adobe](https://helpx.adobe.com/br/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html).
+Para compartilhar logs com o suporte da Adobe, siga as etapas em [Executar a ferramenta coletor de logs do Adobe](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html).
 
 ## Práticas recomendadas
 
