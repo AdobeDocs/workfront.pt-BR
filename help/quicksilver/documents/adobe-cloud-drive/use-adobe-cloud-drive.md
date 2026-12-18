@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 973e66b9cc729b72980b3dacef52fc0ee38dc898
 workflow-type: tm+mt
-source-wordcount: '3955'
+source-wordcount: '3968'
 ht-degree: 1%
 ---
 # Usar o Adobe Cloud Drive
@@ -310,27 +310,34 @@ Você pode usar o Histórico de versões no Adobe Cloud Drive para procurar vers
 ### Exibir histórico de versões
 
 1. Navegue até a pasta do Adobe Cloud Drive no Localizador ou no Explorador de arquivos.
-1. Selecione um arquivo compatível.
+1. O Select é um arquivo compatível.
 1. Clique com o botão direito do mouse no arquivo e selecione **Histórico de Versões**.
-1. Selecione uma versão para exibir os detalhes e a miniatura disponíveis.
+1. O Select cria uma versão do para exibir os detalhes e a miniatura disponíveis.
 
-   Se o arquivo não tiver versões anteriores, **Nenhuma versão anterior** será exibida. Miniaturas podem não estar disponíveis para todos os arquivos ou versões.
+>[!TIP]
+>
+>Clique no botão Atualizar ![ícone do botão Atualizar](assets/refresh-icon.png), na parte superior do painel Histórico de Versões, para ver as atualizações mais recentes.
+
 
 ### Editar informações de versão
 
 1. Abra o Histórico de versão do arquivo.
-1. Selecione a versão que deseja atualizar.
+1. Select a versão que você deseja atualizar.
 1. Abra o menu de opções da versão e selecione **Editar informações da versão**.
 1. Insira um **Nome da versão** ou **Descrição**.
 1. Selecione **Salvar**.
 
-   As informações atualizadas são salvas e exibidas ao reabrir o Histórico de versões.
+>[!TIP]
+>
+>Clique no ícone de indicador ![ícone de indicador](assets/bookmark-icon.png) para marcar uma versão. O nome do arquivo é usado como o nome da versão, que pode ser alterado posteriormente usando **Editar informações da versão**.
+
+
 
 ### Reverter para uma versão anterior
 
 1. Abra o Histórico de versão do arquivo.
-1. Selecione a versão que deseja restaurar.
-1. Selecione **Reverter para esta versão**, se disponível.
+1. Select a versão que você deseja restaurar.
+1. Select **Reverter para esta versão**, se disponível.
 1. Aguarde a conclusão da sincronização.
 1. Reabra o arquivo para verificar se o conteúdo da versão selecionada agora está atual.
 
@@ -342,8 +349,8 @@ Você pode usar Gerenciar Armazenamento Local no Adobe Cloud Drive para monitora
 
 ### Exibir uso de armazenamento local
 
-1. Selecione o ícone do Adobe Cloud Drive e abra o menu de opções.
-1. Selecione **Gerenciar Armazenamento Local**.
+1. Clique no ícone do Adobe Cloud Drive e abra o menu de opções.
+1. Select **Gerenciar Armazenamento Local**.
 1. Revise o uso de armazenamento atual e a lista de arquivos marcados como **Sempre neste dispositivo**.
 1. Classifique a lista de arquivos por **Nome** ou **Tamanho** para localizar arquivos específicos.
 
@@ -425,7 +432,7 @@ Abrir no Workfront leva você de um item no Adobe Cloud Drive para o local corre
 
 ### O que você deve saber sobre o Open in Workfront
 
-* Selecione apenas um item por vez. Não há suporte para abrir vários itens selecionados no Workfront.
+* O Select tem apenas um item por vez. Não há suporte para abrir vários itens selecionados no Workfront.
 * No Explorador de arquivos, o comando fica oculto para itens fora da pasta do Adobe Cloud Drive e para a própria raiz da unidade. Está desativado quando vários itens são selecionados.
 * Um item deve ter um local correspondente do Workfront. Algumas pastas ou outros itens podem não ter um mapeamento do Workfront, mesmo que estejam visíveis no Adobe Cloud Drive.
 * Um novo item local que ainda não terminou de ser carregado pode não ter um link do Workfront. Aguarde a conclusão do upload antes de tentar novamente.

@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1589'
-ht-degree: 3%
+source-wordcount: '1661'
+ht-degree: 4%
 ---
 # Visão geral dos logs de auditoria
 
@@ -92,10 +92,13 @@ Os seguintes campos são registrados em cada entrada do log de auditoria:
 * [Taxa de Câmbio](#exchange-rate)
 * [Grupo](#group)
 * [Função](#job-role)
+* [Conversão de Portfolio](#portfolio-conversion)
+* [Pasta primária](#primary-folder)
 * [Prioridade](#priority)
 * [Preferência do projeto](#project-preference)
 * [Severidade](#severity)
 * [Status](#status)
+* [Atualização de sandbox](#sandbox-refresh)
 * [Preferências de tarefas e problemas](#tasks-issues-preferences)
 * [Usuário](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ O sistema gera uma entrada de log de auditoria Funções de trabalho quando um u
 
 Para obter mais informações sobre como configurar funções de trabalho, consulte [Criar e gerenciar funções de trabalho](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
+### Conversão de portfólio
+
+Registra quando um portfólio é convertido para usar armazenamento corporativo.
+
+Para obter informações, consulte [visão geral do armazenamento na nuvem do Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+
+### Pasta primária
+
+Registra a criação, a renomeação, a movimentação, a exclusão e o compartilhamento de alterações na pasta principal de documentos associada a um projeto de tarefa ou edição que armazena documentos de armazenamento na nuvem do Adobe.
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ O sistema gera uma entrada de log de auditoria de severidade quando um usuário 
 * Exclui a gravidade de um problema
 
 Para obter mais informações sobre como configurar funções de trabalho, consulte [Criar ou personalizar severidades de problemas](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md).
+
+### Atualização de sandbox
+
+Registra o agendamento e o cancelamento de uma atualização de Sandbox. Ele não registra a conclusão da atualização.
 
 ### Status {#status}
 
