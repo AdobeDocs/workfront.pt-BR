@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
+source-wordcount: '8290'
 ht-degree: 2%
 ---
 # Editar projetos
@@ -205,7 +205,7 @@ Para obter informações sobre como criar um projeto a partir de um modelo, cons
 
    Ou
 
-   Em uma lista de projetos, selecione um ou vários projetos e clique no **ícone Editar** ![ícone Editar](assets/edit-icon.png) na parte superior da lista.
+   Em uma lista de projetos, selecione um ou vários projetos e clique em **Editar** ![Ícone Editar](assets/edit-icon.png).
 
    Para obter mais informações sobre como editar projetos em massa, consulte a seção [Editar projetos em massa](#edit-projects-in-bulk) neste artigo.
 
