@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '22041'
+source-wordcount: '22070'
 ht-degree: 97%
 ---
 # Glossário da terminologia do [!DNL Adobe Workfront]
@@ -1788,6 +1788,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>Ao converter um problema em uma tarefa ou projeto, o usuário designado como [!UICONTROL Primary Contact] do problema torna-se o [!UICONTROL Converted Issue Originator] do projeto ou tarefa. Se o [!UICONTROL Primary Contact] do problema for atualizado após a conversão do problema, o [!UICONTROL Converted Issue Originator] será preservado como [!UICONTROL Primary Contact] do problema no momento em que a conversão ocorrer. Consulte também "[!UICONTROL Converted Issue Originator]" neste artigo.</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL Pasta Primária]</p>
+</td>
+<td>
+<p>A pasta de documentos principal associada a um projeto de emissão de tarefa que armazena documentos do Adobe Cloud Storage.</p>
+<p>Os logs de auditoria registram todas as alterações em uma pasta principal.</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL Priority]</td> 
    <td>Um valor que pode ser atribuído a uma tarefa, problema ou projeto para designar a respectiva importância. </td> 
